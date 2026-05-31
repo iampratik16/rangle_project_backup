@@ -1,0 +1,3054 @@
+[
+  {
+    "id": "AUD-20260530-WA0027",
+    "cost_inr_total": 1.02,
+    "asr_aligned": true,
+    "asr_n_snapped": 13,
+    "asr_n_verified_fixed": 2,
+    "transcript": {
+      "call_type": "two_party_call",
+      "languages": [
+        "Hinglish",
+        "Hindi"
+      ],
+      "duration_estimate_sec": 30,
+      "overall_summary": "The sales representative called a customer regarding a Facebook inquiry for home interior services. The customer stated that they did not have any requirements at the moment. The sales rep tried to probe for future plans, but the customer again declined, leading to a quick and polite conclusion of the call.",
+      "utterances": [
+        {
+          "speaker_id": "S1",
+          "role": "sales_rep",
+          "approx_start_sec": 0.0,
+          "text": "Hello.",
+          "text_en": "Hello.",
+          "emotion": "neutral",
+          "tone_note": "polite, standard greeting",
+          "approx_start_sec_est": 0
+        },
+        {
+          "speaker_id": "S2",
+          "role": "customer",
+          "approx_start_sec": 0.0,
+          "text": "Hello.",
+          "text_en": "Hello.",
+          "emotion": "neutral",
+          "tone_note": "standard greeting",
+          "approx_start_sec_est": 0
+        },
+        {
+          "speaker_id": "S1",
+          "role": "sales_rep",
+          "approx_start_sec": 0.0,
+          "text": "Ha sir, good afternoon.",
+          "text_en": "Yes sir, good afternoon.",
+          "emotion": "polite",
+          "tone_note": "friendly, professional",
+          "approx_start_sec_est": 1
+        },
+        {
+          "speaker_id": "S2",
+          "role": "customer",
+          "approx_start_sec": 2.6,
+          "text": "Ha boliye.",
+          "text_en": "Yes, speak.",
+          "emotion": "neutral",
+          "tone_note": "direct, awaiting information",
+          "approx_start_sec_est": 2
+        },
+        {
+          "speaker_id": "S1",
+          "role": "sales_rep",
+          "approx_start_sec": 3.12,
+          "text": "Sir main Prabha Dutta baat kar rahi thi R Angle Interior company se. Toh sir aapka Facebook pe inquiry aaya tha home interior ke liye. Toh sir kuch requirement hai kya aapko?",
+          "text_en": "Sir, I am Prabha Dutta speaking from R Angle Interior company. Sir, we received an inquiry from you on Facebook for home interior. So sir, do you have any requirements?",
+          "emotion": "polite",
+          "tone_note": "clear, informative, asking a question",
+          "approx_start_sec_est": 3
+        },
+        {
+          "speaker_id": "S2",
+          "role": "customer",
+          "approx_start_sec": 10.96,
+          "text": "Nahi abhi toh nahi hai.",
+          "text_en": "No, not right now.",
+          "emotion": "neutral",
+          "tone_note": "brief, dismissive",
+          "approx_start_sec_est": 11
+        },
+        {
+          "speaker_id": "S1",
+          "role": "sales_rep",
+          "approx_start_sec": 11.96,
+          "text": "Hello.",
+          "text_en": "Hello.",
+          "emotion": "neutral",
+          "tone_note": "checking if connection is still there",
+          "approx_start_sec_est": 12
+        },
+        {
+          "speaker_id": "S2",
+          "role": "customer",
+          "approx_start_sec": 12.92,
+          "text": "Hello.",
+          "text_en": "Hello.",
+          "emotion": "neutral",
+          "tone_note": "responding to check",
+          "approx_start_sec_est": 13
+        },
+        {
+          "speaker_id": "S1",
+          "role": "sales_rep",
+          "approx_start_sec": 14.0,
+          "text": "Ji sir boliye.",
+          "text_en": "Yes sir, speak.",
+          "emotion": "polite",
+          "tone_note": "encouraging to speak",
+          "approx_start_sec_est": 14
+        },
+        {
+          "speaker_id": "S2",
+          "role": "customer",
+          "approx_start_sec": 14.92,
+          "text": "Nahi nahi abhi filhal toh nahi hai.",
+          "text_en": "No, no, not right now.",
+          "emotion": "neutral",
+          "tone_note": "firm, reiterating previous statement",
+          "approx_start_sec_est": 15
+        },
+        {
+          "speaker_id": "S1",
+          "role": "sales_rep",
+          "approx_start_sec": 27.8,
+          "text": "Achha, kab kab tak ke liye kuch plan hai kya, ghar banana ka hai aapka ghar?",
+          "text_en": "Okay, by when do you have a plan, is it for building your home?",
+          "emotion": "interested",
+          "tone_note": "probing for future interest",
+          "approx_start_sec_est": 17,
+          "approx_start_sec_orig": 16.28,
+          "approx_start_sec_verified": true
+        },
+        {
+          "speaker_id": "S2",
+          "role": "customer",
+          "approx_start_sec": 22.44,
+          "text": "Nahi nahi.",
+          "text_en": "No, no.",
+          "emotion": "neutral",
+          "tone_note": "brief, dismissive",
+          "approx_start_sec_est": 22
+        },
+        {
+          "speaker_id": "S1",
+          "role": "sales_rep",
+          "approx_start_sec": 32.76,
+          "text": "Theek hai sir, theek hai.",
+          "text_en": "Okay sir, okay.",
+          "emotion": "polite",
+          "tone_note": "accepting, closing the call",
+          "approx_start_sec_est": 23,
+          "approx_start_sec_orig": 22.84,
+          "approx_start_sec_verified": true
+        }
+      ],
+      "asr_aligned": true,
+      "asr_n_snapped": 13,
+      "asr_n_words": 65,
+      "asr_status": "ok"
+    },
+    "scorecard": {
+      "scores": {
+        "opening_rapport": 6,
+        "needs_discovery": 3,
+        "product_pitch": 0,
+        "objection_handling": 4,
+        "closing_next_step": 2,
+        "listening_talk_balance": 7,
+        "empathy_tone": 7,
+        "professionalism": 8
+      },
+      "evidence": {
+        "opening_rapport": "The rep established a polite and standard greeting, identifying themselves and the company, and referencing the inquiry. \"Ha sir, good afternoon. Sir main Prabha Dutta baat kar rahi thi R Angle Interior company se.\"",
+        "needs_discovery": "The rep made a direct attempt to discover needs by asking, \"Toh sir kuch requirement hai kya aapko?\" and later tried to probe for future plans, \"Achha, kab kab tak ke liye kuch plan hai kya, ghar banana ka hai aapka ghar?\" but it was very brief and easily dismissed.",
+        "product_pitch": "There was no opportunity for a product pitch as the customer immediately stated no current need.",
+        "objection_handling": "The rep made a minimal attempt to handle the initial 'no' by asking about future plans, \"Achha, kab kab tak ke liye kuch plan hai kya, ghar banana ka hai aapka ghar?\" but did not push further after the second dismissal.",
+        "closing_next_step": "The rep accepted the customer's dismissal and ended the call politely, \"Theek hai sir, theek hai.\" There was no attempt to schedule a follow-up or offer alternative engagement.",
+        "listening_talk_balance": "The rep listened to the customer's clear statements of no current need and did not dominate the conversation, allowing the customer to express their disinterest. The rep's talk time was appropriate given the customer's responses.",
+        "empathy_tone": "The rep maintained a polite and professional tone throughout, even when the customer was dismissive, showing respect for the customer's responses. \"Ji sir boliye.\"",
+        "professionalism": "The rep was polite, identified themselves and the company clearly, and handled the quick dismissal professionally without becoming aggressive or pushy. \"Sir main Prabha Dutta baat kar rahi thi R Angle Interior company se.\""
+      },
+      "rep_talk_ratio_pct": 50,
+      "overall_score": 4,
+      "one_line_verdict": "The sales rep was polite and professional but struggled to move past the customer's immediate disinterest, resulting in a very short and unproductive call."
+    },
+    "sentiment": {
+      "customer_sentiment_overall": "negative",
+      "customer_sentiment_score": -0.7,
+      "sentiment_arc": [
+        {
+          "phase": "opening",
+          "sentiment": "neutral",
+          "note": "Customer is neutral, awaiting information."
+        },
+        {
+          "phase": "discovery",
+          "sentiment": "negative",
+          "note": "Customer quickly dismisses the inquiry and reiterates lack of interest."
+        },
+        {
+          "phase": "objection",
+          "sentiment": "negative",
+          "note": "Customer firmly states no current need and no future plans."
+        },
+        {
+          "phase": "close",
+          "sentiment": "neutral",
+          "note": "Customer remains neutral as the call concludes."
+        }
+      ],
+      "emotion_timeline": [
+        {
+          "approx_start_sec": 0,
+          "who": "customer",
+          "emotion": "neutral",
+          "evidence": "Hello."
+        },
+        {
+          "approx_start_sec": 2,
+          "who": "customer",
+          "emotion": "neutral",
+          "evidence": "Yes, speak."
+        },
+        {
+          "approx_start_sec": 11,
+          "who": "customer",
+          "emotion": "dismissive",
+          "evidence": "No, not right now."
+        },
+        {
+          "approx_start_sec": 13,
+          "who": "customer",
+          "emotion": "neutral",
+          "evidence": "Hello."
+        },
+        {
+          "approx_start_sec": 15,
+          "who": "customer",
+          "emotion": "firmness",
+          "evidence": "No, no, not right now."
+        },
+        {
+          "approx_start_sec": 22,
+          "who": "customer",
+          "emotion": "dismissive",
+          "evidence": "No, no."
+        }
+      ],
+      "key_positive_moments": [],
+      "key_negative_moments": [
+        "Customer's repeated and firm dismissal of any current or future need for home interior services.",
+        "The customer's brief and unelaborated responses indicating a lack of interest."
+      ],
+      "rep_tone_assessment": "The rep maintained a polite and professional tone throughout the call. They were clear in their introduction and purpose, and empathetic in accepting the customer's disinterest without being pushy. The rep's tone was consistently respectful and understanding."
+    },
+    "objection": {
+      "objections": [
+        {
+          "objection": "Nahi abhi toh nahi hai. (No, not right now.)",
+          "how_handled": "The rep tried to probe for future plans by asking 'Achha, kab kab tak ke liye kuch plan hai kya, ghar banana ka hai aapka ghar?' (Okay, by when do you have a plan, is it for building your home?)",
+          "handled_effectively": false
+        },
+        {
+          "objection": "Nahi nahi abhi filhal toh nahi hai. (No, no, not right now.)",
+          "how_handled": "The rep acknowledged the customer's response and ended the call politely.",
+          "handled_effectively": false
+        }
+      ],
+      "buying_signals": [],
+      "red_flags": [
+        "Customer's repeated and firm dismissal of current need.",
+        "Lack of engagement from the customer beyond brief negative responses."
+      ],
+      "outcome": "stalled",
+      "conversion_likelihood_pct": 0,
+      "recommended_next_action": "No immediate action is recommended. The customer clearly stated no current need. The rep should mark this lead as 'not interested at this time' and potentially re-engage in 6-12 months if the lead source allows for such follow-up, or focus on other leads."
+    },
+    "coaching": {
+      "top_strengths": [
+        {
+          "point": "You clearly stated your name, company, and the reason for your call, immediately establishing context for the customer.",
+          "quote": "Sir main Prabha Dutta baat kar rahi thi R Angle Interior company se. Toh sir aapka Facebook pe inquiry aaya tha home interior ke liye."
+        },
+        {
+          "point": "You maintained a polite and professional tone throughout the call, even when the customer was dismissive.",
+          "quote": "Theek hai sir, theek hai."
+        }
+      ],
+      "top_improvements": [
+        {
+          "issue": "You accepted the customer's initial 'no' too quickly without attempting to understand the 'why' behind it.",
+          "why_it_matters": "When a customer says 'no' to an inquiry, it often means 'not right now' or 'I don't see the value yet.' Without probing, you miss an opportunity to uncover their true situation or future needs.",
+          "fix": "Instead of asking 'Toh sir kuch requirement hai kya aapko?' which invites a 'yes/no' answer, try to understand their current situation or the context of their original inquiry. For example, 'Sir, we received your inquiry on Facebook for home interior. Could you tell me a little bit about what you were looking for when you filled that out?'",
+          "drill": "Role-play with a colleague. Practice responding to 'Nahi abhi toh nahi hai' by asking open-ended questions like 'Understood, is there a reason why now isn't a good time?' or 'What prompted you to inquire on Facebook initially?'"
+        },
+        {
+          "issue": "Your follow-up question after the initial 'no' was too broad and still led to a quick dismissal.",
+          "why_it_matters": "Asking 'Achha, kab kab tak ke liye kuch plan hai kya, ghar banana ka hai aapka ghar?' is a double-barreled question and still very general. The customer can easily say 'no' to the entire premise without giving you any useful information.",
+          "fix": "Break down your questions. If they say 'not right now,' acknowledge it, then try to understand their timeline or project scope. 'Okay, I understand. Many people inquire when they're just starting to think about a project. What was the timeline you had in mind when you submitted the inquiry?'",
+          "drill": "Write down 3-5 specific, single-focus questions you could ask after a customer says 'not right now' to an inquiry. Practice asking them in different scenarios."
+        }
+      ],
+      "exemplar_quote": "Sir main Prabha Dutta baat kar rahi thi R Angle Interior company se. Toh sir aapka Facebook pe inquiry aaya tha home interior ke liye.",
+      "antipattern_quote": "Toh sir kuch requirement hai kya aapko?",
+      "one_thing_to_change": "When a customer gives a soft 'no' or 'not right now,' always follow up with an open-ended question to understand the 'why' behind their response, rather than immediately asking another 'yes/no' question."
+    }
+  },
+  {
+    "id": "AUD-20260530-WA0028",
+    "cost_inr_total": 2.9645,
+    "asr_aligned": true,
+    "asr_n_snapped": 4,
+    "asr_n_verified_fixed": 0,
+    "transcript": {
+      "call_type": "two_party_call",
+      "languages": [
+        "Odia"
+      ],
+      "duration_estimate_sec": 19,
+      "overall_summary": "The sales representative, Prabhudatta from R Angel Interior, called a customer regarding a Facebook inquiry she had made about home interiors. The customer acknowledged that she had submitted the inquiry. However, the call seems to have been cut off before the conversation could proceed further.",
+      "utterances": [
+        {
+          "speaker_id": "S1",
+          "role": "sales_rep",
+          "approx_start_sec": 0.32,
+          "text": "Hello, yes mam, good afternoon.",
+          "text_en": "Hello, yes mam, good afternoon.",
+          "approx_start_sec_est": 0
+        },
+        {
+          "speaker_id": "S2",
+          "role": "customer",
+          "approx_start_sec": 1.44,
+          "text": "Good afternoon.",
+          "text_en": "Good afternoon.",
+          "approx_start_sec_est": 2
+        },
+        {
+          "speaker_id": "S1",
+          "role": "sales_rep",
+          "approx_start_sec": 1.44,
+          "text": "Mam mu Prabhudatta kouthili R Angel Interior ru.",
+          "text_en": "Mam, I am Prabhudatta calling from R Angel Interior.",
+          "approx_start_sec_est": 3
+        },
+        {
+          "speaker_id": "S2",
+          "role": "customer",
+          "approx_start_sec": 1.44,
+          "text": "Hmm.",
+          "text_en": "Hmm.",
+          "approx_start_sec_est": 7
+        },
+        {
+          "speaker_id": "S1",
+          "role": "sales_rep",
+          "approx_start_sec": 8,
+          "text": "Toh mam apanankara gote Facebook re inquiry thila home interior pain.",
+          "text_en": "So mam, you had an inquiry on Facebook for home interior."
+        },
+        {
+          "speaker_id": "S2",
+          "role": "customer",
+          "approx_start_sec": 12,
+          "text": "Toh kichhi regarding... ha ho mu deithili kintu mu ta sakale pare...",
+          "text_en": "So regarding something... yes, yes I had given it but after that in the morning..."
+        }
+      ],
+      "asr_aligned": true,
+      "asr_n_snapped": 4,
+      "asr_n_words": 5,
+      "asr_status": "ok"
+    },
+    "scorecard": {
+      "scores": {
+        "opening_rapport": 5,
+        "needs_discovery": 1,
+        "product_pitch": null,
+        "objection_handling": null,
+        "closing_next_step": null,
+        "listening_talk_balance": 8,
+        "empathy_tone": 7,
+        "professionalism": 7
+      },
+      "evidence": {
+        "opening_rapport": {
+          "at_sec": 0.32,
+          "quote": "Hello, yes mam, good afternoon.",
+          "why": "The rep starts with a polite greeting, which is a good start for rapport, but it's very brief and generic."
+        },
+        "needs_discovery": {
+          "at_sec": 8,
+          "quote": "Toh mam apanankara gote Facebook re inquiry thila home interior pain.",
+          "why": "The rep attempts to initiate needs discovery by referencing the customer's inquiry, but the call ends before any actual discovery can happen. This is a very basic attempt."
+        },
+        "product_pitch": {
+          "at_sec": 0,
+          "quote": "N/A",
+          "why": "The call was too short for any product pitch to occur."
+        },
+        "objection_handling": {
+          "at_sec": 0,
+          "quote": "N/A",
+          "why": "The call was too short for any objections to be raised or handled."
+        },
+        "closing_next_step": {
+          "at_sec": 0,
+          "quote": "N/A",
+          "why": "The call was too short to reach a point of closing or setting next steps."
+        },
+        "listening_talk_balance": {
+          "at_sec": 12,
+          "quote": "Toh kichhi regarding... ha ho mu deithili kintu mu ta sakale pare...",
+          "why": "The customer had a higher talk ratio (68%) and the longest monologue, indicating the rep allowed the customer to speak, which is good for listening. The rep's talk ratio is 32%."
+        },
+        "empathy_tone": {
+          "at_sec": 0.32,
+          "quote": "Hello, yes mam, good afternoon.",
+          "why": "The rep's tone seems polite and respectful, using 'mam'. There's no indication of a lack of empathy, but also no strong evidence of it due to the call's brevity."
+        },
+        "professionalism": {
+          "at_sec": 3,
+          "quote": "Mam mu Prabhudatta kouthili R Angel Interior ru.",
+          "why": "The rep clearly introduces themselves and their company, which is professional. The overall demeanor seems appropriate for a business call."
+        }
+      },
+      "rep_talk_ratio_pct": 32,
+      "overall_score": 4,
+      "one_line_verdict": "The call was too brief to assess most sales dimensions, but the rep demonstrated basic professionalism and allowed the customer to speak."
+    },
+    "sentiment": {
+      "customer_sentiment_overall": "neutral",
+      "customer_sentiment_score": 0.0,
+      "sentiment_arc": [
+        {
+          "phase": "opening",
+          "at_sec": 1.44,
+          "sentiment": "neutral",
+          "note": "Customer responds to greeting."
+        },
+        {
+          "phase": "discovery",
+          "at_sec": 12,
+          "sentiment": "neutral",
+          "note": "Customer acknowledges the inquiry but the call cuts off."
+        }
+      ],
+      "emotion_timeline": [
+        {
+          "at_sec": 1.44,
+          "who": "customer",
+          "emotion": "neutral",
+          "evidence": "Good afternoon."
+        },
+        {
+          "at_sec": 12,
+          "who": "customer",
+          "emotion": "neutral",
+          "evidence": "So regarding something... yes, yes I had given it but after that in the morning..."
+        }
+      ],
+      "key_positive_moments": [],
+      "key_negative_moments": [],
+      "rep_tone_assessment": "The rep's tone was polite and professional, starting with a clear greeting and identifying themselves and the purpose of the call. They were direct in their approach, referencing the customer's Facebook inquiry. The call was too short to assess further nuances in tone."
+    },
+    "structure": {
+      "phases": [
+        {
+          "phase": "opening",
+          "present": true,
+          "at_sec": 0.32,
+          "quality": 6,
+          "note": "The rep started with a polite greeting and introduced themselves and their company. However, no attempt at rapport building beyond the initial greeting was observed."
+        },
+        {
+          "phase": "discovery",
+          "present": true,
+          "at_sec": 8,
+          "quality": 3,
+          "note": "The rep attempted to initiate discovery by referencing the customer's Facebook inquiry. However, the call ended abruptly before any meaningful discovery could take place. No open-ended questions were asked."
+        },
+        {
+          "phase": "pitch",
+          "present": false,
+          "at_sec": null,
+          "quality": null,
+          "note": "The call ended before any pitch could be delivered."
+        },
+        {
+          "phase": "objection_handling",
+          "present": false,
+          "at_sec": null,
+          "quality": null,
+          "note": "The call ended before any objections were raised or handled."
+        },
+        {
+          "phase": "close",
+          "present": false,
+          "at_sec": null,
+          "quality": null,
+          "note": "The call ended before any attempt to close or set next steps."
+        }
+      ],
+      "phases_present_count": 2,
+      "followed_sequence": true,
+      "issues": [
+        "Call ended prematurely, preventing further progression through the sales structure.",
+        "Lack of rapport building beyond initial greeting.",
+        "Discovery was initiated but not executed due to call termination."
+      ],
+      "verdict": "Only the opening and an attempt at discovery were present. The call ended prematurely, preventing the rep from following the full sales structure."
+    },
+    "objection": {
+      "objections": [],
+      "buying_signals": [],
+      "red_flags": [],
+      "outcome": "unclear",
+      "conversion_likelihood_pct": 20,
+      "recommended_next_action": "Attempt to reconnect with the customer to understand their current needs and availability, referencing the previous inquiry."
+    },
+    "winback": {
+      "burnt_customer": false,
+      "trust_concerns": [],
+      "summary": "The transcript provided is too short to determine if the customer has any prior bad experiences or broken trust. The conversation ends before any substantive discussion about the interior design project begins, so the rep had no opportunity to rebuild trust."
+    },
+    "coaching": {
+      "top_strengths": [],
+      "top_improvements": [
+        {
+          "at_sec": 8,
+          "issue": "The rep immediately jumped into the reason for the call without confirming if it was a good time to speak.",
+          "why_it_matters": "Starting a call without checking for availability can lead to immediate disengagement or a rushed conversation, as the customer might be busy or unprepared to talk. It shows a lack of respect for their time and can set a negative tone.",
+          "fix": "After introducing yourself, always ask if it's a good time to talk. For example, 'Mam, I'm Prabhudatta from R Angel Interior. Is this a good time for a quick chat about your home interior inquiry?'",
+          "drill": "Practice opening lines with a colleague where you introduce yourself and then immediately ask for permission to continue the conversation. Focus on making it sound natural and not like a script."
+        },
+        {
+          "at_sec": 1.44,
+          "issue": "The rep's introduction was very quick and didn't allow the customer to fully process who was calling before moving on to the reason for the call.",
+          "why_it_matters": "A rushed introduction can make the customer feel like they're being sold to immediately, rather than having a conversation. It can also lead to confusion if they didn't catch the company name or your name clearly.",
+          "fix": "Slow down your introduction slightly. Give the customer a moment to register your name and company. For example, 'Mam, I am Prabhudatta calling from R Angel Interior.' Then pause briefly before moving to the next point.",
+          "drill": "Record yourself saying your opening line. Listen back and identify if there are any points where you could slow down or add a brief pause to improve clarity and allow the listener to absorb the information."
+        }
+      ],
+      "exemplar_quote": {
+        "at_sec": 0.32,
+        "quote": "Hello, yes mam, good afternoon."
+      },
+      "antipattern_quote": {
+        "at_sec": 8,
+        "quote": "Toh mam apanankara gote Facebook re inquiry thila home interior pain."
+      },
+      "one_thing_to_change": "Always ask for permission to speak before diving into the purpose of the call."
+    },
+    "crosscheck": {
+      "agreement_score": 0.25,
+      "agreements": [],
+      "divergences": [
+        {
+          "at_sec": 7,
+          "audio_says": "customer: Disengaged (low, breathy, almost sigh-like hum ('hmm'), indicating minimal engagement).",
+          "text_says": "customer: No text detected, implying silence or non-verbal utterance.",
+          "likely_explanation": "The audio agent detected a non-verbal vocalization ('hmm'/'sigh') which the text agent, relying solely on transcribed words, would not register as meaningful text. This highlights the limitation of text-only analysis for non-lexical cues.",
+          "coaching_value": "Rep should be trained to recognize and respond to non-verbal cues of disengagement, such as sighs or hesitant sounds, even when no words are spoken. This 'hmm' was a clear signal of waning interest."
+        },
+        {
+          "at_sec": 12,
+          "audio_says": "customer: Dismissive (Pace quickens slightly, pitch remains low but volume increases, speech becomes more forceful and continuous, suggesting impatience and a desire to end the conversation).",
+          "text_says": "customer: neutral (So regarding something... yes, yes I had given it but after that in the morning...).",
+          "likely_explanation": "The customer's words ('yes, yes I had given it') are factually neutral or even slightly affirmative, leading the text agent to label it as 'neutral'. However, the audio agent picked up on the vocal delivery (quicker pace, increased volume, forceful tone) which conveyed impatience and dismissiveness, overriding the literal meaning of the words.",
+          "coaching_value": "Rep needs to listen beyond the words for the underlying emotion conveyed by tone and pace. Even if the customer says 'yes', if the delivery is dismissive, the rep should recognize this as a signal to pivot or attempt to re-engage, rather than taking the 'yes' at face value."
+        }
+      ],
+      "confidence_in_emotion_read": "high",
+      "verdict": "The emotion read is highly trustworthy due to the clear divergences between audio and text, which are well-explained by the nature of each analysis. A human should listen to the customer's utterances at 7 seconds and 12 seconds to fully grasp the non-verbal and tonal cues that indicate disengagement and dismissiveness, which are critical coaching opportunities."
+    },
+    "audio_emotion": {
+      "speakers": [
+        {
+          "role": "rep",
+          "baseline_voice": "Female, medium-high pitch, clear and articulate, with a slightly sing-song, practiced intonation."
+        },
+        {
+          "role": "customer",
+          "baseline_voice": "Male, low pitch, somewhat gravelly, speaking at a slow pace with a flat affect."
+        }
+      ],
+      "emotion_timeline": [
+        {
+          "at_sec": 0,
+          "who": "rep",
+          "emotion": "Engaged",
+          "intensity": 0.6,
+          "valence": 0.5,
+          "arousal": 0.5,
+          "vocal_cue": "Bright, high-pitched, slightly rapid opening, characteristic of a practiced script."
+        },
+        {
+          "at_sec": 2,
+          "who": "customer",
+          "emotion": "Neutral",
+          "intensity": 0.4,
+          "valence": 0.0,
+          "arousal": 0.1,
+          "vocal_cue": "Low-pitched, slow, monotone response."
+        },
+        {
+          "at_sec": 7,
+          "who": "customer",
+          "emotion": "Disengaged",
+          "intensity": 0.5,
+          "valence": -0.2,
+          "arousal": 0.1,
+          "vocal_cue": "A low, breathy, almost sigh-like hum ('hmm'), indicating minimal engagement."
+        },
+        {
+          "at_sec": 12,
+          "who": "customer",
+          "emotion": "Dismissive",
+          "intensity": 0.6,
+          "valence": -0.4,
+          "arousal": 0.3,
+          "vocal_cue": "Pace quickens slightly, pitch remains low but volume increases, speech becomes more forceful and continuous, suggesting impatience and a desire to end the conversation."
+        }
+      ],
+      "vocal_events": [
+        {
+          "at_sec": 7,
+          "type": "sigh",
+          "who": "customer",
+          "note": "A low, breathy hum that functions as a minimal acknowledgement, bordering on a sigh of disinterest."
+        }
+      ],
+      "speaker_summaries": [
+        {
+          "who": "rep",
+          "overall_tone": "Polite and scripted",
+          "energy": "medium",
+          "emotional_shift": "Remained consistently bright and professional throughout her speaking turns, showing no significant emotional change."
+        },
+        {
+          "who": "customer",
+          "overall_tone": "Disinterested and slightly impatient",
+          "energy": "low",
+          "emotional_shift": "Shifted from neutral disengagement to a more active, dismissive tone as the call progressed."
+        }
+      ],
+      "customer_overall_valence": -0.3,
+      "rep_overall_warmth": 0.6,
+      "headline": "An energetic rep meets a disengaged and dismissive customer."
+    },
+    "metrics": {
+      "duration_sec": 16,
+      "rep_talk_pct": 32,
+      "customer_talk_pct": 68,
+      "rep_talk_sec": 5,
+      "customer_talk_sec": 11,
+      "turns": 6,
+      "longest_monologue": {
+        "role": "customer",
+        "sec": 7,
+        "start": 1.44
+      },
+      "interruptions": [],
+      "n_interruptions": 0,
+      "pauses": [],
+      "n_pauses": 0,
+      "rep_questions_asked": 0,
+      "method": "turn spans on ASR-anchored timestamps"
+    }
+  },
+  {
+    "id": "AUD-20260530-WA0029",
+    "cost_inr_total": 3.9503,
+    "asr_aligned": true,
+    "asr_n_snapped": 5,
+    "asr_n_verified_fixed": 0,
+    "transcript": {
+      "call_type": "two_party_call",
+      "languages": [
+        "Odia"
+      ],
+      "duration_estimate_sec": 30,
+      "overall_summary": "The sales representative from R Angel Interior company called a customer regarding a Facebook inquiry for home interiors. The customer stated she was outside and couldn't hear clearly. She asked the representative to call back the next morning.",
+      "utterances": [
+        {
+          "speaker_id": "S1",
+          "role": "sales_rep",
+          "approx_start_sec": 1.36,
+          "text": "Hello",
+          "text_en": "Hello",
+          "approx_start_sec_est": 0
+        },
+        {
+          "speaker_id": "S2",
+          "role": "customer",
+          "approx_start_sec": 1.36,
+          "text": "Hello, good afternoon.",
+          "text_en": "Hello, good afternoon.",
+          "approx_start_sec_est": 1
+        },
+        {
+          "speaker_id": "S1",
+          "role": "sales_rep",
+          "approx_start_sec": 2.76,
+          "text": "Haan.",
+          "text_en": "Yes.",
+          "approx_start_sec_est": 3
+        },
+        {
+          "speaker_id": "S2",
+          "role": "customer",
+          "approx_start_sec": 2.76,
+          "text": "Haan.",
+          "text_en": "Yes.",
+          "approx_start_sec_est": 3
+        },
+        {
+          "speaker_id": "S1",
+          "role": "sales_rep",
+          "approx_start_sec": 2.76,
+          "text": "Haan ma'am mu Prabodh Das kahuthili R Angel Interior company ru.",
+          "text_en": "Yes ma'am, I am Prabodh Das calling from R Angel Interior company.",
+          "approx_start_sec_est": 4
+        },
+        {
+          "speaker_id": "S2",
+          "role": "customer",
+          "approx_start_sec": 9,
+          "text": "Haan.",
+          "text_en": "Yes."
+        },
+        {
+          "speaker_id": "S1",
+          "role": "sales_rep",
+          "approx_start_sec": 10,
+          "text": "Toh ma'am apanankara gote Facebook re inquiry thila home interior pain, toh kichhi requirement rahuchhi ki ma'am?",
+          "text_en": "So ma'am, you had an inquiry on Facebook for home interiors, so do you have any requirements, ma'am?"
+        },
+        {
+          "speaker_id": "S2",
+          "role": "customer",
+          "approx_start_sec": 15,
+          "text": "Mu actually tikie bahare achhi, mate clearly hauni voice. Apana tikie chhadiki karibe ki?",
+          "text_en": "I am actually a little outside, your voice is not clear to me. Can you call me a little later?"
+        },
+        {
+          "speaker_id": "S1",
+          "role": "sales_rep",
+          "approx_start_sec": 21,
+          "text": "Achha, kou time re ma'am kariparibi kahunahanti?",
+          "text_en": "Okay, at what time can I call you, ma'am, can you tell me?"
+        },
+        {
+          "speaker_id": "S2",
+          "role": "customer",
+          "approx_start_sec": 23,
+          "text": "Either kali morning re karantu.",
+          "text_en": "Either call tomorrow morning."
+        }
+      ],
+      "asr_aligned": true,
+      "asr_n_snapped": 5,
+      "asr_n_words": 5,
+      "asr_status": "ok"
+    },
+    "scorecard": {
+      "scores": {
+        "opening_rapport": 5,
+        "needs_discovery": 3,
+        "product_pitch": null,
+        "objection_handling": 5,
+        "closing_next_step": 7,
+        "listening_talk_balance": 7,
+        "empathy_tone": 7,
+        "professionalism": 7
+      },
+      "evidence": {
+        "opening_rapport": {
+          "at_sec": 4,
+          "quote": "Yes ma'am, I am Prabodh Das calling from R Angel Interior company.",
+          "why": "The rep introduces themselves and their company clearly, but there's no attempt at building personal rapport beyond a formal greeting."
+        },
+        "needs_discovery": {
+          "at_sec": 10,
+          "quote": "So ma'am, you had an inquiry on Facebook for home interiors, so do you have any requirements, ma'am?",
+          "why": "The rep attempts to initiate needs discovery by referencing the inquiry, but it's cut short by the customer's availability issue. There's no deeper probing."
+        },
+        "product_pitch": {
+          "at_sec": 0,
+          "quote": "",
+          "why": "The call ended before any product pitch could occur."
+        },
+        "objection_handling": {
+          "at_sec": 21,
+          "quote": "Okay, at what time can I call you, ma'am, can you tell me?",
+          "why": "The rep acknowledges the customer's issue (can't hear clearly) and attempts to handle it by asking for a better time, which is a reasonable first step. However, they don't offer alternatives like texting or email."
+        },
+        "closing_next_step": {
+          "at_sec": 21,
+          "quote": "Okay, at what time can I call you, ma'am, can you tell me?",
+          "why": "The rep proactively tries to establish a next step by asking for a suitable time, which is good. The customer then provides a clear next step."
+        },
+        "listening_talk_balance": {
+          "at_sec": 15,
+          "quote": "I am actually a little outside, your voice is not clear to me. Can you call me a little later?",
+          "why": "The rep's talk ratio is 45%, which is slightly lower than the customer's 55%. This indicates good listening, especially given the customer's immediate issue. The longest monologue was by the customer, further supporting good balance."
+        },
+        "empathy_tone": {
+          "at_sec": 21,
+          "quote": "Okay, at what time can I call you, ma'am, can you tell me?",
+          "why": "The rep's tone seems polite and understanding when the customer states she can't hear. There's no indication of frustration or pushiness."
+        },
+        "professionalism": {
+          "at_sec": 4,
+          "quote": "Yes ma'am, I am Prabodh Das calling from R Angel Interior company.",
+          "why": "The rep introduces themselves and their company clearly and maintains a polite demeanor throughout the brief call, especially when rescheduling."
+        }
+      },
+      "rep_talk_ratio_pct": 45,
+      "overall_score": 5.5,
+      "one_line_verdict": "The sales rep handled an early customer availability issue professionally by attempting to reschedule, but the call was too short to assess deeper sales skills."
+    },
+    "sentiment": {
+      "customer_sentiment_overall": "neutral",
+      "customer_sentiment_score": 0.0,
+      "sentiment_arc": [
+        {
+          "phase": "opening",
+          "at_sec": 1.36,
+          "sentiment": "neutral",
+          "note": "Polite greeting from the customer."
+        },
+        {
+          "phase": "discovery",
+          "at_sec": 15,
+          "sentiment": "negative",
+          "note": "Customer indicates difficulty hearing and asks to reschedule."
+        },
+        {
+          "phase": "close",
+          "at_sec": 23,
+          "sentiment": "neutral",
+          "note": "Customer provides a clear instruction for a callback."
+        }
+      ],
+      "emotion_timeline": [
+        {
+          "at_sec": 1.36,
+          "who": "customer",
+          "emotion": "polite",
+          "evidence": "Hello, good afternoon."
+        },
+        {
+          "at_sec": 15,
+          "who": "customer",
+          "emotion": "frustrated",
+          "evidence": "I am actually a little outside, your voice is not clear to me. Can you call me a little later?"
+        },
+        {
+          "at_sec": 21,
+          "who": "rep",
+          "emotion": "accommodating",
+          "evidence": "Okay, at what time can I call you, ma'am, can you tell me?"
+        },
+        {
+          "at_sec": 23,
+          "who": "customer",
+          "emotion": "direct",
+          "evidence": "Either call tomorrow morning."
+        }
+      ],
+      "key_positive_moments": [],
+      "key_negative_moments": [
+        {
+          "at_sec": 15,
+          "note": "Customer unable to hear clearly, leading to an unproductive initial call."
+        }
+      ],
+      "rep_tone_assessment": "The rep's tone was professional and accommodating. They clearly introduced themselves and the purpose of the call, and when faced with a communication issue, they politely tried to reschedule the call according to the customer's convenience."
+    },
+    "structure": {
+      "phases": [
+        {
+          "phase": "opening",
+          "present": true,
+          "at_sec": 1,
+          "quality": 5,
+          "note": "The rep introduced themselves and the company, but there was no attempt at rapport building beyond a basic greeting."
+        },
+        {
+          "phase": "discovery",
+          "present": true,
+          "at_sec": 10,
+          "quality": 3,
+          "note": "The rep attempted discovery by asking about requirements based on a Facebook inquiry, but it was cut short by the customer."
+        },
+        {
+          "phase": "pitch",
+          "present": false,
+          "at_sec": null,
+          "quality": null,
+          "note": "No pitch was made."
+        },
+        {
+          "phase": "objection_handling",
+          "present": false,
+          "at_sec": null,
+          "quality": null,
+          "note": "The customer's issue was a logistical one (bad reception), not an objection to the product/service."
+        },
+        {
+          "phase": "close",
+          "present": true,
+          "at_sec": 21,
+          "quality": 6,
+          "note": "The rep attempted to schedule a follow-up call, which is a form of next-step/close."
+        }
+      ],
+      "phases_present_count": 3,
+      "followed_sequence": true,
+      "issues": [],
+      "verdict": "Followed 3/5 stages; opening rapport was minimal, and the call was cut short before pitch or objection handling."
+    },
+    "objection": {
+      "objections": [
+        {
+          "at_sec": 15,
+          "objection": "I am actually a little outside, your voice is not clear to me. Can you call me a little later?",
+          "how_handled": "The sales rep asked for a preferred time to call back.",
+          "handled_effectively": true
+        }
+      ],
+      "buying_signals": [],
+      "red_flags": [],
+      "outcome": "next_step_set",
+      "conversion_likelihood_pct": 60,
+      "recommended_next_action": "Call the customer tomorrow morning as requested."
+    },
+    "winback": {
+      "burnt_customer": false,
+      "trust_concerns": [],
+      "summary": "The customer did not signal any prior bad experiences or broken trust in this short interaction. The call was cut short due to the customer's inability to hear clearly, and no opportunity arose for trust concerns to be voiced or addressed."
+    },
+    "coaching": {
+      "top_strengths": [
+        {
+          "at_sec": 10,
+          "point": "The rep immediately referenced the lead source and the customer's interest, showing good preparation and purpose for the call.",
+          "quote": "Toh ma'am apanankara gote Facebook re inquiry thila home interior pain, toh kichhi requirement rahuchhi ki ma'am?"
+        }
+      ],
+      "top_improvements": [
+        {
+          "at_sec": 21,
+          "issue": "The rep asked an open-ended question for a callback time when the customer had already indicated a preference for 'tomorrow morning'. This created an unnecessary back-and-forth.",
+          "why_it_matters": "It adds friction to scheduling and can make the rep seem less attentive or efficient. The customer had already provided a clear instruction.",
+          "fix": "Instead of asking 'Achha, kou time re ma'am kariparibi kahunahanti?', confirm the suggested time directly.",
+          "drill": "Practice confirming next steps: 'Okay, so tomorrow morning works best. What time specifically would be good for you?' or 'Great, I'll call you tomorrow morning. Around 10 AM, does that work?'"
+        }
+      ],
+      "exemplar_quote": {
+        "at_sec": 10,
+        "quote": "Toh ma'am apanankara gote Facebook re inquiry thila home interior pain, toh kichhi requirement rahuchhi ki ma'am?"
+      },
+      "antipattern_quote": {
+        "at_sec": 21,
+        "quote": "Achha, kou time re ma'am kariparibi kahunahanti?"
+      },
+      "one_thing_to_change": "When a customer gives a clear instruction for a next step, confirm and propose a specific time rather than asking an open-ended question."
+    },
+    "crosscheck": {
+      "agreement_score": 0.5,
+      "agreements": [
+        {
+          "at_sec": 21,
+          "point": "Both independently flagged the rep's accommodating stance."
+        },
+        {
+          "at_sec": 23,
+          "point": "Both independently flagged the customer's decisive/direct tone regarding rescheduling."
+        }
+      ],
+      "divergences": [
+        {
+          "at_sec": 1,
+          "audio_says": "customer: distracted (due to background noise)",
+          "text_says": "customer: polite (based on 'Hello, good afternoon.')",
+          "likely_explanation": "The audio analysis captures the immediate environmental impact on the customer's voice, while the text analysis only processes the literal words, which are polite. The customer's politeness in text masks the underlying distraction in audio.",
+          "coaching_value": "Rep should be trained to listen for subtle vocal cues and background noise that might indicate a customer is not fully engaged or is in a difficult environment, even if their words are polite. Offer to reschedule early if these cues are present."
+        },
+        {
+          "at_sec": 3,
+          "audio_says": "customer: confused (due to 'Haan?' and overlap)",
+          "text_says": "No specific emotion flagged by text at this exact moment, but overall 'neutral' for opening.",
+          "likely_explanation": "The audio analysis picks up on a specific vocalization ('Haan?') and an overlap, indicating confusion. The text analysis, without the specific word 'Haan?' or context of overlap, would likely not register this as a distinct emotional shift.",
+          "coaching_value": "Rep should pay attention to non-verbal vocalizations and overlaps as strong indicators of customer confusion or difficulty, even if the spoken words don't explicitly state it."
+        },
+        {
+          "at_sec": 10,
+          "audio_says": "customer: impatient (due to quickened pace, raised pitch, strained tone)",
+          "text_says": "No specific emotion flagged by text at this exact moment, but overall 'negative' at 15s for 'frustrated'.",
+          "likely_explanation": "The audio analysis identifies impatience through prosodic cues before the customer explicitly states their difficulty. The text analysis only registers the frustration once it's articulated in words at 15s.",
+          "coaching_value": "Rep should recognize early signs of impatience or difficulty in the customer's voice (e.g., increased pace, higher pitch) and proactively address them before the customer explicitly states their problem."
+        },
+        {
+          "at_sec": 15,
+          "audio_says": "customer: (implied continued impatience/frustration from previous point)",
+          "text_says": "customer: frustrated (based on 'I am actually a little outside, your voice is not clear to me. Can you call me a little later?')",
+          "likely_explanation": "Both analyses identify the customer's negative state, but audio detected it earlier as 'impatient' (at 10s) due to vocal cues, while text pinpointed 'frustrated' at 15s when the customer explicitly stated the problem. The audio's 'impatient' at 10s leads into the text's 'frustrated' at 15s.",
+          "coaching_value": "This is an agreement on the underlying issue, but highlights that audio can provide an earlier warning signal. Reps should act on these early signals to de-escalate or offer solutions sooner."
+        }
+      ],
+      "confidence_in_emotion_read": "high",
+      "verdict": "We can trust the emotion read, especially the audio analysis, as it provides valuable early warning signals. A human should listen to the segments around 1-3 seconds and 10-15 seconds to understand the subtle vocal cues that precede the customer's explicit statements of difficulty and frustration."
+    },
+    "audio_emotion": {
+      "speakers": [
+        {
+          "role": "rep",
+          "baseline_voice": "Female, medium-high pitch, fast speaking rate, clear and formulaic delivery."
+        },
+        {
+          "role": "customer",
+          "baseline_voice": "Female, medium pitch, slightly slower pace, voice is somewhat muffled by background noise."
+        }
+      ],
+      "emotion_timeline": [
+        {
+          "at_sec": 1,
+          "who": "customer",
+          "emotion": "distracted",
+          "intensity": 0.6,
+          "valence": -0.2,
+          "arousal": 0.5,
+          "vocal_cue": "Slightly strained, unfocused tone, significant background noise (wind/vehicle)."
+        },
+        {
+          "at_sec": 3,
+          "who": "customer",
+          "emotion": "confused",
+          "intensity": 0.5,
+          "valence": -0.3,
+          "arousal": 0.4,
+          "vocal_cue": "Hesitant, questioning upward inflection ('Haan?')."
+        },
+        {
+          "at_sec": 10,
+          "who": "customer",
+          "emotion": "impatient",
+          "intensity": 0.7,
+          "valence": -0.5,
+          "arousal": 0.6,
+          "vocal_cue": "Pace quickens, pitch rises slightly, tone becomes more direct and slightly strained as she explains she cannot hear."
+        },
+        {
+          "at_sec": 21,
+          "who": "rep",
+          "emotion": "accommodating",
+          "intensity": 0.6,
+          "valence": 0.4,
+          "arousal": 0.3,
+          "vocal_cue": "Polite, slightly higher-pitched, agreeable tone ('Accha...')."
+        },
+        {
+          "at_sec": 23,
+          "who": "customer",
+          "emotion": "decisive",
+          "intensity": 0.8,
+          "valence": -0.1,
+          "arousal": 0.5,
+          "vocal_cue": "Firm, clear, and direct tone with a downward inflection, indicating a final decision to reschedule."
+        }
+      ],
+      "vocal_events": [
+        {
+          "at_sec": 3,
+          "type": "overlap",
+          "who": "customer",
+          "note": "The customer's confused 'Haan?' overlaps with the beginning of the rep's next sentence."
+        },
+        {
+          "at_sec": 10,
+          "type": "raised_voice",
+          "who": "customer",
+          "note": "Customer raises her volume and speaks more forcefully to be heard over the background noise and to convey her difficulty hearing."
+        }
+      ],
+      "speaker_summaries": [
+        {
+          "who": "rep",
+          "overall_tone": "Scripted but polite",
+          "energy": "medium",
+          "emotional_shift": "Maintained a consistent, professional, and accommodating tone throughout the brief interaction."
+        },
+        {
+          "who": "customer",
+          "overall_tone": "Distracted and slightly impatient",
+          "energy": "medium",
+          "emotional_shift": "Shifted from distracted confusion to direct impatience due to the poor call conditions, ending with a firm, decisive request to reschedule."
+        }
+      ],
+      "customer_overall_valence": -0.4,
+      "rep_overall_warmth": 0.6,
+      "headline": "A distracted customer, unable to hear due to background noise, decisively postpones a polite sales call."
+    },
+    "metrics": {
+      "duration_sec": 31,
+      "rep_talk_pct": 45,
+      "customer_talk_pct": 55,
+      "rep_talk_sec": 13,
+      "customer_talk_sec": 16,
+      "turns": 10,
+      "longest_monologue": {
+        "role": "customer",
+        "sec": 8,
+        "start": 23
+      },
+      "interruptions": [
+        {
+          "at_sec": 3,
+          "who": "customer",
+          "note": "The customer's confused 'Haan?' overlaps with the beginning of the rep's next sentence."
+        }
+      ],
+      "n_interruptions": 1,
+      "pauses": [],
+      "n_pauses": 0,
+      "rep_questions_asked": 2,
+      "method": "turn spans on ASR-anchored timestamps"
+    }
+  },
+  {
+    "id": "AUD-20260530-WA0030",
+    "cost_inr_total": 37.6621,
+    "asr_aligned": true,
+    "asr_n_snapped": 53,
+    "asr_n_verified_fixed": 34,
+    "transcript": {
+      "call_type": "two_party_call",
+      "languages": [
+        "Hindi",
+        "English"
+      ],
+      "duration_estimate_sec": 149,
+      "overall_summary": "The sales representative, Muskan, called a customer, Ayush, regarding an inquiry for home interior design. The customer confirmed his 4BHK house construction is complete and requires full interior work, including lighting, cupboards, and false ceilings. The rep explained their services, materials (HDHMR with a 10-year warranty), and factory location, providing a rough estimate of 7-8 lakhs. The customer agreed to send his home plan via WhatsApp for a more accurate estimate and requested to see previous work samples.",
+      "utterances": [
+        {
+          "speaker_id": "S2",
+          "role": "customer",
+          "approx_start_sec": 19.92,
+          "text": "[inaudible]",
+          "text_en": "[inaudible]",
+          "approx_start_sec_est": 0.0,
+          "approx_start_sec_orig": 0.0,
+          "approx_start_sec_verified": true
+        },
+        {
+          "speaker_id": "S1",
+          "role": "sales_rep",
+          "approx_start_sec": 5.28,
+          "text": "Hello.",
+          "text_en": "Hello.",
+          "approx_start_sec_est": 5.28
+        },
+        {
+          "speaker_id": "S2",
+          "role": "customer",
+          "approx_start_sec": 5.28,
+          "text": "Hello.",
+          "text_en": "Hello.",
+          "approx_start_sec_est": 5.28
+        },
+        {
+          "speaker_id": "S1",
+          "role": "sales_rep",
+          "approx_start_sec": 7.84,
+          "text": "Hello.",
+          "text_en": "Hello.",
+          "approx_start_sec_est": 7.84
+        },
+        {
+          "speaker_id": "S2",
+          "role": "customer",
+          "approx_start_sec": 7.84,
+          "text": "Hello.",
+          "text_en": "Hello.",
+          "approx_start_sec_est": 7.84
+        },
+        {
+          "speaker_id": "S1",
+          "role": "sales_rep",
+          "approx_start_sec": 9.2,
+          "text": "Hello. Hello, good morning sir. Ayush ji bol rahe hain?",
+          "text_en": "Hello. Hello, good morning sir. Is this Ayush ji speaking?",
+          "approx_start_sec_est": 9.2
+        },
+        {
+          "speaker_id": "S2",
+          "role": "customer",
+          "approx_start_sec": 11.56,
+          "text": "Ji.",
+          "text_en": "Yes.",
+          "approx_start_sec_est": 11.56
+        },
+        {
+          "speaker_id": "S1",
+          "role": "sales_rep",
+          "approx_start_sec": 13.28,
+          "text": "Ji sir, main Muskan bol rahi thi R Angle Innovation Private Limited company Bhubaneswar se. Sir aapka",
+          "text_en": "Yes sir, this is Muskan calling from R Angle Innovation Private Limited company, Bhubaneswar. Sir, your",
+          "approx_start_sec_est": 13.28
+        },
+        {
+          "speaker_id": "S2",
+          "role": "customer",
+          "approx_start_sec": 17.0,
+          "text": "Aapka voice clear nahi aa raha hai.",
+          "text_en": "Your voice is not clear.",
+          "approx_start_sec_est": 17.0
+        },
+        {
+          "speaker_id": "S1",
+          "role": "sales_rep",
+          "approx_start_sec": 18.24,
+          "text": "Hello, sir ab aa raha hai voice? Hello?",
+          "text_en": "Hello, sir is my voice clear now? Hello?",
+          "approx_start_sec_est": 18.24
+        },
+        {
+          "speaker_id": "S2",
+          "role": "customer",
+          "approx_start_sec": 19.92,
+          "text": "Haan haan haan, hello.",
+          "text_en": "Yes, yes, yes, hello.",
+          "approx_start_sec_est": 19.92
+        },
+        {
+          "speaker_id": "S1",
+          "role": "sales_rep",
+          "approx_start_sec": 22.04,
+          "text": "Sir aapka inquiry aaya tha hamare paas home interior ke liye, full interior ke liye. To isiliye maine call kiya tha aapko.",
+          "text_en": "Sir, we had received your inquiry for home interior, for full interior. That's why I called you.",
+          "approx_start_sec_est": 22.04
+        },
+        {
+          "speaker_id": "S2",
+          "role": "customer",
+          "approx_start_sec": 26.04,
+          "text": "Ji, ji.",
+          "text_en": "Yes, yes.",
+          "approx_start_sec_est": 26.04
+        },
+        {
+          "speaker_id": "S1",
+          "role": "sales_rep",
+          "approx_start_sec": 26.96,
+          "text": "Ji sir, main jaan sakti hu sir abhi aapka construction chal raha hai ya over ho chuka hai ya kya, hum jaan sakti hu?",
+          "text_en": "Yes sir, can I know if your construction is ongoing or has it been completed, or what, can I know?",
+          "approx_start_sec_est": 26.96
+        },
+        {
+          "speaker_id": "S2",
+          "role": "customer",
+          "approx_start_sec": 32.36,
+          "text": "Nahi, hamara actually abhi construction complete ho chuka hai. Achha. Plaster vagera ho chuka hai.",
+          "text_en": "No, our construction is actually complete now. Okay. Plastering etc. is done.",
+          "approx_start_sec_est": 32.36
+        },
+        {
+          "speaker_id": "S1",
+          "role": "sales_rep",
+          "approx_start_sec": 37.0,
+          "text": "Achha achha achha.",
+          "text_en": "Okay okay okay.",
+          "approx_start_sec_est": 37.0
+        },
+        {
+          "speaker_id": "S2",
+          "role": "customer",
+          "approx_start_sec": 39.44,
+          "text": "Haan. Aur sir aapka requirement kya kya hai bata sakte hain?",
+          "text_en": "Yes. And sir, what are your requirements, can you tell me?",
+          "approx_start_sec_est": 39.44
+        },
+        {
+          "speaker_id": "S1",
+          "role": "sales_rep",
+          "approx_start_sec": 42.76,
+          "text": "Interior designing mein jo lighting vagera hoga aur cupboard vagera, ceiling, ye sab.",
+          "text_en": "In interior designing, the lighting etc., and cupboards etc., ceiling, all these things.",
+          "approx_start_sec_est": 42.76
+        },
+        {
+          "speaker_id": "S2",
+          "role": "customer",
+          "approx_start_sec": 58.04,
+          "text": "Achha, matlab false ceiling, cupboard aur kitchen sir, kitchen, TV unit, pooja unit?",
+          "text_en": "Okay, so false ceiling, cupboard and kitchen sir, kitchen, TV unit, pooja unit?",
+          "approx_start_sec_est": 48.0,
+          "approx_start_sec_orig": 48.0,
+          "approx_start_sec_verified": true
+        },
+        {
+          "speaker_id": "S1",
+          "role": "sales_rep",
+          "approx_start_sec": 62.24,
+          "text": "Haan haan. Haan total cupboard mein total. Haan haan.",
+          "text_en": "Yes yes. Yes, total in the cupboard, total. Yes yes.",
+          "approx_start_sec_est": 52.44,
+          "approx_start_sec_orig": 52.44,
+          "approx_start_sec_verified": true
+        },
+        {
+          "speaker_id": "S2",
+          "role": "customer",
+          "approx_start_sec": 64.88,
+          "text": "Achha aapka kitne room hai sir?",
+          "text_en": "Okay, how many rooms do you have, sir?",
+          "approx_start_sec_est": 54.88,
+          "approx_start_sec_orig": 54.88,
+          "approx_start_sec_verified": true
+        },
+        {
+          "speaker_id": "S1",
+          "role": "sales_rep",
+          "approx_start_sec": 66.84,
+          "text": "Hamara total four, chaar room hai.",
+          "text_en": "We have a total of four, four rooms.",
+          "approx_start_sec_est": 56.84,
+          "approx_start_sec_orig": 56.84,
+          "approx_start_sec_verified": true
+        },
+        {
+          "speaker_id": "S2",
+          "role": "customer",
+          "approx_start_sec": 68.8,
+          "text": "Achha, 4 BHK hai?",
+          "text_en": "Okay, it's a 4 BHK?",
+          "approx_start_sec_est": 58.88,
+          "approx_start_sec_orig": 58.88,
+          "approx_start_sec_verified": true
+        },
+        {
+          "speaker_id": "S1",
+          "role": "sales_rep",
+          "approx_start_sec": 70.56,
+          "text": "Haan. Aur ek dining cum living. Achha achha. Aur ek hamara jo hai kitchen. Hmm hmm hmm.",
+          "text_en": "Yes. And one dining cum living. Okay okay. And one is our kitchen. Hmm hmm hmm.",
+          "approx_start_sec_est": 60.4,
+          "approx_start_sec_orig": 60.4,
+          "approx_start_sec_verified": true
+        },
+        {
+          "speaker_id": "S2",
+          "role": "customer",
+          "approx_start_sec": 90.0,
+          "text": "Achha achha. Theek hai sir. To hum log ka jo factory hai sir, wo hai Mancheswar mein. Aur Mancheswar Bhubaneswar mein. Aur hamara jo display office hai wo Pahalo mein hai.",
+          "text_en": "Okay okay. Alright sir. So our factory, sir, is in Mancheswar. And Mancheswar, Bhubaneswar. And our display office is in Pahalo.",
+          "approx_start_sec_est": 68.36,
+          "approx_start_sec_orig": 68.36,
+          "approx_start_sec_verified": true
+        },
+        {
+          "speaker_id": "S1",
+          "role": "sales_rep",
+          "approx_start_sec": 96.08,
+          "text": "To kahan par?",
+          "text_en": "So where?",
+          "approx_start_sec_est": 76.04,
+          "approx_start_sec_orig": 76.04,
+          "approx_start_sec_verified": true
+        },
+        {
+          "speaker_id": "S2",
+          "role": "customer",
+          "approx_start_sec": 96.08,
+          "text": "Pahalo mein sir.",
+          "text_en": "In Pahalo, sir.",
+          "approx_start_sec_est": 76.04,
+          "approx_start_sec_orig": 76.04,
+          "approx_start_sec_verified": true
+        },
+        {
+          "speaker_id": "S1",
+          "role": "sales_rep",
+          "approx_start_sec": 98.6,
+          "text": "Pahalo, haan. Haan haan haan.",
+          "text_en": "Pahalo, yes. Yes yes yes.",
+          "approx_start_sec_est": 78.6,
+          "approx_start_sec_orig": 78.6,
+          "approx_start_sec_verified": true
+        },
+        {
+          "speaker_id": "S2",
+          "role": "customer",
+          "approx_start_sec": 98.6,
+          "text": "To aapka location to sir mujhe Rajpur dikha raha hai, to aap kab kis din aa payenge sir visit karne?",
+          "text_en": "So your location, sir, is showing as Rajpur to me, so when will you be able to come for a visit, sir?",
+          "approx_start_sec_est": 78.6,
+          "approx_start_sec_orig": 78.6,
+          "approx_start_sec_verified": true
+        },
+        {
+          "speaker_id": "S1",
+          "role": "sales_rep",
+          "approx_start_sec": 104.76,
+          "text": "Haan haan, main to Bhubaneswar mein hi rehta hu. Hmm hmm. Badgarh mein.",
+          "text_en": "Yes yes, I live in Bhubaneswar itself. Hmm hmm. In Badgarh.",
+          "approx_start_sec_est": 84.36,
+          "approx_start_sec_orig": 84.36,
+          "approx_start_sec_verified": true
+        },
+        {
+          "speaker_id": "S2",
+          "role": "customer",
+          "approx_start_sec": 109.88,
+          "text": "Achha achha achha.",
+          "text_en": "Okay okay okay.",
+          "approx_start_sec_est": 90.0,
+          "approx_start_sec_orig": 90.0,
+          "approx_start_sec_verified": true
+        },
+        {
+          "speaker_id": "S1",
+          "role": "sales_rep",
+          "approx_start_sec": 109.88,
+          "text": "To agar aap bolenge to main aapko location vagera send kar de rahi hu. Aap kis din aaj ya kal aa payenge visit karne to better hota.",
+          "text_en": "So if you say so, I will send you the location and all. If you could come to visit today or tomorrow, it would be better.",
+          "approx_start_sec_est": 90.0,
+          "approx_start_sec_orig": 90.0,
+          "approx_start_sec_verified": true
+        },
+        {
+          "speaker_id": "S2",
+          "role": "customer",
+          "approx_start_sec": 93.76,
+          "text": "Aaj ya kal to nahi, main thoda abhi teen tarikh thoda busy hu, uske baad.",
+          "text_en": "Not today or tomorrow, I am a bit busy until the 3rd, after that.",
+          "approx_start_sec_est": 93.76
+        },
+        {
+          "speaker_id": "S1",
+          "role": "sales_rep",
+          "approx_start_sec": 126.72,
+          "text": "Achha achha. Theek hai sir. Achha aap aapka matlab costing vagera kya kaise rehta hai?",
+          "text_en": "Okay okay. Alright sir. Okay, what about your costing and all, how is it?",
+          "approx_start_sec_est": 96.72,
+          "approx_start_sec_orig": 96.72,
+          "approx_start_sec_verified": true
+        },
+        {
+          "speaker_id": "S2",
+          "role": "customer",
+          "approx_start_sec": 132.24,
+          "text": "Jaise matlab sir sabka hamara square feet hisab se hota hai. Aur material vagera bhi sab hum log provide karte hain. Hum log ka factory hai sir Mancheswar mein. To factory mein hi aapka production pura hota hai. Aur 2D, 3D sab design vagera bhi hum hi provide karte hain.",
+          "text_en": "Like, sir, everything of ours is based on square feet. And we also provide all the materials and everything. Our factory is in Mancheswar, sir. So your entire production happens in the factory itself. And we also provide all the 2D, 3D designs and everything.",
+          "approx_start_sec_est": 102.08,
+          "approx_start_sec_orig": 102.08,
+          "approx_start_sec_verified": true
+        },
+        {
+          "speaker_id": "S1",
+          "role": "sales_rep",
+          "approx_start_sec": 110.96,
+          "text": "Achha.",
+          "text_en": "Okay.",
+          "approx_start_sec_est": 110.96
+        },
+        {
+          "speaker_id": "S2",
+          "role": "customer",
+          "approx_start_sec": 151.16,
+          "text": "Aapko kuch bhi matlab karne ka zarurat nahi hai. Total hum log hi provide karte hain aur usko matlab aapka price jo rehta hai, us quotation usi mein include rehta hai. Uske baad aapko kuch extra cost bhi nahi lagta hai.",
+          "text_en": "You don't need to do anything. We provide everything in total and the price that you have, the quotation includes it. After that, you don't have any extra costs.",
+          "approx_start_sec_est": 110.96,
+          "approx_start_sec_orig": 110.96,
+          "approx_start_sec_verified": true
+        },
+        {
+          "speaker_id": "S1",
+          "role": "sales_rep",
+          "approx_start_sec": 167.6,
+          "text": "[inaudible]",
+          "text_en": "[inaudible]",
+          "approx_start_sec_est": 117.96,
+          "approx_start_sec_orig": 117.96,
+          "approx_start_sec_verified": true
+        },
+        {
+          "speaker_id": "S2",
+          "role": "customer",
+          "approx_start_sec": 159.84,
+          "text": "Aur hum log ka jo material rehta hai sir, wo HDHMR ka material rehta hai. Jisme sir aapka 10 years ka warranty rehta hai aur wo full termite proof, waterproof rehta hai. Aur hum log ka sir factory finish rehta hai. To jaise aapka water nahi, matlab water vagera ya termite ka aapko tension nahi rahega. Usme aapka bubbling vagera nahi hoga.",
+          "text_en": "And the material we use, sir, is HDHMR material. In which, sir, you get a 10-year warranty and it is fully termite-proof, waterproof. And ours, sir, has a factory finish. So like, you won't have to worry about water, I mean water or termites. There won't be any bubbling in it.",
+          "approx_start_sec_est": 120.0,
+          "approx_start_sec_orig": 120.0,
+          "approx_start_sec_verified": true
+        },
+        {
+          "speaker_id": "S1",
+          "role": "sales_rep",
+          "approx_start_sec": 184.44,
+          "text": "Achha, jitna maine bataya, itna jo pura work hai, isme estimate kitna aayega?",
+          "text_en": "Okay, for what I have mentioned, for this entire work, what will be the estimate?",
+          "approx_start_sec_est": 134.52,
+          "approx_start_sec_orig": 134.52,
+          "approx_start_sec_verified": true
+        },
+        {
+          "speaker_id": "S2",
+          "role": "customer",
+          "approx_start_sec": 187.04,
+          "text": "Estimate aapka around wahi sir 8, 7 to 8 lakhs rupees tak hum log ka starting rehta hai minimum for 4 BHK ka.",
+          "text_en": "Your estimate will be around, sir, 8, 7 to 8 lakhs rupees is our starting price, minimum for a 4 BHK.",
+          "approx_start_sec_est": 136.92,
+          "approx_start_sec_orig": 136.92,
+          "approx_start_sec_verified": true
+        },
+        {
+          "speaker_id": "S1",
+          "role": "sales_rep",
+          "approx_start_sec": 202.68,
+          "text": "Achha. Matlab total work?",
+          "text_en": "Okay. Meaning the total work?",
+          "approx_start_sec_est": 142.84,
+          "approx_start_sec_orig": 142.84,
+          "approx_start_sec_verified": true
+        },
+        {
+          "speaker_id": "S2",
+          "role": "customer",
+          "approx_start_sec": 202.68,
+          "text": "Haan haan haan.",
+          "text_en": "Yes yes yes.",
+          "approx_start_sec_est": 142.84,
+          "approx_start_sec_orig": 142.84,
+          "approx_start_sec_verified": true
+        },
+        {
+          "speaker_id": "S1",
+          "role": "sales_rep",
+          "approx_start_sec": 193.8,
+          "text": "7 to 8. Theek hai. Aap ek kaam kijiye, mujhe WhatsApp mein aapka previous work jo hoga, usse thoda bhej dijiye. Theek hai? Aur main aapko jo home plan hai, wo aapko bhej de raha hu. Aap thoda dekh ke thoda bata dena mujhe.",
+          "text_en": "7 to 8. Okay. You do one thing, send me some of your previous work on WhatsApp. Okay? And I am sending you the home plan. You can take a look and let me know.",
+          "approx_start_sec_est": 143.96,
+          "approx_start_sec_orig": 143.96,
+          "approx_start_sec_verified": true
+        },
+        {
+          "speaker_id": "S2",
+          "role": "customer",
+          "approx_start_sec": 214.88,
+          "text": "Theek hai sir. Theek hai sir. Aap ek kaam kijiye, home plan bhej dijiye. Main aapko estimate jitna hoga, wo bhi bhej deti hu.",
+          "text_en": "Okay sir. Okay sir. You do one thing, send the home plan. I will also send you the estimate.",
+          "approx_start_sec_est": 154.8,
+          "approx_start_sec_orig": 154.8,
+          "approx_start_sec_verified": true
+        },
+        {
+          "speaker_id": "S1",
+          "role": "sales_rep",
+          "approx_start_sec": 217.2,
+          "text": "Home plan matlab aapko bhej raha hu, lekin usme kya hua tha, jo plan hua tha, usme thoda thoda humne baad mein change kiya tha. Thoda matlab wahi area ke andar hi thoda thoda change hua tha.",
+          "text_en": "I am sending you the home plan, but what happened was, in the plan that was made, we made some small changes later. I mean, some small changes were made within that same area.",
+          "approx_start_sec_est": 158.16,
+          "approx_start_sec_orig": 158.16,
+          "approx_start_sec_verified": true
+        },
+        {
+          "speaker_id": "S2",
+          "role": "customer",
+          "approx_start_sec": 214.88,
+          "text": "Achha theek hai sir, wo mereko bata dijiyega to main us hisab se fir usko adjust kar dungi.",
+          "text_en": "Okay, alright sir, you can tell me that and I will adjust it accordingly.",
+          "approx_start_sec_est": 164.2,
+          "approx_start_sec_orig": 164.2,
+          "approx_start_sec_verified": true
+        },
+        {
+          "speaker_id": "S1",
+          "role": "sales_rep",
+          "approx_start_sec": 187.04,
+          "text": "Theek hai. Thoda estimate karke bata dena. Main aapko bol raha hu, bhej raha hu. Aap mujhe thoda WhatsApp mein message kar dijiye.",
+          "text_en": "Okay. Give me an estimate. I'm telling you, I'm sending it. You just message me on WhatsApp.",
+          "approx_start_sec_est": 167.04,
+          "approx_start_sec_orig": 167.04,
+          "approx_start_sec_verified": true
+        },
+        {
+          "speaker_id": "S2",
+          "role": "customer",
+          "approx_start_sec": 221.04,
+          "text": "Theek hai sir. Is number pe WhatsApp hai na aapka?",
+          "text_en": "Okay sir. You have WhatsApp on this number, right?",
+          "approx_start_sec_est": 170.84,
+          "approx_start_sec_orig": 170.84,
+          "approx_start_sec_verified": true
+        },
+        {
+          "speaker_id": "S1",
+          "role": "sales_rep",
+          "approx_start_sec": 262.88,
+          "text": "Haan haan, isme hi.",
+          "text_en": "Yes yes, on this one.",
+          "approx_start_sec_est": 172.84,
+          "approx_start_sec_orig": 172.84,
+          "approx_start_sec_verified": true
+        },
+        {
+          "speaker_id": "S2",
+          "role": "customer",
+          "approx_start_sec": 214.88,
+          "text": "Theek hai sir, main aapko bhej deti hu.",
+          "text_en": "Okay sir, I will send it to you.",
+          "approx_start_sec_est": 174.2,
+          "approx_start_sec_orig": 174.2,
+          "approx_start_sec_verified": true
+        },
+        {
+          "speaker_id": "S1",
+          "role": "sales_rep",
+          "approx_start_sec": 266.12,
+          "text": "Theek hai. Theek hai. Okay. Thanks.",
+          "text_en": "Okay. Okay. Okay. Thanks.",
+          "approx_start_sec_est": 176.08,
+          "approx_start_sec_orig": 176.08,
+          "approx_start_sec_verified": true
+        },
+        {
+          "speaker_id": "S2",
+          "role": "customer",
+          "approx_start_sec": 217.2,
+          "text": "Theek hai. Okay. Thank you. Okay.",
+          "text_en": "Okay. Okay. Thank you. Okay.",
+          "approx_start_sec_est": 178.0,
+          "approx_start_sec_orig": 178.0,
+          "approx_start_sec_verified": true
+        }
+      ],
+      "asr_aligned": true,
+      "asr_n_snapped": 53,
+      "asr_n_words": 682,
+      "asr_status": "ok"
+    },
+    "scorecard": {
+      "scores": {
+        "opening_rapport": 6,
+        "needs_discovery": 5,
+        "product_pitch": 4,
+        "objection_handling": null,
+        "closing_next_step": 7,
+        "listening_talk_balance": 7,
+        "empathy_tone": 6,
+        "professionalism": 7
+      },
+      "evidence": {
+        "opening_rapport": {
+          "at_sec": 9.2,
+          "quote": "Hello. Hello, good morning sir. Ayush ji bol rahe hain?",
+          "why": "The rep started with a polite greeting and confirmed the customer's identity, which is a good start, despite some initial 'hello' exchanges."
+        },
+        "needs_discovery": {
+          "at_sec": 26.96,
+          "quote": "Ji sir, main jaan sakti hu sir abhi aapka construction chal raha hai ya over ho chuka hai ya kya, hum jaan sakti hu?",
+          "why": "The rep asked about the construction status, which is a relevant discovery question. However, the customer then took over the discovery process, asking about the rep's requirements and home details, indicating the rep didn't fully lead this phase."
+        },
+        "product_pitch": {
+          "at_sec": 102.04,
+          "quote": "Jaise matlab sir sabka hamara square feet hisab se hota hai. Aur material vagera bhi sab hum log provide karte hain. Hum log ka factory hai sir Mancheswar mein. To factory mein hi aapka production pura hota hai. Aur 2D, 3D sab design vagera bhi hum hi provide karte hain.",
+          "why": "The product pitch was delivered by the customer, not the sales rep. The customer explained their company's process, materials, and warranty. The rep only interjected with 'Achha' and questions about estimates."
+        },
+        "objection_handling": {
+          "at_sec": 93.76,
+          "quote": "Aaj ya kal to nahi, main thoda abhi teen tarikh thoda busy hu, uske baad.",
+          "why": "The customer raised a scheduling conflict, but the rep did not attempt to overcome this objection or propose alternative solutions. Instead, the rep immediately shifted to asking about costing."
+        },
+        "closing_next_step": {
+          "at_sec": 143.92,
+          "quote": "7 to 8. Theek hai. Aap ek kaam kijiye, mujhe WhatsApp mein aapka previous work jo hoga, usse thoda bhej dijiye. Theek hai? Aur main aapko jo home plan hai, wo aapko bhej de raha hu. Aap thoda dekh ke thoda bata dena mujhe.",
+          "why": "The rep clearly outlined the next steps: the customer sending previous work samples and the rep sending the home plan for an estimate. This is a good, concrete close."
+        },
+        "listening_talk_balance": {
+          "at_sec": 102.04,
+          "quote": "Jaise matlab sir sabka hamara square feet hisab se hota hai. Aur material vagera bhi sab hum log provide karte hain. Hum log ka factory hai sir Mancheswar mein. To factory mein hi aapka production pura hota hai. Aur 2D, 3D sab design vagera bhi hum hi provide karte hain.",
+          "why": "The customer spoke significantly more than the rep (71% customer talk vs 29% rep talk), indicating the rep was listening more than talking. However, the customer also took over the product pitch, which suggests the rep could have guided the conversation more."
+        },
+        "empathy_tone": {
+          "at_sec": 18.28,
+          "quote": "Hello, sir ab aa raha hai voice? Hello?",
+          "why": "The rep quickly addressed the customer's concern about voice clarity, showing attentiveness and a willingness to ensure clear communication."
+        },
+        "professionalism": {
+          "at_sec": 13.32,
+          "quote": "Ji sir, main Muskan bol rahi thi R Angle Innovation Private Limited company Bhubaneswar se. Sir aapka",
+          "why": "The rep introduced herself and her company clearly. She maintained a polite and respectful tone throughout the call, using 'sir' frequently."
+        }
+      },
+      "rep_talk_ratio_pct": 29,
+      "overall_score": 5.8,
+      "one_line_verdict": "The sales rep was polite and established clear next steps, but struggled to lead the discovery and product pitch, resulting in the customer taking control of the conversation."
+    },
+    "sentiment": {
+      "customer_sentiment_overall": "positive",
+      "customer_sentiment_score": 0.8,
+      "sentiment_arc": [
+        {
+          "phase": "opening",
+          "at_sec": 17.0,
+          "sentiment": "negative",
+          "note": "Customer expresses difficulty hearing the rep."
+        },
+        {
+          "phase": "discovery",
+          "at_sec": 26.04,
+          "sentiment": "neutral",
+          "note": "Customer confirms inquiry and answers questions about construction status."
+        },
+        {
+          "phase": "discovery",
+          "at_sec": 39.44,
+          "sentiment": "positive",
+          "note": "Customer actively engages by asking about the rep's requirements."
+        },
+        {
+          "phase": "pitch",
+          "at_sec": 68.52,
+          "sentiment": "positive",
+          "note": "Customer listens to the rep's explanation of factory and office locations."
+        },
+        {
+          "phase": "objection",
+          "at_sec": 93.76,
+          "sentiment": "neutral",
+          "note": "Customer states unavailability for a visit in the immediate future."
+        },
+        {
+          "phase": "pitch",
+          "at_sec": 102.04,
+          "sentiment": "positive",
+          "note": "Customer listens to the rep's detailed explanation of costing, materials, and services."
+        },
+        {
+          "phase": "close",
+          "at_sec": 143.92,
+          "sentiment": "positive",
+          "note": "Customer agrees to send the home plan and requests previous work samples."
+        },
+        {
+          "phase": "close",
+          "at_sec": 174.24,
+          "sentiment": "positive",
+          "note": "Customer confirms sending the home plan via WhatsApp."
+        }
+      ],
+      "emotion_timeline": [
+        {
+          "at_sec": 17.0,
+          "who": "customer",
+          "emotion": "frustration",
+          "evidence": "Aapka voice clear nahi aa raha hai. (Your voice is not clear.)"
+        },
+        {
+          "at_sec": 39.44,
+          "who": "customer",
+          "emotion": "curiosity",
+          "evidence": "Haan. Aur sir aapka requirement kya kya hai bata sakte hain? (Yes. And sir, what are your requirements, can you tell me?)"
+        },
+        {
+          "at_sec": 93.76,
+          "who": "customer",
+          "emotion": "neutral",
+          "evidence": "Aaj ya kal to nahi, main thoda abhi teen tarikh thoda busy hu, uske baad. (Not today or tomorrow, I am a bit busy until the 3rd, after that.)"
+        },
+        {
+          "at_sec": 134.52,
+          "who": "customer",
+          "emotion": "inquisitiveness",
+          "evidence": "Achha, jitna maine bataya, itna jo pura work hai, isme estimate kitna aayega? (Okay, for what I have mentioned, for this entire work, what will be the estimate?)"
+        },
+        {
+          "at_sec": 143.92,
+          "who": "customer",
+          "emotion": "cooperative",
+          "evidence": "7 to 8. Theek hai. Aap ek kaam kijiye, mujhe WhatsApp mein aapka previous work jo hoga, usse thoda bhej dijiye. Theek hai? Aur main aapko jo home plan hai, wo aapko bhej de raha hu. Aap thoda dekh ke thoda bata dena mujhe. (7 to 8. Okay. You do one thing, send me some of your previous work on WhatsApp. Okay? And I am sending you the home plan. You can take a look and let me know.)"
+        }
+      ],
+      "key_positive_moments": [
+        {
+          "at_sec": 39.44,
+          "note": "Customer takes initiative to ask about the rep's requirements, showing engagement."
+        },
+        {
+          "at_sec": 143.92,
+          "note": "Customer proposes a clear next step by offering to send the home plan and asking for previous work samples."
+        },
+        {
+          "at_sec": 164.12,
+          "note": "Customer shows flexibility and willingness to adjust based on changes in the home plan."
+        }
+      ],
+      "key_negative_moments": [
+        {
+          "at_sec": 17.0,
+          "note": "Customer initially struggles to hear the rep, causing a slight communication barrier."
+        }
+      ],
+      "rep_tone_assessment": "The rep maintained a professional and informative tone throughout the call. They were patient when the customer had difficulty hearing and provided clear explanations of their services and pricing. The rep was also proactive in suggesting next steps, demonstrating a helpful and organized approach."
+    },
+    "structure": {
+      "phases": [
+        {
+          "phase": "opening",
+          "present": true,
+          "at_sec": 5,
+          "quality": 6,
+          "note": "The rep introduced herself and the company, and stated the purpose of the call (inquiry for home interior). There was a slight issue with voice clarity initially."
+        },
+        {
+          "phase": "discovery",
+          "present": true,
+          "at_sec": 27,
+          "quality": 7,
+          "note": "The rep asked about the construction status and then the customer's requirements (lighting, cupboards, ceiling). The customer also clarified the number of rooms and type of house (4 BHK)."
+        },
+        {
+          "phase": "pitch",
+          "present": true,
+          "at_sec": 102,
+          "quality": 7,
+          "note": "The customer (acting as the rep in this transcript) explained their services, materials (HDHMR, 10-year warranty, termite/waterproof), factory location, and design services. They also provided a rough estimate."
+        },
+        {
+          "phase": "objection_handling",
+          "present": false,
+          "at_sec": null,
+          "quality": null,
+          "note": "No explicit objections were raised by the customer (who is the rep in this scenario)."
+        },
+        {
+          "phase": "close",
+          "present": true,
+          "at_sec": 144,
+          "quality": 8,
+          "note": "The customer (rep) proposed sending the home plan and asked for previous work samples. The rep (customer) agreed to send the estimate and asked for the home plan. A clear next step was established (WhatsApp exchange)."
+        }
+      ],
+      "phases_present_count": 4,
+      "followed_sequence": true,
+      "issues": [
+        "The roles in the transcript are reversed, with the customer acting as the sales rep and vice versa for the pitch and some discovery."
+      ],
+      "verdict": "Followed 4/5 stages; objection handling was not present as no objections were raised. The sequence was generally followed, but the roles were reversed for the pitch."
+    },
+    "objection": {
+      "objections": [
+        {
+          "at_sec": 17,
+          "objection": "Customer states the sales rep's voice is not clear.",
+          "how_handled": "Sales rep immediately asks if the voice is clear now.",
+          "handled_effectively": true
+        },
+        {
+          "at_sec": 94,
+          "objection": "Customer is busy and cannot visit today or tomorrow, stating they are busy until the 3rd.",
+          "how_handled": "Sales rep acknowledges the customer's unavailability and then shifts to discussing costing, which is a good way to keep the conversation going and gather more information.",
+          "handled_effectively": true
+        }
+      ],
+      "buying_signals": [
+        {
+          "at_sec": 32,
+          "signal": "Customer confirms construction is complete and plastering is done, indicating readiness for interior work."
+        },
+        {
+          "at_sec": 39,
+          "signal": "Customer asks about the sales rep's requirements for interior designing, showing engagement and interest in the services."
+        },
+        {
+          "at_sec": 48,
+          "signal": "Customer specifies desired interior elements like false ceiling, cupboard, kitchen, TV unit, and pooja unit, indicating clear needs."
+        },
+        {
+          "at_sec": 55,
+          "signal": "Customer asks about the number of rooms, suggesting they are thinking about the scope of work for their own home."
+        },
+        {
+          "at_sec": 134,
+          "signal": "Customer asks for an estimate for the entire work, indicating a serious consideration of the service."
+        },
+        {
+          "at_sec": 144,
+          "signal": "Customer requests previous work samples and offers to send their home plan for an estimate, showing strong intent to move forward."
+        }
+      ],
+      "red_flags": [],
+      "outcome": "next_step_set",
+      "conversion_likelihood_pct": 80,
+      "recommended_next_action": "Send previous work samples via WhatsApp and follow up on the home plan shared by the customer to provide a detailed estimate. Schedule a follow-up call to discuss the estimate and design options after the customer has reviewed the materials."
+    },
+    "winback": {
+      "burnt_customer": true,
+      "trust_concerns": [
+        {
+          "at_sec": 111,
+          "concern": "fears budget will be inflated later",
+          "customer_quote": "You don't need to do anything. We provide everything in total and the price that you have, the quotation includes it. After that, you don't have any extra costs.",
+          "how_rep_answered": "The customer (S2) is actually the one addressing this concern, stating that their quotation includes everything and there are no extra costs.",
+          "rep_handled_well": true,
+          "ideal_company_answer": "Our pricing is fixed and locked once the quotation is approved. We believe in complete transparency, so the price you see in your detailed quotation is the final price you pay, with no hidden charges or mid-project inflation. We itemize all materials and labor upfront.",
+          "gap": "The rep (S1) did not explicitly state this, but the customer (S2) proactively addressed it, which is a positive sign for the company's standard practice."
+        },
+        {
+          "at_sec": 120,
+          "concern": "quality and durability of materials",
+          "customer_quote": "And the material we use, sir, is HDHMR material. In which, sir, you get a 10-year warranty and it is fully termite-proof, waterproof. And ours, sir, has a factory finish. So like, you won't have to worry about water, I mean water or termites. There won't be any bubbling in it.",
+          "how_rep_answered": "The customer (S2) again proactively addressed this, detailing the material (HDHMR), 10-year warranty, termite-proof, waterproof features, and factory finish to prevent bubbling.",
+          "rep_handled_well": true,
+          "ideal_company_answer": "We use only high-grade HDHMR material, which comes with a robust 10-year warranty, guaranteeing it's fully termite-proof and waterproof. Our factory-finished products ensure superior quality and durability, eliminating concerns like bubbling or warping. We also welcome you to visit our factory in Mancheswar to see our production process and material quality firsthand.",
+          "gap": "The rep (S1) did not explicitly state this, but the customer (S2) proactively addressed it, which is a positive sign for the company's standard practice. Adding an open factory visit would further solidify trust."
+        }
+      ],
+      "summary": "The customer (S2) proactively addressed potential trust concerns regarding budget inflation and material quality/durability, indicating a positive and transparent company culture. The rep (S1) did not need to intervene on these specific points as the customer (S2) effectively communicated the company's policies and guarantees. The one move that would have sealed it for the rep (S1) would be to explicitly invite the customer to visit their factory to verify the quality and production process, reinforcing the claims made by S2."
+    },
+    "coaching": {
+      "top_strengths": [
+        {
+          "at_sec": 22,
+          "point": "The rep clearly stated the purpose of the call, referencing the customer's inquiry, which immediately establishes relevance and context.",
+          "quote": "Sir, we had received your inquiry for home interior, for full interior. That's why I called you."
+        },
+        {
+          "at_sec": 27,
+          "point": "The rep asked a relevant qualifying question early in the call to understand the project stage, which is crucial for interior design services.",
+          "quote": "Yes sir, can I know if your construction is ongoing or has it been completed, or what, can I know?"
+        },
+        {
+          "at_sec": 144,
+          "point": "The rep took initiative to move the conversation forward by suggesting sending the home plan and asking for previous work samples, demonstrating a clear next step.",
+          "quote": "Okay. You do one thing, send me some of your previous work on WhatsApp. Okay? And I am sending you the home plan. You can take a look and let me know."
+        }
+      ],
+      "top_improvements": [
+        {
+          "at_sec": 39,
+          "issue": "The rep allowed the customer to take control of the questioning, asking 'And sir, what are your requirements, can you tell me?' which is a question the rep should be asking.",
+          "why_it_matters": "This shifts the dynamic, making the customer lead the discovery process instead of the rep. It can lead to less structured information gathering and missed opportunities to uncover deeper needs.",
+          "fix": "Instead of waiting for the customer to ask, the rep should have proactively asked open-ended questions about their requirements. For example, 'Could you tell me a bit more about what you envision for your home's interior?' or 'What specific areas are you looking to focus on for the interior design?'",
+          "drill": "Practice a 'Discovery Question Chain' drill: Start with a broad question about the project, and then follow up with 2-3 specific, open-ended questions to delve deeper into their needs (e.g., 'What's important to you in terms of style?', 'Are there any specific functionalities you're hoping to achieve?')."
+        },
+        {
+          "at_sec": 96,
+          "issue": "The rep asked about costing ('Achha aap aapka matlab costing vagera kya kaise rehta hai?') after the customer expressed being busy, which sounds like a desperate attempt to keep the conversation going rather than a strategic move.",
+          "why_it_matters": "Asking about pricing without fully understanding the scope or having established value can make the rep seem transactional and less focused on the customer's needs. It also puts the rep in a reactive position.",
+          "fix": "After the customer mentioned being busy, the rep should have focused on scheduling the next step (sending information, setting a follow-up call) rather than immediately jumping to pricing. A better approach would be: 'Understood, you're busy until the 3rd. How about I send you some examples of our work and a brief overview of our process via WhatsApp, and we can schedule a quick call after the 3rd to discuss your specific requirements and pricing in more detail?'",
+          "drill": "Role-play 'Handling the 'Busy' Objection': Practice acknowledging the customer's busy schedule, then immediately pivoting to proposing a clear, low-commitment next step that keeps the process moving forward without forcing a premature discussion on price."
+        },
+        {
+          "at_sec": 134,
+          "issue": "The rep asked for an estimate based on a vague description ('jitna maine bataya, itna jo pura work hai, isme estimate kitna aayega?'), which is too broad and doesn't allow for an accurate quote.",
+          "why_it_matters": "Asking for a broad estimate without detailed information can lead to inaccurate pricing, setting false expectations, or making the rep appear unprepared. It also misses an opportunity to gather more specific details that would help tailor the solution.",
+          "fix": "Instead of asking for a general estimate, the rep should have said: 'To give you an accurate estimate, I'll need to understand the specific dimensions and your preferences for each area. Could we schedule a brief follow-up call or a site visit to go through those details? In the meantime, I can share a general pricing guide for similar 4BHK projects.'",
+          "drill": "Practice 'Qualifying for an Estimate': Create a checklist of 3-5 key pieces of information needed before providing any estimate (e.g., specific rooms, desired materials, timeline, budget range). Role-play asking for these details when a customer requests a price."
+        }
+      ],
+      "exemplar_quote": {
+        "at_sec": 22,
+        "quote": "Sir, we had received your inquiry for home interior, for full interior. That's why I called you."
+      },
+      "antipattern_quote": {
+        "at_sec": 39,
+        "quote": "And sir, what are your requirements, can you tell me?"
+      },
+      "one_thing_to_change": "Take control of the discovery process by proactively asking specific, open-ended questions about the customer's needs and vision, rather than waiting for them to volunteer information or lead the questioning."
+    },
+    "crosscheck": {
+      "agreement_score": 0.5,
+      "agreements": [
+        {
+          "at_sec": 17,
+          "point": "Both independently flagged the customer's initial communication issue/frustration regarding the rep's voice clarity."
+        },
+        {
+          "at_sec": 39,
+          "point": "Both noted the customer's increased engagement and curiosity, specifically when asking about requirements or estimates."
+        },
+        {
+          "at_sec": 144,
+          "point": "Both observed the customer's cooperative and thoughtful demeanor towards the end of the call, agreeing on next steps and processing information."
+        }
+      ],
+      "divergences": [
+        {
+          "at_sec": 111,
+          "audio_says": "customer: Hesitation (Pace slows, slight stammer and filler sounds ('uh') before declining the immediate meeting.)",
+          "text_says": "customer: neutral (Customer states unavailability for a visit in the immediate future.)",
+          "likely_explanation": "The audio agent picked up on vocal cues (pauses, fillers) indicating internal processing and slight reluctance, while the text agent focused solely on the literal meaning of the words, which were a straightforward statement of unavailability.",
+          "coaching_value": "Rep should be aware that even a 'neutral' verbal objection might be accompanied by underlying hesitation. Acknowledge the customer's busyness but also offer flexible alternatives or ask if there's a better time/method to connect, rather than just accepting the 'no' at face value."
+        },
+        {
+          "at_sec": 120,
+          "audio_says": "customer: Curiosity (Pitch rises on the question about cost, pace quickens, indicating a shift to a key point of interest.)",
+          "text_says": "customer: inquisitiveness (Achha, jitna maine bataya, itna jo pura work hai, isme estimate kitna aayega? (Okay, for what I have mentioned, for this entire work, what will be the estimate?))",
+          "likely_explanation": "While both identify curiosity/inquisitiveness, the audio agent emphasizes the 'shift' and 'key point of interest' through vocal dynamics, suggesting a more heightened emotional state than just a simple question. The text agent's 'inquisitiveness' is a direct interpretation of the question itself.",
+          "coaching_value": "Rep should recognize that when a customer's voice indicates heightened interest (like a quicker pace or rising pitch on a question), it's a prime opportunity to provide clear, concise, and compelling information, as this is a critical decision-making point for the customer."
+        }
+      ],
+      "confidence_in_emotion_read": "high",
+      "verdict": "We can trust the emotion read as both agents show strong agreement on key emotional shifts and overall sentiment. A human should listen to the customer's response around 111 seconds to understand the nuance between a neutral statement and underlying hesitation, which could be a valuable coaching moment for the rep."
+    },
+    "audio_emotion": {
+      "speakers": [
+        {
+          "role": "rep",
+          "baseline_voice": "Female, medium-high pitch, clear and articulate. Generally maintains a steady, professional pace and a warm, pleasant tone."
+        },
+        {
+          "role": "customer",
+          "baseline_voice": "Male, medium-low pitch, somewhat soft volume. Speaks at a measured, slightly slow pace with a generally neutral and thoughtful tone."
+        }
+      ],
+      "emotion_timeline": [
+        {
+          "at_sec": 0,
+          "who": "customer",
+          "emotion": "Neutral",
+          "intensity": 0.4,
+          "valence": 0.0,
+          "arousal": 0.2,
+          "vocal_cue": "Soft, low-pitched, slightly muffled initial response."
+        },
+        {
+          "at_sec": 13,
+          "who": "rep",
+          "emotion": "Engaged",
+          "intensity": 0.6,
+          "valence": 0.5,
+          "arousal": 0.5,
+          "vocal_cue": "Pace quickens slightly, pitch rises with a warm, bright tone as she states the reason for the call."
+        },
+        {
+          "at_sec": 22,
+          "who": "rep",
+          "emotion": "Uncertainty",
+          "intensity": 0.4,
+          "valence": -0.1,
+          "arousal": 0.3,
+          "vocal_cue": "Slight hesitation and a questioning, upward inflection as she asks about the customer's voice clarity."
+        },
+        {
+          "at_sec": 39,
+          "who": "customer",
+          "emotion": "Thoughtful",
+          "intensity": 0.5,
+          "valence": 0.1,
+          "arousal": 0.2,
+          "vocal_cue": "Slow, deliberate pace with slight pauses, indicating consideration of the question."
+        },
+        {
+          "at_sec": 52,
+          "who": "rep",
+          "emotion": "Enthusiasm",
+          "intensity": 0.6,
+          "valence": 0.6,
+          "arousal": 0.6,
+          "vocal_cue": "Voice becomes brighter and slightly louder, with a faster pace when describing the company's services."
+        },
+        {
+          "at_sec": 61,
+          "who": "customer",
+          "emotion": "Interested",
+          "intensity": 0.5,
+          "valence": 0.4,
+          "arousal": 0.4,
+          "vocal_cue": "Slightly more animated tone and faster pace as he lists his requirements, showing engagement."
+        },
+        {
+          "at_sec": 111,
+          "who": "customer",
+          "emotion": "Hesitation",
+          "intensity": 0.6,
+          "valence": -0.2,
+          "arousal": 0.3,
+          "vocal_cue": "Pace slows, slight stammer and filler sounds ('uh') before declining the immediate meeting."
+        },
+        {
+          "at_sec": 120,
+          "who": "customer",
+          "emotion": "Curiosity",
+          "intensity": 0.7,
+          "valence": 0.3,
+          "arousal": 0.5,
+          "vocal_cue": "Pitch rises on the question about cost, pace quickens, indicating a shift to a key point of interest."
+        },
+        {
+          "at_sec": 144,
+          "who": "rep",
+          "emotion": "Confident",
+          "intensity": 0.7,
+          "valence": 0.6,
+          "arousal": 0.6,
+          "vocal_cue": "Maintains a firm, clear, and steady tone while explaining the warranty and material quality, projecting assurance."
+        },
+        {
+          "at_sec": 167,
+          "who": "customer",
+          "emotion": "Contemplative",
+          "intensity": 0.5,
+          "valence": 0.0,
+          "arousal": 0.2,
+          "vocal_cue": "Slow, soft-spoken repetition of the price range, indicating he is processing the information."
+        }
+      ],
+      "vocal_events": [
+        {
+          "at_sec": 20,
+          "type": "interruption",
+          "who": "customer",
+          "note": "Customer interrupts the rep to state that her voice is not clear."
+        },
+        {
+          "at_sec": 111,
+          "type": "overlap",
+          "who": "customer",
+          "note": "Customer begins speaking just as the rep finishes her question, indicating eagerness to respond."
+        }
+      ],
+      "speaker_summaries": [
+        {
+          "who": "rep",
+          "overall_tone": "Professional, warm, and consistently helpful. She maintained a positive and engaging vocal quality throughout the call.",
+          "energy": "medium",
+          "emotional_shift": "Started with a standard, polite opening, became more enthusiastic and confident when discussing product features, and ended on a helpful, accommodating note."
+        },
+        {
+          "who": "customer",
+          "overall_tone": "Cautious, thoughtful, and pragmatic. His voice was generally soft and measured, reflecting a careful and considered approach.",
+          "energy": "low",
+          "emotional_shift": "Began with a neutral, slightly distant tone. Showed increased interest and engagement when discussing his specific needs and the project cost, before returning to a thoughtful, planning-oriented tone."
+        }
+      ],
+      "customer_overall_valence": 0.1,
+      "rep_overall_warmth": 0.8,
+      "headline": "A warm, professional rep engages a cautious but interested customer, successfully moving the conversation toward a concrete next step."
+    },
+    "metrics": {
+      "duration_sec": 273,
+      "rep_talk_pct": 29,
+      "customer_talk_pct": 71,
+      "rep_talk_sec": 80,
+      "customer_talk_sec": 193,
+      "turns": 53,
+      "longest_monologue": {
+        "role": "customer",
+        "sec": 95,
+        "start": 178.0
+      },
+      "interruptions": [
+        {
+          "at_sec": 20,
+          "who": "customer",
+          "note": "Customer interrupts the rep to state that her voice is not clear."
+        },
+        {
+          "at_sec": 111,
+          "who": "customer",
+          "note": "Customer begins speaking just as the rep finishes her question, indicating eagerness to respond."
+        }
+      ],
+      "n_interruptions": 2,
+      "pauses": [],
+      "n_pauses": 0,
+      "rep_questions_asked": 8,
+      "method": "turn spans on ASR-anchored timestamps"
+    }
+  },
+  {
+    "id": "AUD-20260530-WA0036",
+    "cost_inr_total": 64.6715,
+    "asr_aligned": true,
+    "asr_n_snapped": 27,
+    "asr_n_verified_fixed": null,
+    "transcript": {
+      "call_type": "two_party_call",
+      "languages": [
+        "Odia",
+        "English"
+      ],
+      "duration_estimate_sec": 308,
+      "overall_summary": "The customer (S1) calls the sales representative (S2) of an interior design company to discuss the requirements for their new 3BHK flat in the Spring Villae Green project in Tamando, Bhubaneswar. The customer details a comprehensive list of furniture and fixtures needed, including a shoe rack, TV unit, bar unit, bed-cum-sofa, crockery unit, modular kitchen, wardrobes, beds, bathroom partitions, and false ceilings. The sales rep explains her company's process, mentioning their Bhubaneswar-based factory, machine-made products, and a 10-year warranty. They agree that the sales rep will provide a detailed quotation after the customer sends the floor plan via WhatsApp, and they can then negotiate and finalize the scope and price.",
+      "utterances": [
+        {
+          "speaker_id": "S2",
+          "role": "sales_rep",
+          "approx_start_sec": 0.0,
+          "text": "prathame apan ko enter karu karu gote shoe rack hebo sethire storage unit tike rahibo",
+          "text_en": "First, as you enter, there will be a shoe rack with a small storage unit in it.",
+          "approx_start_sec_est": 0.0
+        },
+        {
+          "speaker_id": "S1",
+          "role": "customer",
+          "approx_start_sec": 2.28,
+          "text": "Shoe rack rahibo plus sethire bhi storage rahibo upara storage rahibo trolley bag e sabu rahibo plus sethire gote choto gote mirror type lagiba jouthire vanity bag vagera rakhibe jaha bujhi",
+          "text_en": "There will be a shoe rack, plus storage in it, storage above, for trolley bags and all that, plus a small mirror type thing will be installed where you can keep a vanity bag and all, as I understand.",
+          "approx_start_sec_est": 2.96
+        },
+        {
+          "speaker_id": "S2",
+          "role": "sales_rep",
+          "approx_start_sec": 10.92,
+          "text": "Thik achi seita amara rahibo front re pasi pasi",
+          "text_en": "Okay, that will be in the front as you enter.",
+          "approx_start_sec_est": 11
+        },
+        {
+          "speaker_id": "S1",
+          "role": "customer",
+          "approx_start_sec": 12.96,
+          "text": "Front re rahibo",
+          "text_en": "It will be in the front.",
+          "approx_start_sec_est": 13
+        },
+        {
+          "speaker_id": "S2",
+          "role": "sales_rep",
+          "approx_start_sec": 13.92,
+          "text": "Thik achi tapare bhitare gale hall re rahibo TV unit.",
+          "text_en": "Okay, then when you go inside, there will be a TV unit in the hall.",
+          "approx_start_sec_est": 14
+        },
+        {
+          "speaker_id": "S1",
+          "role": "customer",
+          "approx_start_sec": 17.04,
+          "text": "Hall re TV unit aibo. Ha. Plus apan kara gote bar unit rahibo.",
+          "text_en": "A TV unit will come in the hall. Yes. Plus, you will have a bar unit.",
+          "approx_start_sec_est": 17
+        },
+        {
+          "speaker_id": "S2",
+          "role": "sales_rep",
+          "approx_start_sec": 20.96,
+          "text": "Thik achi.",
+          "text_en": "Okay.",
+          "approx_start_sec_est": 21
+        },
+        {
+          "speaker_id": "S1",
+          "role": "customer",
+          "approx_start_sec": 22.12,
+          "text": "Au bar unit rahibo ta baad au kana sofa padibo bed cum sofa.",
+          "text_en": "And a bar unit will be there, apart from that, what else, a sofa will be there, a bed cum sofa.",
+          "approx_start_sec_est": 22
+        },
+        {
+          "speaker_id": "S2",
+          "role": "sales_rep",
+          "approx_start_sec": 22.12,
+          "text": "Thik achi.",
+          "text_en": "Okay.",
+          "approx_start_sec_est": 26
+        },
+        {
+          "speaker_id": "S1",
+          "role": "customer",
+          "approx_start_sec": 39.84,
+          "text": "Au kana ta bhitare thila. Ha. Au crockery unit.",
+          "text_en": "And what else was inside it. Yes. And a crockery unit.",
+          "approx_start_sec_est": 30.04,
+          "approx_start_sec_orig": 30.0,
+          "approx_start_sec_verified": true
+        },
+        {
+          "speaker_id": "S2",
+          "role": "sales_rep",
+          "approx_start_sec": 44.96,
+          "text": "Hm. Se rahibo. Modular kitchen rahibo tapare.",
+          "text_en": "Hm. That will be there. Then a modular kitchen will be there.",
+          "approx_start_sec_est": 32.96,
+          "approx_start_sec_orig": 34.96,
+          "approx_start_sec_verified": true
+        },
+        {
+          "speaker_id": "S1",
+          "role": "customer",
+          "approx_start_sec": 44.96,
+          "text": "Ha. Modular kitchen rahibo. Hm. Au tintang bed ra bed re wardrobe habo. Hm. Au wardrobe habo plus bed padibo. Gote bed re king size bed au dita bedroom re queen size bed.",
+          "text_en": "Yes. A modular kitchen will be there. Hm. And in all three beds, there will be a wardrobe in the bed. Hm. And a wardrobe will be there plus a bed will be there. In one bed, a king-size bed, and in the other two bedrooms, a queen-size bed.",
+          "approx_start_sec_est": 36.0,
+          "approx_start_sec_orig": 35.12,
+          "approx_start_sec_verified": true
+        },
+        {
+          "speaker_id": "S2",
+          "role": "sales_rep",
+          "approx_start_sec": 60.04,
+          "text": "Thik achi.",
+          "text_en": "Okay.",
+          "approx_start_sec_est": 47.88,
+          "approx_start_sec_orig": 47.92,
+          "approx_start_sec_verified": true
+        },
+        {
+          "speaker_id": "S1",
+          "role": "customer",
+          "approx_start_sec": 60.04,
+          "text": "Tinta room re to wardrobe plus au dita room re niche cupboard pain space deichanti semane. Hm. Seita cover habo.",
+          "text_en": "In three rooms, there's a wardrobe, plus in two other rooms, they have given space for a niche cupboard. Hm. That will be covered.",
+          "approx_start_sec_est": 49.0,
+          "approx_start_sec_orig": 48.96,
+          "approx_start_sec_verified": true
+        },
+        {
+          "speaker_id": "S2",
+          "role": "sales_rep",
+          "approx_start_sec": 62.64,
+          "text": "Thik achi.",
+          "text_en": "Okay.",
+          "approx_start_sec_est": 56.0,
+          "approx_start_sec_orig": 52.08,
+          "approx_start_sec_verified": true
+        },
+        {
+          "speaker_id": "S1",
+          "role": "customer",
+          "approx_start_sec": 79.6,
+          "text": "Au seita hela. Au tapare dita bathroom glass partition habo.",
+          "text_en": "And that's done. And then, the two bathrooms will have glass partitions.",
+          "approx_start_sec_est": 57.16,
+          "approx_start_sec_orig": 60.04,
+          "approx_start_sec_verified": true
+        },
+        {
+          "speaker_id": "S2",
+          "role": "sales_rep",
+          "approx_start_sec": 60.8,
+          "text": "Thik achi.",
+          "text_en": "Okay.",
+          "approx_start_sec_est": 61.56
+        },
+        {
+          "speaker_id": "S1",
+          "role": "customer",
+          "approx_start_sec": 82.4,
+          "text": "Glass partition habo plus ta bhitare chota storage type jhadu pocha e sabu rakhiba pain.",
+          "text_en": "There will be a glass partition, plus inside it, a small storage for keeping brooms, mops, and all that.",
+          "approx_start_sec_est": 62.84,
+          "approx_start_sec_orig": 62.72,
+          "approx_start_sec_verified": true
+        },
+        {
+          "speaker_id": "S2",
+          "role": "sales_rep",
+          "approx_start_sec": 86.32,
+          "text": "Ha ha ha thik achi sir. Seita habo. Hm. Au balcony re tike just alpa tike halka sa tike paneling thia habo tike kana kahile taku.",
+          "text_en": "Yes yes yes, okay sir. That will be done. Hm. And in the balcony, just a little bit of light paneling will be there, what do you call it.",
+          "approx_start_sec_est": 66.28,
+          "approx_start_sec_orig": 66.4,
+          "approx_start_sec_verified": true
+        },
+        {
+          "speaker_id": "S1",
+          "role": "customer",
+          "approx_start_sec": 71.6,
+          "text": "Hm hm hm thik achi. Plus darwaja re tike tike paneling habo.",
+          "text_en": "Hm hm hm okay. Plus, there will be a little bit of paneling on the door.",
+          "approx_start_sec_est": 71.8
+        },
+        {
+          "speaker_id": "S2",
+          "role": "sales_rep",
+          "approx_start_sec": 86.32,
+          "text": "Ha ha ha sir. Mane chaukhat mane. Ha ha. Thik thik achi.",
+          "text_en": "Yes yes yes sir. Meaning the door frame. Yes yes. Okay okay.",
+          "approx_start_sec_est": 75.32,
+          "approx_start_sec_orig": 76.08,
+          "approx_start_sec_verified": true
+        },
+        {
+          "speaker_id": "S1",
+          "role": "customer",
+          "approx_start_sec": 103.8,
+          "text": "Motamoti eya. Au mandira?",
+          "text_en": "Roughly this. And the temple?",
+          "approx_start_sec_est": 83.56,
+          "approx_start_sec_orig": 83.52,
+          "approx_start_sec_verified": true
+        },
+        {
+          "speaker_id": "S2",
+          "role": "sales_rep",
+          "approx_start_sec": 95.36,
+          "text": "Mandira nai just gote sethire mandira ama darkar nai. Gote chotia thakur rakhiba pain dita tina thakur rakhiba pain chotia gote habo.",
+          "text_en": "No temple, just a small one there, we don't need a temple. A small space to keep a deity, to keep two or three deities, a small one will be there.",
+          "approx_start_sec_est": 83.56,
+          "approx_start_sec_orig": 83.52,
+          "approx_start_sec_verified": true
+        },
+        {
+          "speaker_id": "S1",
+          "role": "customer",
+          "approx_start_sec": 116.68,
+          "text": "Seita sir gote chota mandira darkar na pura gote lamba. Na na na chota mandira jama darkar nai just sethire gote small piece mu mrs sabu bujhei debo ta bhitare sabu kichi kana kariba. Kintu ama separate mandira darkar nai.",
+          "text_en": "Sir, is a small temple needed or a full long one? No no no, a small temple is not needed at all, just a small piece there, my wife will explain everything inside, what all to do. But we don't need a separate temple.",
+          "approx_start_sec_est": 86.96,
+          "approx_start_sec_orig": 86.68,
+          "approx_start_sec_verified": true
+        },
+        {
+          "speaker_id": "S2",
+          "role": "sales_rep",
+          "approx_start_sec": 105.12,
+          "text": "Acha acha. Ha. Thik achi.",
+          "text_en": "Oh, I see. Yes. Okay.",
+          "approx_start_sec_est": 94.0,
+          "approx_start_sec_orig": 95.36,
+          "approx_start_sec_verified": true
+        },
+        {
+          "speaker_id": "S1",
+          "role": "customer",
+          "approx_start_sec": 136.56,
+          "text": "Amara thakur bhakta kehi nahanti. Hm hm hm hm. Ha just gote alpa dita tina thakur rakhiba pain chotia gote habo.",
+          "text_en": "We don't have any devotees of God here. Hm hm hm hm. Yes, just a small space to keep two or three deities, a small one will be there.",
+          "approx_start_sec_est": 96.52,
+          "approx_start_sec_orig": 96.16,
+          "approx_start_sec_verified": true
+        },
+        {
+          "speaker_id": "S2",
+          "role": "sales_rep",
+          "approx_start_sec": 133.76,
+          "text": "Acha acha seita hall re rahibo na? Hall re rahibo se batai debo kouthi dine rakhiba ku kahidauchi. Thik thik achi. Because se e bisayare besi janichi se. Na na thik kahile sir thik kahile. Jenta heuchhi seita tanku thu pachari daba. Ha.",
+          "text_en": "Oh, I see, that will be in the hall, right? It will be in the hall, she will tell you where to keep it, I'll tell you. Okay okay. Because she knows more about this. No no, you said it right sir, you said it right. Whatever it is, we'll ask her. Yes.",
+          "approx_start_sec_est": 101.88,
+          "approx_start_sec_orig": 103.8,
+          "approx_start_sec_verified": true
+        },
+        {
+          "speaker_id": "S1",
+          "role": "customer",
+          "approx_start_sec": 148.24,
+          "text": "Actually dekha ame truthfully speaking ame bahut loka ku approach karichu dekhichu already. Ha ha ha. Ha. Samaste kahuchanti etiki re heijibo heijibo. Tapare details re jai ki jaha bataila pare eka eka budget emiti dauchanti. Ame tanka katha. Eya hauchi katha. Acha acha. Tathapi gote se janijana ame bhala friendly basis re deichanti. Hm hm hm hm. But still we are looking for better one. Thik achi sir. Hm.",
+          "text_en": "Actually, see, truthfully speaking, we have approached and seen many people already. Yes yes yes. Yes. Everyone says it will be done in this much, it will be done. Then after going into details and explaining everything, they give such a budget. We are talking about them. This is the thing. Oh, I see. Still, someone we know has given a good one on a friendly basis. Hm hm hm hm. But still we are looking for a better one. Okay sir. Hm.",
+          "approx_start_sec_est": 109.32,
+          "approx_start_sec_orig": 108.16,
+          "approx_start_sec_verified": true
+        },
+        {
+          "speaker_id": "S2",
+          "role": "sales_rep",
+          "approx_start_sec": 173.12,
+          "text": "To sir amara mu company bisayare prathame apan ku janei dauchi. Hm. Amara eita Bhubaneswar based company. Amara sethi factory bhi achi. Amara jaha bhi tiari hei ki asibo factory ru tiari hei ki asibo sir. Mane cutting, pasting, edge binding jaha bhi habo factory made rahibo, machine made rahibo. Tapare dasa barsara warranty rahibo sir sabu thire. Hm ha. Thik achi sir. Au amara jadi bhi apana chahibe factory bhi visit kari paribe ki kemiti kana tiari hauchi kahiki. Hm. Thik achi. Tapare apan kara jo kitchen ta rahibo sir laminate re rahibo ki acrylic re rahibo ki.",
+          "text_en": "So sir, first let me tell you about our company. Hm. Ours is a Bhubaneswar-based company. We have a factory there too. Whatever is made and comes, will be made in the factory and come, sir. Meaning cutting, pasting, edge binding, whatever is done, will be factory-made, machine-made. Then there will be a ten-year warranty on everything, sir. Hm yes. Okay sir. And if you want, you can also visit the factory to see how things are made. Hm. Okay. Then the kitchen you will have, sir, will it be in laminate or acrylic or what.",
+          "approx_start_sec_est": 133.04,
+          "approx_start_sec_orig": 132.92,
+          "approx_start_sec_verified": true
+        },
+        {
+          "speaker_id": "S1",
+          "role": "customer",
+          "approx_start_sec": 154.28,
+          "text": "Ha acrylic kitchen definitely acrylic rahibo. Acrylic re rahibo na? Kainki sir seita tike mane medium budget re jae to laminate ta tike economic re ha. Ha bujhili. Ha ha. Thik achi. Kitchen ta always acrylic is advisable samaste kahuchanti. Na na thik thik achi sir thik achi ho.",
+          "text_en": "Yes, acrylic kitchen will definitely be acrylic. It will be in acrylic, right? Because sir, that goes into a medium budget, so laminate is a bit more economical. Yes, I understood. Yes, yes. Okay. For the kitchen, acrylic is always advisable, everyone says so. No no, it's okay sir, it's okay.",
+          "approx_start_sec_est": 154.8
+        },
+        {
+          "speaker_id": "S2",
+          "role": "sales_rep",
+          "approx_start_sec": 225.2,
+          "text": "To sir eita ghara ra naksha ta achi apan ka pakare floor plan ta? Ha floor plan achi mo pakare. Mu apan ku WhatsApp re hi lekhuchi sir seita pathantu apana. Ha. Actually na mora jo project mu jouthi nauchi. Hm hm. Seita bahut bada project na sunithiba apana Spring Villae Green Tamando. Ha ha ha sir Tamando Spring Villae Greens amara e jo kana kahanti taku Esplanade re tankara office achi na? Ha Esplanade re tankara office achi ha. Jani chi sir se jaichi na se site ku mu jaithili. Ha. Sethi to bahut sara flat chalichi sir. Bahut sara flat achi mora ka sanga sathia ame cha jana neichu. Hm hm hm. Au samaste mora kahaku time miluni mate kahichanti sir apana jouthi kareiba ame seithi kareibu. Hm hm.",
+          "text_en": "So sir, do you have the house map, the floor plan? Yes, I have the floor plan. I am writing to you on WhatsApp, sir, please send it. Yes. Actually, the project where I am taking it. Hm hm. It's a very big project, you must have heard the name, Spring Villae Green, Tamando. Yes yes yes sir, Tamando Spring Villae Greens, their office is in Esplanade, right? Yes, their office is in Esplanade, yes. I know sir, I have been to that site. Yes. There are a lot of flats going on there, sir. There are a lot of flats, my friends and I, six of us have taken. Hm hm hm. And everyone, I don't have time, they have told me, sir, wherever you get it done, we will get it done there. Hm hm.",
+          "approx_start_sec_est": 165.24,
+          "approx_start_sec_orig": 165.28,
+          "approx_start_sec_verified": true
+        },
+        {
+          "speaker_id": "S1",
+          "role": "customer",
+          "approx_start_sec": 270.0,
+          "text": "Kintu ame best kari ki debu sir ama tarafa ru apana nije jadi khusi hebe ama ku kahibaku padibani apana nije reference debe.",
+          "text_en": "But we will do our best, sir, from our side, if you are happy yourself, you won't have to tell us, you will give references yourself.",
+          "approx_start_sec_est": 193.84,
+          "approx_start_sec_orig": 193.84,
+          "approx_start_sec_verified": true
+        },
+        {
+          "speaker_id": "S2",
+          "role": "sales_rep",
+          "approx_start_sec": 270.0,
+          "text": "Mu to reference debi mu mora hatare achanti au. Mu seita kahuchi sir mu apan ku ete guarantee dauchi ki jadi apana ama ku kama dauchanti to apana service bahut bhala paibe au look wise bhi mu alaga janankara jaha jaha ame kama karuchu mu pathai dauchi. Apana nije. Mora to thik achi ame janichu. Bhalia bhalia bhalia company asuchanti mu dekhichi janichi se. Kainki sir local carpenter au factory made re to jete bhi hele bahut farak. Na na ame janichu. Amara nijara gote Bhubaneswar re ghara achi jouthi rahutha ame seithi karichu local made karichu panchha barsa tale basia. Local carpenter lageiki. Acha acha. Ha achi plus ame bahut guda bahut guda office re galini se amaku dekheichanti sabu katha au. Acha acha. Ha. Bhubaneswar re to bahut achanti sir mane bhari chanti. Bahut bharti heigale ajikali ete heleni. Panchha barsa re kichi nathila pura full joade dekha khali. Seita to thik kahile sir bahut achanti. Bahut. Sabu designer e sabu achanti. Architect, builder sabu to bhari chanti sir ajikali. Sabu 2D 3D pura dekhei ki. Na na thik. To apana 3D 3D bhi nei sarileni ki sir ki nei nahanti? 3D nei nu mane 2D paryanta heichu.",
+          "text_en": "I will give references, they are in my hands. I am saying that, sir, I am giving you this much guarantee that if you give us the work, you will get very good service and look-wise also, I am sending you the work we have done for others. You yourself. Mine is okay, we know. Good good good companies are coming, I have seen and know them. Because sir, there is a lot of difference between a local carpenter and factory-made. No no, we know. We have our own house in Bhubaneswar where we live, we have got it done there, local made, five years ago. Using a local carpenter. Oh, I see. Yes, it's there, plus we have been to many offices, they have shown us everything. Oh, I see. Yes. There are many in Bhubaneswar, sir, they are full. A lot have come in these days, it's been so many. Five years ago, there was nothing, now it's full wherever you look. You said it right, sir, there are many. A lot. All designers and all are there. Architects, builders, everyone is there, sir, these days. Showing everything in 2D, 3D. No no, right. So have you already got the 3D done, sir, or not? We haven't got the 3D done, we have done up to 2D.",
+          "approx_start_sec_est": 197.96,
+          "approx_start_sec_orig": 197.92,
+          "approx_start_sec_verified": true
+        },
+        {
+          "speaker_id": "S1",
+          "role": "customer",
+          "approx_start_sec": 342.5,
+          "text": "Thik achi 3D pain ebe kahaku payment karibeni sir kainki jadi. Na na na. Kainki sir dekhantu amara kana hue na jadi kama amathu kareibe na to 3D seithire hi paibe apana. Ha bujhili. To kainki jabardasti janaku payment kariki nebe. Na na na. Hm. Actually amaku tike darkar tike ame nije own rahibu. Hm hm hm. Ame tike mane cheap and best ame khojuchu au.",
+          "text_en": "Okay, don't make any payment for 3D to anyone now, sir, because if. No no no. Because sir, see what happens with us, if you get the work done from us, you will get the 3D in that itself. Yes, I understood. So why forcefully make a payment to someone and take it. No no no. Hm. Actually, we need it a bit, we will live there ourselves. Hm hm hm. We are looking for something cheap and best.",
+          "approx_start_sec_est": 240.04,
+          "approx_start_sec_orig": 242.8,
+          "approx_start_sec_verified": true
+        },
+        {
+          "speaker_id": "S2",
+          "role": "sales_rep",
+          "approx_start_sec": 274.08,
+          "text": "Thik achi sir mate gote kama karantu mu WhatsApp re apan ku sabu pathauchi amara company ra details. Apana mate floor plan ta pathantu mu apan ka pain gote dui din bhitare quotation ready kariki pathauchi sir. Dining dining set daucha ki? Sir mu gote kama karibi sir floor plan paila pare jaha jemiti se designer add karibe na sabuta dei dauchi. Thik achi. Apana sethiru jaha delete karibara achi kari paribe kainki individually gote gote product ra price jibo. To se dekhila pare tanku jaha jaha add karibara thiba se kari debe. Baram budget ta kodia lakhya upare jau ki jete bhi jau. To thare mu sabuta add karidebi jaha darkar padibo rakhibe jaha darkar na padibo cancel karidebe. Amara darkar pura sabu kichi darkar amaku. Hm hm hm. Seita seita kahuchi sir mu sabu add karidebi tapare apana decision neijibe sir. Tapare dekhiki rate negotiation kariki final kariba. Ha. Budget asile ta ame further investment karibu. Ha ha sir thare quotation ta dekhidele requirement ta janigale tapare rate negotiation ta ame MD sir sahita karidaba. Tapare final kala pare start kariba kama. Sabu samaya kahanti. Tame jadi athara kodia lakhya ta budget daba. Negotiation kariki kete kariba. Sir main hauchi sir dekhantu mu quotation to sabu jinisa ra deidebi sir ebe. Kintu sabuta apan kara requirement nathibo. Jaha jaha delete karibe rate ta jemiti hele kami kami ki jibo na sir. Thik achi. Ha thare add to karantu. Mane false ceiling ta hebo na false ceiling ta hebo na? Ha false ceiling rahiba ha yes yes. Amara last floor na amara upara floor ta nauchu. Acha acha tahale false ceiling ta pura ghara ra rahibo nai? Ha ha ha. Thik thik achi sir thik achi mu karauchi sir apan kara na. Lighing vighting jaha jaha darkar. Au thik thik mu karauchi sir. Apana mate quotation e e kana kahanti layout ta pathantu mu quotation ta karauchi. Thik achi. Thik. Rahili sir namaskar. Okay. Hm.",
+          "text_en": "Okay sir, do one thing, I am sending you all the details of our company on WhatsApp. You send me the floor plan, I will prepare a quotation for you in a day or two and send it, sir. Are you giving a dining set? Sir, I will do one thing, after getting the floor plan, whatever the designer adds, I will give everything. Okay. You can delete whatever you want from it because the price of each product will be individual. So after seeing that, whatever they want to add, they can do it. Let the budget go above 20 lakhs or whatever. So once I add everything, you can keep what you need and cancel what you don't. We need everything, we need everything. Hm hm hm. That's what I'm saying, sir, I will add everything, then you can take the decision, sir. Then after seeing it, we will negotiate the rate and finalize it. Yes. If the budget comes, then we will invest further. Yes yes sir, once you see the quotation and know the requirement, then we will do the rate negotiation with the MD sir. Then after finalizing, we will start the work. Everyone says that. If you give a budget of 18-20 lakhs. How much will you negotiate? Sir, the main thing is, see, I will give the quotation for everything now, sir. But not everything will be your requirement. Whatever you delete, the rate will definitely come down, right sir. Okay. Yes, add it once. So there will be a false ceiling, right? Yes, there will be a false ceiling, yes yes. It's our last floor, we are taking the top floor. Oh, I see, so the false ceiling will be for the whole house, right? Yes yes yes. Okay okay sir, okay, I am getting it done, sir, your name. Whatever lighting and all is needed. And okay okay, I am getting it done, sir. You send me the quotation, uh, what do you call it, the layout, I will get the quotation done. Okay. Okay. Okay sir, goodbye. Okay. Hm.",
+          "approx_start_sec_est": 254,
+          "approx_start_sec_orig": 253.92,
+          "approx_start_sec_verified": true
+        }
+      ],
+      "asr_aligned": true,
+      "asr_n_snapped": 27,
+      "asr_n_words": 887,
+      "asr_status": "ok"
+    },
+    "scorecard": {
+      "scores": {
+        "opening_rapport": 6,
+        "needs_discovery": 7,
+        "product_pitch": 5,
+        "objection_handling": null,
+        "closing_next_step": 8,
+        "listening_talk_balance": 3,
+        "empathy_tone": 7,
+        "professionalism": 7
+      },
+      "evidence": {
+        "opening_rapport": {
+          "at_sec": 0,
+          "quote": "prathame apan ko enter karu karu gote shoe rack hebo sethire storage unit tike rahibo",
+          "why": "The call starts directly with the sales rep outlining a product, indicating a lack of initial rapport-building. However, the customer quickly engages, suggesting some pre-existing context or a very direct customer."
+        },
+        "needs_discovery": {
+          "at_sec": 101.88,
+          "quote": "Acha acha seita hall re rahibo na? Hall re rahibo se batai debo kouthi dine rakhiba ku kahidauchi. Thik thik achi. Because se e bisayare besi janichi se. Na na thik kahile sir thik kahile. Jenta heuchhi seita tanku thu pachari daba. Ha.",
+          "why": "The rep actively listens and clarifies details about the temple placement, even acknowledging the customer's wife as the primary decision-maker for that specific item, showing an attempt to understand the true need and decision process."
+        },
+        "product_pitch": {
+          "at_sec": 133.04,
+          "quote": "To sir amara mu company bisayare prathame apan ku janei dauchi. Hm. Amara eita Bhubaneswar based company. Amara sethi factory bhi achi. Amara jaha bhi tiari hei ki asibo factory ru tiari hei ki asibo sir. Mane cutting, pasting, edge binding jaha bhi habo factory made rahibo, machine made rahibo. Tapare dasa barsara warranty rahibo sir sabu thire. Hm ha. Thik achi sir. Au amara jadi bhi apana chahibe factory bhi visit kari paribe ki kemiti kana tiari hauchi kahiki. Hm. Thik achi. Tapare apan kara jo kitchen ta rahibo sir laminate re rahibo ki acrylic re rahibo ki.",
+          "why": "The rep provides a clear and concise overview of the company's advantages, such as local presence, factory production, and warranty. However, it feels a bit like a standard pitch rather than tailored to the customer's specific, already stated needs."
+        },
+        "objection_handling": {
+          "at_sec": null,
+          "quote": "N/A",
+          "why": "No explicit objections were raised by the customer during this call that required handling. The customer mentioned looking for a 'better one' and 'cheap and best', which the rep addressed by offering a comprehensive quotation and negotiation, but not as a direct objection to a specific product or service."
+        },
+        "closing_next_step": {
+          "at_sec": 253.92,
+          "quote": "Thik achi sir mate gote kama karantu mu WhatsApp re apan ku sabu pathauchi amara company ra details. Apana mate floor plan ta pathantu mu apan ka pain gote dui din bhitare quotation ready kariki pathauchi sir.",
+          "why": "The rep clearly outlines the next steps: sending company details, requesting the floor plan, and promising a quotation within two days. This is a strong, actionable close."
+        },
+        "listening_talk_balance": {
+          "at_sec": 197.96,
+          "quote": "Mu to reference debi mu mora hatare achanti au. Mu seita kahuchi sir mu apan ku ete guarantee dauchi ki jadi apana ama ku kama dauchanti to apana service bahut bhala paibe au look wise bhi mu alaga janankara jaha jaha ame kama karuchu mu pathai dauchi. Apana nije. Mora to thik achi ame janichu. Bhalia bhalia bhalia company asuchanti mu dekhichi janichi se. Kainki sir local carpenter au factory made re to jete bhi hele bahut farak. Na na ame janichu. Amara nijara gote Bhubaneswar re ghara achi jouthi rahutha ame seithi karichu local made karichu panchha barsa tale basia. Local carpenter lageiki. Acha acha. Ha achi plus ame bahut guda bahut guda office re galini se amaku dekheichanti sabu katha au. Acha acha. Ha. Bhubaneswar re to bahut achanti sir mane bhari chanti. Bahut bharti heigale ajikali ete heleni. Panchha barsa re kichi nathila pura full joade dekha khali. Seita to thik kahile sir bahut achanti. Bahut. Sabu designer e sabu achanti. Architect, builder sabu to bhari chanti sir ajikali. Sabu 2D 3D pura dekhei ki. Na na thik. To apana 3D 3D bhi nei sarileni ki sir ki nei nahanti? 3D nei nu mane 2D paryanta heichu.",
+          "why": "With a rep talk ratio of 77%, the rep dominated the conversation significantly. While some of this was information gathering and pitching, there were several long monologues, indicating a lack of balanced listening and speaking. The longest monologue of 227 seconds by the sales rep further supports this."
+        },
+        "empathy_tone": {
+          "at_sec": 101.88,
+          "quote": "Acha acha seita hall re rahibo na? Hall re rahibo se batai debo kouthi dine rakhiba ku kahidauchi. Thik thik achi. Because se e bisayare besi janichi se. Na na thik kahile sir thik kahile. Jenta heuchhi seita tanku thu pachari daba. Ha.",
+          "why": "The rep shows empathy by acknowledging the customer's wife as the expert on the temple placement, validating the customer's statement and showing understanding of household dynamics. The tone throughout is generally polite and accommodating."
+        },
+        "professionalism": {
+          "at_sec": 133.04,
+          "quote": "To sir amara mu company bisayare prathame apan ku janei dauchi. Hm. Amara eita Bhubaneswar based company. Amara sethi factory bhi achi. Amara jaha bhi tiari hei ki asibo factory ru tiari hei ki asibo sir. Mane cutting, pasting, edge binding jaha bhi habo factory made rahibo, machine made rahibo. Tapare dasa barsara warranty rahibo sir sabu thire. Hm ha. Thik achi sir. Au amara jadi bhi apana chahibe factory bhi visit kari paribe ki kemiti kana tiari hauchi kahiki. Hm. Thik achi. Tapare apan kara jo kitchen ta rahibo sir laminate re rahibo ki acrylic re rahibo ki.",
+          "why": "The rep maintains a professional demeanor, clearly explaining company benefits, warranty, and process. The language is respectful ('sir') and the approach is structured, even if the talk-to-listen ratio is high."
+        }
+      },
+      "rep_talk_ratio_pct": 77,
+      "overall_score": 6.1,
+      "one_line_verdict": "The sales rep was professional and clear on next steps, but needs to improve listening and allow the customer more speaking time for better needs discovery and rapport."
+    },
+    "sentiment": {
+      "customer_sentiment_overall": "positive",
+      "customer_sentiment_score": 0.7,
+      "sentiment_arc": [
+        {
+          "phase": "discovery",
+          "at_sec": 3,
+          "sentiment": "neutral",
+          "note": "Customer is detailing requirements for the shoe rack and storage."
+        },
+        {
+          "phase": "discovery",
+          "at_sec": 17,
+          "sentiment": "neutral",
+          "note": "Customer continues to list items for the hall, including a TV unit and bar unit."
+        },
+        {
+          "phase": "discovery",
+          "at_sec": 36,
+          "sentiment": "neutral",
+          "note": "Customer specifies details for the modular kitchen, beds, and wardrobes."
+        },
+        {
+          "phase": "discovery",
+          "at_sec": 57,
+          "sentiment": "neutral",
+          "note": "Customer discusses bathroom glass partitions and storage."
+        },
+        {
+          "phase": "discovery",
+          "at_sec": 80,
+          "sentiment": "neutral",
+          "note": "Customer clarifies requirements for a small temple space."
+        },
+        {
+          "phase": "objection",
+          "at_sec": 109,
+          "sentiment": "negative",
+          "note": "Customer expresses frustration with previous experiences where budgets increased after initial quotes."
+        },
+        {
+          "phase": "pitch",
+          "at_sec": 130,
+          "sentiment": "positive",
+          "note": "Rep presents company details, factory, and warranty, which seems to reassure the customer."
+        },
+        {
+          "phase": "discovery",
+          "at_sec": 154,
+          "sentiment": "positive",
+          "note": "Customer confirms preference for acrylic kitchen, showing agreement with rep's suggestion."
+        },
+        {
+          "phase": "close",
+          "at_sec": 240,
+          "sentiment": "positive",
+          "note": "Customer agrees to send the floor plan and is open to the rep's process for quotation and 3D design."
+        }
+      ],
+      "emotion_timeline": [
+        {
+          "at_sec": 3,
+          "who": "customer",
+          "emotion": "informative",
+          "evidence": "Shoe rack rahibo plus sethire bhi storage rahibo upara storage rahibo trolley bag e sabu rahibo plus sethire gote choto gote mirror type lagiba jouthire vanity bag vagera rakhibe jaha bujhi"
+        },
+        {
+          "at_sec": 109,
+          "who": "customer",
+          "emotion": "frustration",
+          "evidence": "Actually dekha ame truthfully speaking ame bahut loka ku approach karichu dekhichu already. Ha ha ha. Ha. Samaste kahuchanti etiki re heijibo heijibo. Tapare details re jai ki jaha bataila pare eka eka budget emiti dauchanti."
+        },
+        {
+          "at_sec": 130,
+          "who": "rep",
+          "emotion": "confident",
+          "evidence": "Amara eita Bhubaneswar based company. Amara sethi factory bhi achi. Amara jaha bhi tiari hei ki asibo factory ru tiari hei ki asibo sir. Mane cutting, pasting, edge binding jaha bhi habo factory made rahibo, machine made rahibo. Tapare dasa barsara warranty rahibo sir sabu thire."
+        },
+        {
+          "at_sec": 154,
+          "who": "customer",
+          "emotion": "agreeable",
+          "evidence": "Ha acrylic kitchen definitely acrylic rahibo. Acrylic re rahibo na? Kainki sir seita tike mane medium budget re jae to laminate ta tike economic re ha. Ha bujhili. Ha ha. Thik achi. Kitchen ta always acrylic is advisable samaste kahuchanti. Na na thik thik achi sir thik achi ho."
+        },
+        {
+          "at_sec": 240,
+          "who": "customer",
+          "emotion": "practical",
+          "evidence": "Thik achi 3D pain ebe kahaku payment karibeni sir kainki jadi. Na na na. Kainki sir dekhantu amara kana hue na jadi kama amathu kareibe na to 3D seithire hi paibe apana. Ha bujhili. To kainki jabardasti janaku payment kariki nebe. Na na na. Hm. Actually amaku tike darkar tike ame nije own rahibu. Hm hm hm. Ame tike mane cheap and best ame khojuchu au."
+        }
+      ],
+      "key_positive_moments": [
+        {
+          "at_sec": 130,
+          "note": "Rep's detailed explanation of company's factory, machine-made products, and 10-year warranty instills confidence in the customer."
+        },
+        {
+          "at_sec": 240,
+          "note": "Customer appreciates the rep's offer of free 3D design if they proceed with the work, aligning with their 'cheap and best' approach."
+        }
+      ],
+      "key_negative_moments": [
+        {
+          "at_sec": 109,
+          "note": "Customer expresses past negative experiences with other vendors regarding budget discrepancies after initial quotes, indicating a point of caution."
+        }
+      ],
+      "rep_tone_assessment": "The rep's tone was professional, informative, and reassuring. They actively listened to the customer's detailed requirements and addressed their concerns, particularly regarding budget and previous negative experiences. The rep maintained a helpful and confident demeanor throughout the call."
+    },
+    "structure": {
+      "phases": [
+        {
+          "phase": "opening",
+          "present": false,
+          "at_sec": null,
+          "quality": null,
+          "note": "The call immediately jumps into discussing project details without any formal opening or rapport building."
+        },
+        {
+          "phase": "discovery",
+          "present": true,
+          "at_sec": 0,
+          "quality": 8,
+          "note": "The entire initial part of the call (0-130s) is dedicated to the customer detailing their requirements, which is a form of discovery. The rep actively listens and confirms."
+        },
+        {
+          "phase": "pitch",
+          "present": true,
+          "at_sec": 133,
+          "quality": 7,
+          "note": "The rep pitches their company's advantages (Bhubaneswar-based, factory-made, 10-year warranty, factory visit option) after the customer has outlined their needs."
+        },
+        {
+          "phase": "objection_handling",
+          "present": false,
+          "at_sec": null,
+          "quality": null,
+          "note": "No explicit objections were raised by the customer that required handling by the rep."
+        },
+        {
+          "phase": "close",
+          "present": true,
+          "at_sec": 254,
+          "quality": 8,
+          "note": "The rep clearly outlines the next steps: customer sends floor plan, rep sends quotation, then negotiation and finalization. This is a strong move towards closing the deal."
+        }
+      ],
+      "phases_present_count": 3,
+      "followed_sequence": false,
+      "issues": [
+        "Skipped opening/rapport building entirely.",
+        "Discovery was initiated by the customer, not the rep.",
+        "No explicit objection handling phase, though no strong objections were raised."
+      ],
+      "verdict": "Followed 3/5 stages; opening rapport skipped, and discovery was customer-led."
+    },
+    "objection": {
+      "objections": [
+        {
+          "at_sec": 109,
+          "objection": "The customer has approached many companies, and they all promise good results but then give high budgets after detailing. They are looking for a better option despite having a friendly offer.",
+          "how_handled": "The sales rep immediately started explaining the company's advantages: Bhubaneswar-based factory, machine-made products, 10-year warranty, and an invitation to visit the factory. This addresses the concern about quality and transparency.",
+          "handled_effectively": true
+        },
+        {
+          "at_sec": 240,
+          "objection": "The customer is looking for something 'cheap and best' and doesn't want to pay for 3D designs separately, as other companies might charge.",
+          "how_handled": "The sales rep assured the customer that if they get the work done from their company, the 3D design will be included. They also offered to provide a comprehensive quotation with all possible items, allowing the customer to delete what's not needed, which would reduce the cost.",
+          "handled_effectively": true
+        }
+      ],
+      "buying_signals": [
+        {
+          "at_sec": 3,
+          "signal": "The customer is detailing specific requirements for various furniture and fixtures, indicating a clear need and vision for the interior work."
+        },
+        {
+          "at_sec": 36,
+          "signal": "The customer specifies details like king-size and queen-size beds, and wardrobe configurations, showing advanced planning and commitment to the project."
+        },
+        {
+          "at_sec": 154,
+          "signal": "The customer confirms the preference for an acrylic kitchen, indicating a specific material choice and understanding of quality/budget implications."
+        },
+        {
+          "at_sec": 166,
+          "signal": "The customer mentions that they and five friends have taken flats in the same project and that their friends will follow their lead for interior work, indicating a potential for multiple deals."
+        },
+        {
+          "at_sec": 240,
+          "signal": "The customer states, 'Actually amaku tike darkar tike ame nije own rahibu. Hm hm hm. Ame tike mane cheap and best ame khojuchu au.' (Actually, we need it a bit, we will live there ourselves. Hm hm hm. We are looking for something cheap and best.), confirming a genuine need and active search."
+        },
+        {
+          "at_sec": 290,
+          "signal": "The customer explicitly states, 'Amara darkar pura sabu kichi darkar amaku.' (We need everything, we need everything.), reinforcing a strong intent to purchase a comprehensive solution."
+        }
+      ],
+      "red_flags": [],
+      "outcome": "next_step_set",
+      "conversion_likelihood_pct": 85,
+      "recommended_next_action": "Follow up immediately on WhatsApp to send company details and request the floor plan. Prepare a detailed quotation as promised, including all potential items, and be ready to discuss deletions and negotiate rates. Emphasize the included 3D design and the 10-year warranty. Consider offering a special package or discount given the potential for multiple deals from the customer's friends."
+    },
+    "winback": {
+      "burnt_customer": true,
+      "trust_concerns": [
+        {
+          "at_sec": 109.32,
+          "concern": "fears budget will be inflated later",
+          "customer_quote": "Actually, see, truthfully speaking, we have approached and seen many people already. Yes yes yes. Yes. Everyone says it will be done in this much, it will be done. Then after going into details and explaining everything, they give such a budget. We are talking about them. This is the thing.",
+          "how_rep_answered": "The rep immediately launched into a company pitch, highlighting their Bhubaneswar-based factory, machine-made products, 10-year warranty, and offering a factory visit. They then shifted to discussing kitchen materials and the project location.",
+          "rep_handled_well": true,
+          "ideal_company_answer": "I understand your concern, and it's a common issue in our industry. That's why we operate differently. We provide a fixed, locked price quotation upfront, detailing every item and service. There will be no hidden costs or mid-project inflation. We also offer transparent raw-material billing, where we buy materials and bill you at cost, itemized for full clarity. Our 10-year warranty on all factory-made products further assures you of our commitment to quality and fair pricing.",
+          "gap": "While the rep mentioned the 10-year warranty and factory-made quality, they didn't directly address the customer's core concern about budget inflation with a 'fixed, locked price' or 'transparent raw-material billing' lever. The response felt a bit like a standard company pitch rather than a direct answer to the customer's specific pain point."
+        }
+      ],
+      "summary": "The rep handled the customer's trust concern reasonably well by immediately pivoting to company strengths like factory-made quality and a 10-year warranty, which are good trust levers. However, the one move that would have sealed it would have been to explicitly state a 'fixed, locked price' policy and 'transparent raw-material billing' to directly counter the customer's prior bad experience with budget inflation."
+    },
+    "coaching": {
+      "top_strengths": [
+        {
+          "at_sec": 133.04,
+          "point": "The rep effectively communicated the company's value proposition by highlighting their local factory, machine-made products, and a 10-year warranty, which builds trust and addresses potential customer concerns about quality and durability.",
+          "quote": "Amara eita Bhubaneswar based company. Amara sethi factory bhi achi. Amara jaha bhi tiari hei ki asibo factory ru tiari hei ki asibo sir. Mane cutting, pasting, edge binding jaha bhi habo factory made rahibo, machine made rahibo. Tapare dasa barsara warranty rahibo sir sabu thire."
+        },
+        {
+          "at_sec": 253.92,
+          "point": "The rep clearly outlined the next steps and managed expectations regarding the quotation process, offering flexibility for the customer to customize their order and negotiate pricing.",
+          "quote": "Thik achi sir mate gote kama karantu mu WhatsApp re apan ku sabu pathauchi amara company ra details. Apana mate floor plan ta pathantu mu apan ka pain gote dui din bhitare quotation ready kariki pathauchi sir. Dining dining set daucha ki? Sir mu gote kama karibi sir floor plan paila pare jaha jemiti se designer add karibe na sabuta dei dauchi. Thik achi. Apana sethiru jaha delete karibara achi kari paribe kainki individually gote gote product ra price jibo."
+        }
+      ],
+      "top_improvements": [
+        {
+          "at_sec": 101.88,
+          "issue": "The rep interrupted the customer and then proceeded with a monologue, assuming the customer's needs regarding the temple unit and then justifying the assumption, which led to a missed opportunity to listen and understand the customer's specific requirements.",
+          "why_it_matters": "Interrupting and assuming can make the customer feel unheard and undervalued. It also risks misinterpreting their needs, leading to irrelevant suggestions or solutions. The customer explicitly stated they don't need a separate temple, yet the rep continued to discuss it.",
+          "fix": "Instead of assuming, ask open-ended questions to clarify. For example, 'You mentioned a small space for deities. Could you tell me more about what you envision for that area?'",
+          "drill": "Practice active listening by having a colleague describe a complex need. Your task is to only ask clarifying questions for 2 minutes without making any statements or suggestions."
+        },
+        {
+          "at_sec": 166.0,
+          "issue": "The rep engaged in a lengthy monologue about the company's project and the customer's friends, which was not directly relevant to the customer's immediate needs or the purpose of the call (getting a quotation). This contributed to the high rep talk time and low customer talk time.",
+          "why_it_matters": "Excessive talking about unrelated topics can bore or disengage the customer, making them feel like their time is not being respected. It also takes away from the opportunity to gather more information pertinent to their project.",
+          "fix": "After the customer mentions a project or a detail, acknowledge it briefly and then pivot back to their specific requirements. For example, 'That's great to hear about Spring Villae Green. To ensure I capture all your needs for the quotation, let's go back to the kitchen. You mentioned acrylic, can you tell me about any specific finishes or features you're looking for?'",
+          "drill": "Record yourself explaining a product or service. Review the recording and identify any instances where you spoke for more than 30 seconds without a customer interjection or question. Practice shortening those segments."
+        },
+        {
+          "at_sec": 198.0,
+          "issue": "The rep continued a long monologue, comparing local carpenters to factory-made products and discussing the prevalence of designers, architects, and builders, without directly linking it back to the customer's specific needs or concerns. This further exacerbated the imbalance in talk time.",
+          "why_it_matters": "While providing context can be helpful, extended monologues, especially when they veer into general industry observations, can make the customer feel like they are being lectured rather than collaborated with. It also delays getting to the core of their project requirements.",
+          "fix": "Keep explanations concise and directly relevant to the customer's expressed needs or questions. If the customer brings up a general topic, acknowledge it and then bridge back to their project. For example, 'You're right, there are many options out there. Our focus is on ensuring your specific vision for [mention a specific room or item] is realized with the best quality. What are your thoughts on the materials for the wardrobes?'",
+          "drill": "Practice summarizing key points in 15-20 seconds. Have a colleague give you a topic, and you have to explain it concisely and then immediately ask a relevant question to the colleague."
+        }
+      ],
+      "exemplar_quote": {
+        "at_sec": 133.04,
+        "quote": "Amara eita Bhubaneswar based company. Amara sethi factory bhi achi. Amara jaha bhi tiari hei ki asibo factory ru tiari hei ki asibo sir. Mane cutting, pasting, edge binding jaha bhi habo factory made rahibo, machine made rahibo. Tapare dasa barsara warranty rahibo sir sabu thire."
+      },
+      "antipattern_quote": {
+        "at_sec": 101.88,
+        "quote": "Acha acha seita hall re rahibo na? Hall re rahibo se batai debo kouthi dine rakhiba ku kahidauchi. Thik thik achi. Because se e bisayare besi janichi se. Na na thik kahile sir thik kahile. Jenta heuchhi seita tanku thu pachari daba. Ha."
+      },
+      "one_thing_to_change": "Significantly reduce rep talk time by actively listening and asking more open-ended questions, allowing the customer to elaborate on their needs and concerns without interruption or lengthy monologues."
+    },
+    "crosscheck": {
+      "agreement_score": 0.3,
+      "agreements": [
+        {
+          "at_sec": 130,
+          "point": "Both agents agree the rep's communication at this point is positive and reassuring/confident, building trust."
+        },
+        {
+          "at_sec": 240,
+          "point": "Both agents identify a positive shift in the customer's disposition, with the audio noting amusement and the text noting practicality/agreement."
+        }
+      ],
+      "divergences": [
+        {
+          "at_sec": 49,
+          "audio_says": "Customer is Hesitant (valence -0.2, arousal 0.2) with filler sounds and pauses, trying to recall details.",
+          "text_says": "Customer is Neutral, detailing requirements for the modular kitchen, beds, and wardrobes.",
+          "likely_explanation": "The audio agent picks up on the customer's vocal cues (pauses, 'uhm') indicating internal processing and slight uncertainty, which isn't reflected in the factual content of the words themselves. The text agent only sees the factual listing of items.",
+          "coaching_value": "Rep should be aware that even when a customer is listing facts, their tone might indicate hesitation or a need for more time. The rep could offer to recap or ask if they need a moment to think, rather than just waiting for the next item."
+        },
+        {
+          "at_sec": 87,
+          "audio_says": "Customer is Assertive (valence 0.2, arousal 0.6) with quicker pace, increased volume, and firm tone.",
+          "text_says": "Customer is Neutral, clarifying requirements for a small temple space.",
+          "likely_explanation": "The audio agent detects a shift in the customer's delivery style, suggesting a stronger stance or conviction, even if the content (discussing a temple space) is neutral. The text agent only sees the neutral content.",
+          "coaching_value": "Rep should recognize when a customer's tone becomes more assertive, even on seemingly neutral topics. This could indicate a strong preference or a point they feel strongly about, and the rep should acknowledge it appropriately."
+        },
+        {
+          "at_sec": 109,
+          "audio_says": "Customer is Amused (valence 0.5, arousal 0.5) with a slight chuckle and lightened tone.",
+          "text_says": "Customer expresses frustration (negative sentiment) with previous experiences where budgets increased after initial quotes.",
+          "likely_explanation": "This is a significant divergence. The audio agent identifies a 'slight chuckle' and 'lightened tone' suggesting amusement or irony, possibly at the absurdity of past experiences. The text agent, however, focuses solely on the negative content of the words ('frustration with previous experiences'). The customer might be using humor to mask or deliver a negative experience.",
+          "coaching_value": "This is a critical coaching moment. The rep needs to be attuned to the customer's vocal cues. While the words express frustration, the tone might indicate a willingness to engage with the issue humorously rather than aggressively. The rep should acknowledge the past frustration but also match the customer's lighter tone, perhaps by saying something like, 'I understand that's a common frustration, and we aim to be transparent.' This shows empathy without getting bogged down in negativity."
+        },
+        {
+          "at_sec": 154,
+          "audio_says": "Customer is Skeptical (valence -0.3, arousal 0.4) with a slightly cynical or weary tone, suggesting past negative experiences.",
+          "text_says": "Customer is Agreeable (positive sentiment), confirming preference for acrylic kitchen, showing agreement with rep's suggestion.",
+          "likely_explanation": "Another significant divergence. The text agent sees the customer agreeing to the acrylic kitchen, interpreting it as positive. The audio agent, however, hears a 'skeptical' or 'weary' tone, suggesting that while the customer agrees to the product, there might be underlying reservations or a sense of 'here we go again' from past experiences. The agreement might be pragmatic rather than enthusiastic.",
+          "coaching_value": "The rep should not take verbal agreement at face value if the tone suggests skepticism. The rep should probe gently, perhaps by asking, 'Does that sound like a good fit for what you're looking for?' or 'Are there any concerns you have about that option?' This allows the customer to voice any unstated reservations and ensures genuine buy-in."
+        }
+      ],
+      "confidence_in_emotion_read": "high",
+      "verdict": "The emotion read is highly trustworthy due to the detailed vocal cues provided by the audio agent, which capture nuances missed by text alone. A human should listen to the divergences at 109 and 154 seconds to understand the customer's true underlying sentiment and how the rep can best respond to masked frustration or pragmatic skepticism."
+    },
+    "audio_emotion": {
+      "speakers": [
+        {
+          "role": "rep",
+          "baseline_voice": "Female, medium-high pitch, clear and articulate. Voice has a naturally warm and pleasant quality."
+        },
+        {
+          "role": "customer",
+          "baseline_voice": "Male, medium-low pitch, somewhat gravelly texture. Speaks at a moderate, deliberate pace."
+        }
+      ],
+      "emotion_timeline": [
+        {
+          "at_sec": 3,
+          "who": "customer",
+          "emotion": "Neutral",
+          "intensity": 0.4,
+          "valence": 0.1,
+          "arousal": 0.3,
+          "vocal_cue": "Steady, even-paced delivery, listing items in a factual tone."
+        },
+        {
+          "at_sec": 11,
+          "who": "rep",
+          "emotion": "Engaged",
+          "intensity": 0.6,
+          "valence": 0.6,
+          "arousal": 0.5,
+          "vocal_cue": "Bright, slightly higher pitch and faster pace, indicating active listening and confirmation."
+        },
+        {
+          "at_sec": 49,
+          "who": "customer",
+          "emotion": "Hesitant",
+          "intensity": 0.5,
+          "valence": -0.2,
+          "arousal": 0.2,
+          "vocal_cue": "Slower pace with filler sounds ('uhm') and pauses, suggesting he is trying to recall details."
+        },
+        {
+          "at_sec": 87,
+          "who": "customer",
+          "emotion": "Assertive",
+          "intensity": 0.7,
+          "valence": 0.2,
+          "arousal": 0.6,
+          "vocal_cue": "Pace quickens, volume increases slightly, and tone becomes more firm and direct."
+        },
+        {
+          "at_sec": 109,
+          "who": "customer",
+          "emotion": "Amused",
+          "intensity": 0.6,
+          "valence": 0.5,
+          "arousal": 0.5,
+          "vocal_cue": "Slight chuckle embedded in speech, tone lightens, indicating a moment of humor or irony."
+        },
+        {
+          "at_sec": 130,
+          "who": "rep",
+          "emotion": "Reassuring",
+          "intensity": 0.7,
+          "valence": 0.7,
+          "arousal": 0.4,
+          "vocal_cue": "Warm, smooth tone with a steady, confident pace, designed to build trust."
+        },
+        {
+          "at_sec": 154,
+          "who": "customer",
+          "emotion": "Skeptical",
+          "intensity": 0.5,
+          "valence": -0.3,
+          "arousal": 0.4,
+          "vocal_cue": "Slightly cynical or weary tone, with a rhythmic, almost sing-song cadence suggesting past negative experiences."
+        },
+        {
+          "at_sec": 198,
+          "who": "rep",
+          "emotion": "Enthusiastic",
+          "intensity": 0.8,
+          "valence": 0.8,
+          "arousal": 0.7,
+          "vocal_cue": "Pitch rises significantly with a much faster pace, conveying excitement and recognition."
+        },
+        {
+          "at_sec": 240,
+          "who": "customer",
+          "emotion": "Amused",
+          "intensity": 0.7,
+          "valence": 0.6,
+          "arousal": 0.6,
+          "vocal_cue": "Fuller laughter mixed with speech, indicating genuine amusement at the situation being described."
+        }
+      ],
+      "vocal_events": [
+        {
+          "at_sec": 49,
+          "type": "long_pause",
+          "who": "customer",
+          "note": "A noticeable pause of over 2 seconds as the customer tries to recall project details."
+        },
+        {
+          "at_sec": 109,
+          "type": "laughter",
+          "who": "customer",
+          "note": "A brief, dry chuckle while explaining his wife knows more about the design."
+        },
+        {
+          "at_sec": 203,
+          "type": "overlap",
+          "who": "rep",
+          "note": "The rep overlaps with the customer in her excitement to confirm she knows the location he's talking about."
+        },
+        {
+          "at_sec": 240,
+          "type": "laughter",
+          "who": "customer",
+          "note": "Customer laughs while describing the proliferation of designers and builders in the area."
+        }
+      ],
+      "speaker_summaries": [
+        {
+          "who": "rep",
+          "overall_tone": "Warm, professional, and engaging. Consistently positive and reassuring.",
+          "energy": "medium",
+          "emotional_shift": "Maintained a consistently warm and engaged tone, becoming more enthusiastic upon recognizing a shared point of reference (the project location), which helped build rapport."
+        },
+        {
+          "who": "customer",
+          "overall_tone": "Pragmatic, cautious, and somewhat world-weary.",
+          "energy": "low",
+          "emotional_shift": "Started neutral and factual, shifted to hesitant while recalling details, then became more assertive and even slightly skeptical when discussing budget. His tone lightened with moments of dry amusement, showing a willingness to connect despite his caution."
+        }
+      ],
+      "customer_overall_valence": -0.1,
+      "rep_overall_warmth": 0.8,
+      "headline": "A warm and professional rep skillfully builds rapport with a cautious and pragmatic customer."
+    },
+    "metrics": {
+      "duration_sec": 481,
+      "rep_talk_pct": 50,
+      "customer_talk_pct": 50,
+      "rep_talk_sec": 238,
+      "customer_talk_sec": 243,
+      "turns": 35,
+      "longest_monologue": {
+        "role": "customer",
+        "sec": 139,
+        "start": 342.5
+      },
+      "interruptions": [
+        {
+          "at_sec": 203,
+          "who": "rep",
+          "note": "The rep overlaps with the customer in her excitement to confirm she knows the location he's talking about."
+        }
+      ],
+      "n_interruptions": 1,
+      "pauses": [
+        {
+          "at_sec": 49,
+          "who": "customer",
+          "note": "A noticeable pause of over 2 seconds as the customer tries to recall project details."
+        }
+      ],
+      "n_pauses": 1,
+      "rep_questions_asked": 4,
+      "method": "turn spans on ASR-anchored timestamps"
+    }
+  }
+]
