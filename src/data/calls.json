@@ -7812,7 +7812,7 @@
   },
   {
     "id": "AUD-20260530-WA0028",
-    "cost_inr_total": 2.9645,
+    "cost_inr_total": 5.9658,
     "asr_aligned": true,
     "asr_n_snapped": 4,
     "asr_n_verified_fixed": 0,
@@ -7822,14 +7822,14 @@
         "Odia"
       ],
       "duration_estimate_sec": 19,
-      "overall_summary": "The sales representative, Prabhudatta from R Angel Interior, called a customer regarding a Facebook inquiry she had made about home interiors. The customer acknowledged that she had submitted the inquiry. However, the call seems to have been cut off before the conversation could proceed further.",
+      "overall_summary": "The sales representative, Pravadatta from R Angel Interior, called a customer regarding a home interior inquiry she had made on Facebook. The customer acknowledged that she had made the inquiry. The call seems to have been cut short before the conversation could proceed further.",
       "utterances": [
         {
           "speaker_id": "S1",
           "role": "sales_rep",
           "approx_start_sec": 0.32,
-          "text": "Hello, yes mam, good afternoon.",
-          "text_en": "Hello, yes mam, good afternoon.",
+          "text": "Hello yes mam good afternoon.",
+          "text_en": "Hello yes mam good afternoon.",
           "approx_start_sec_est": 0
         },
         {
@@ -7844,8 +7844,8 @@
           "speaker_id": "S1",
           "role": "sales_rep",
           "approx_start_sec": 1.44,
-          "text": "Mam mu Prabhudatta kouthili R Angel Interior ru.",
-          "text_en": "Mam, I am Prabhudatta calling from R Angel Interior.",
+          "text": "Mam mu Pravadatta kahuthili R Angel Interior ru.",
+          "text_en": "Mam, I am Pravadatta calling from R Angel Interior.",
           "approx_start_sec_est": 3
         },
         {
@@ -7860,15 +7860,15 @@
           "speaker_id": "S1",
           "role": "sales_rep",
           "approx_start_sec": 8,
-          "text": "Toh mam apanankara gote Facebook re inquiry thila home interior pain.",
+          "text": "Toh mam apanankara gotiye Facebook re inquiry thila home interior pain.",
           "text_en": "So mam, you had an inquiry on Facebook for home interior."
         },
         {
           "speaker_id": "S2",
           "role": "customer",
           "approx_start_sec": 12,
-          "text": "Toh kichhi regarding... ha ho mu deithili kintu mu ta sakale pare...",
-          "text_en": "So regarding something... yes, yes I had given it but after that in the morning..."
+          "text": "Toh kichhi regarding. Han hau mu deithili kintu mu ta sakale pare",
+          "text_en": "So regarding something. Yes, okay, I had given it but I, after that in the morning..."
         }
       ],
       "asr_aligned": true,
@@ -7879,59 +7879,59 @@
     "scorecard": {
       "scores": {
         "opening_rapport": 5,
-        "needs_discovery": 1,
+        "needs_discovery": 3,
         "product_pitch": null,
         "objection_handling": null,
         "closing_next_step": null,
         "listening_talk_balance": 8,
-        "empathy_tone": 7,
+        "empathy_tone": 6,
         "professionalism": 7
       },
       "evidence": {
         "opening_rapport": {
           "at_sec": 0.32,
-          "quote": "Hello, yes mam, good afternoon.",
-          "why": "The rep starts with a polite greeting, which is a good start for rapport, but it's very brief and generic."
+          "quote": "Hello yes mam good afternoon.",
+          "why": "The rep starts with a polite greeting, but there's no attempt to build rapport beyond that before diving into the purpose of the call."
         },
         "needs_discovery": {
           "at_sec": 8,
-          "quote": "Toh mam apanankara gote Facebook re inquiry thila home interior pain.",
-          "why": "The rep attempts to initiate needs discovery by referencing the customer's inquiry, but the call ends before any actual discovery can happen. This is a very basic attempt."
+          "quote": "Toh mam apanankara gotiye Facebook re inquiry thila home interior pain.",
+          "why": "The rep identifies the reason for the call (Facebook inquiry for home interior) but doesn't ask any open-ended questions to understand the customer's specific needs or context of the inquiry. It's a statement, not a discovery question."
         },
         "product_pitch": {
-          "at_sec": 0,
-          "quote": "N/A",
-          "why": "The call was too short for any product pitch to occur."
+          "at_sec": 12,
+          "quote": "Toh kichhi regarding. Han hau mu deithili kintu mu ta sakale pare",
+          "why": "The call ends abruptly before any product pitch could occur."
         },
         "objection_handling": {
-          "at_sec": 0,
-          "quote": "N/A",
-          "why": "The call was too short for any objections to be raised or handled."
+          "at_sec": 12,
+          "quote": "Toh kichhi regarding. Han hau mu deithili kintu mu ta sakale pare",
+          "why": "The customer starts to speak, potentially raising an objection or clarifying, but the call ends before the rep can handle it."
         },
         "closing_next_step": {
-          "at_sec": 0,
-          "quote": "N/A",
-          "why": "The call was too short to reach a point of closing or setting next steps."
+          "at_sec": 12,
+          "quote": "Toh kichhi regarding. Han hau mu deithili kintu mu ta sakale pare",
+          "why": "The call ends prematurely, so no closing or next steps were discussed."
         },
         "listening_talk_balance": {
           "at_sec": 12,
-          "quote": "Toh kichhi regarding... ha ho mu deithili kintu mu ta sakale pare...",
-          "why": "The customer had a higher talk ratio (68%) and the longest monologue, indicating the rep allowed the customer to speak, which is good for listening. The rep's talk ratio is 32%."
+          "quote": "Toh kichhi regarding. Han hau mu deithili kintu mu ta sakale pare",
+          "why": "The rep's talk ratio is 32%, indicating they allowed the customer to speak more, which is good. However, the call is very short, limiting the true assessment of active listening."
         },
         "empathy_tone": {
           "at_sec": 0.32,
-          "quote": "Hello, yes mam, good afternoon.",
-          "why": "The rep's tone seems polite and respectful, using 'mam'. There's no indication of a lack of empathy, but also no strong evidence of it due to the call's brevity."
+          "quote": "Hello yes mam good afternoon.",
+          "why": "The rep's tone is polite and professional, but there's no specific instance of expressing empathy due to the brevity of the call."
         },
         "professionalism": {
-          "at_sec": 3,
-          "quote": "Mam mu Prabhudatta kouthili R Angel Interior ru.",
-          "why": "The rep clearly introduces themselves and their company, which is professional. The overall demeanor seems appropriate for a business call."
+          "at_sec": 0.32,
+          "quote": "Hello yes mam good afternoon. Mam mu Pravadatta kahuthili R Angel Interior ru.",
+          "why": "The rep introduces themselves and their company clearly and states the purpose of the call, demonstrating professionalism. The language used is appropriate."
         }
       },
       "rep_talk_ratio_pct": 32,
       "overall_score": 4,
-      "one_line_verdict": "The call was too brief to assess most sales dimensions, but the rep demonstrated basic professionalism and allowed the customer to speak."
+      "one_line_verdict": "The call was too short to fully assess the sales rep's skills, but initial interactions were polite and professional, though lacking in deeper discovery."
     },
     "sentiment": {
       "customer_sentiment_overall": "neutral",
@@ -7941,13 +7941,13 @@
           "phase": "opening",
           "at_sec": 1.44,
           "sentiment": "neutral",
-          "note": "Customer responds to greeting."
+          "note": "Customer responds politely to the greeting."
         },
         {
           "phase": "discovery",
           "at_sec": 12,
           "sentiment": "neutral",
-          "note": "Customer acknowledges the inquiry but the call cuts off."
+          "note": "Customer acknowledges the inquiry but seems to be recalling details or has a follow-up thought."
         }
       ],
       "emotion_timeline": [
@@ -7958,135 +7958,165 @@
           "evidence": "Good afternoon."
         },
         {
+          "at_sec": 1.44,
+          "who": "customer",
+          "emotion": "neutral",
+          "evidence": "Hmm."
+        },
+        {
           "at_sec": 12,
           "who": "customer",
           "emotion": "neutral",
-          "evidence": "So regarding something... yes, yes I had given it but after that in the morning..."
+          "evidence": "Toh kichhi regarding. Han hau mu deithili kintu mu ta sakale pare"
         }
       ],
       "key_positive_moments": [],
       "key_negative_moments": [],
-      "rep_tone_assessment": "The rep's tone was polite and professional, starting with a clear greeting and identifying themselves and the purpose of the call. They were direct in their approach, referencing the customer's Facebook inquiry. The call was too short to assess further nuances in tone."
+      "rep_tone_assessment": "The rep's tone was polite and professional, starting with a clear greeting and identifying themselves and the purpose of the call. They were direct in referencing the customer's Facebook inquiry, maintaining a neutral and informative demeanor."
     },
     "structure": {
       "phases": [
         {
           "phase": "opening",
           "present": true,
-          "at_sec": 0.32,
-          "quality": 6,
-          "note": "The rep started with a polite greeting and introduced themselves and their company. However, no attempt at rapport building beyond the initial greeting was observed."
+          "at_sec": 0,
+          "quality": 3,
+          "note": "The rep greeted the customer and introduced themselves, but there was no attempt at rapport building beyond a formal greeting."
         },
         {
           "phase": "discovery",
           "present": true,
           "at_sec": 8,
-          "quality": 3,
-          "note": "The rep attempted to initiate discovery by referencing the customer's Facebook inquiry. However, the call ended abruptly before any meaningful discovery could take place. No open-ended questions were asked."
+          "quality": 2,
+          "note": "The rep initiated discovery by referencing the customer's Facebook inquiry. However, the call ended before any meaningful discovery could occur."
         },
         {
           "phase": "pitch",
           "present": false,
           "at_sec": null,
           "quality": null,
-          "note": "The call ended before any pitch could be delivered."
+          "note": "The call ended before a pitch could be made."
         },
         {
           "phase": "objection_handling",
           "present": false,
           "at_sec": null,
           "quality": null,
-          "note": "The call ended before any objections were raised or handled."
+          "note": "The call ended before any objections could arise."
         },
         {
           "phase": "close",
           "present": false,
           "at_sec": null,
           "quality": null,
-          "note": "The call ended before any attempt to close or set next steps."
+          "note": "The call ended before a close or next step could be attempted."
         }
       ],
       "phases_present_count": 2,
       "followed_sequence": true,
       "issues": [
-        "Call ended prematurely, preventing further progression through the sales structure.",
-        "Lack of rapport building beyond initial greeting.",
-        "Discovery was initiated but not executed due to call termination."
+        "Call was too short to complete the standard structure.",
+        "Lack of rapport building in the opening."
       ],
-      "verdict": "Only the opening and an attempt at discovery were present. The call ended prematurely, preventing the rep from following the full sales structure."
+      "verdict": "Followed 2/5 stages; call was cut short before full structure could be executed."
     },
     "objection": {
-      "objections": [],
+      "objections": [
+        {
+          "at_sec": 12,
+          "objection": "I had given it but I, after that in the morning...",
+          "how_handled": "Not handled, call was cut short.",
+          "handled_effectively": false
+        }
+      ],
       "buying_signals": [],
       "red_flags": [],
       "outcome": "unclear",
       "conversion_likelihood_pct": 20,
-      "recommended_next_action": "Attempt to reconnect with the customer to understand their current needs and availability, referencing the previous inquiry."
+      "recommended_next_action": "Attempt to re-establish contact with the customer to understand the context of her last statement and continue the conversation about her home interior inquiry."
     },
     "winback": {
       "burnt_customer": false,
       "trust_concerns": [],
-      "summary": "The transcript provided is too short to determine if the customer has any prior bad experiences or broken trust. The conversation ends before any substantive discussion about the interior design project begins, so the rep had no opportunity to rebuild trust."
+      "summary": "The transcript provided is too short to determine if the customer has any prior bad experiences or broken trust. The conversation ends before any substantive discussion about the interior design project begins, and therefore, no trust concerns are raised or addressed by the rep."
     },
     "coaching": {
-      "top_strengths": [],
-      "top_improvements": [
+      "top_strengths": [
         {
-          "at_sec": 8,
-          "issue": "The rep immediately jumped into the reason for the call without confirming if it was a good time to speak.",
-          "why_it_matters": "Starting a call without checking for availability can lead to immediate disengagement or a rushed conversation, as the customer might be busy or unprepared to talk. It shows a lack of respect for their time and can set a negative tone.",
-          "fix": "After introducing yourself, always ask if it's a good time to talk. For example, 'Mam, I'm Prabhudatta from R Angel Interior. Is this a good time for a quick chat about your home interior inquiry?'",
-          "drill": "Practice opening lines with a colleague where you introduce yourself and then immediately ask for permission to continue the conversation. Focus on making it sound natural and not like a script."
+          "at_sec": 0.32,
+          "point": "The rep started the call with a polite and professional greeting.",
+          "quote": "Hello yes mam good afternoon."
         },
         {
+          "at_sec": 8,
+          "point": "The rep immediately referenced the reason for the call, linking it to the customer's previous inquiry.",
+          "quote": "Toh mam apanankara gotiye Facebook re inquiry thila home interior pain."
+        }
+      ],
+      "top_improvements": [
+        {
           "at_sec": 1.44,
-          "issue": "The rep's introduction was very quick and didn't allow the customer to fully process who was calling before moving on to the reason for the call.",
-          "why_it_matters": "A rushed introduction can make the customer feel like they're being sold to immediately, rather than having a conversation. It can also lead to confusion if they didn't catch the company name or your name clearly.",
-          "fix": "Slow down your introduction slightly. Give the customer a moment to register your name and company. For example, 'Mam, I am Prabhudatta calling from R Angel Interior.' Then pause briefly before moving to the next point.",
-          "drill": "Record yourself saying your opening line. Listen back and identify if there are any points where you could slow down or add a brief pause to improve clarity and allow the listener to absorb the information."
+          "issue": "The rep spoke over the customer's greeting.",
+          "why_it_matters": "Interrupting, even unintentionally, can make the customer feel unheard and rushed, setting a negative tone for the call. It also shows a lack of active listening.",
+          "fix": "Wait for the customer to finish their greeting before introducing yourself. A slight pause ensures you're not speaking over them.",
+          "drill": "Practice active listening by repeating the last two words the customer said in your head before you speak. This forces a micro-pause."
+        },
+        {
+          "at_sec": 8,
+          "issue": "The rep jumped straight into the reason for the call without confirming if it was a good time to speak.",
+          "why_it_matters": "Customers are often busy. Asking for permission to speak shows respect for their time and increases the likelihood of a productive conversation. Without it, you risk catching them at an inconvenient moment, leading to a quick dismissal.",
+          "fix": "After introducing yourself and the company, ask, 'Is this a good time for a quick chat about your inquiry?' or 'Do you have a moment to discuss your home interior needs?'",
+          "drill": "Role-play opening calls with a colleague, focusing on adding a permission-based opening question. The colleague should sometimes say 'no' to practice handling objections gracefully."
         }
       ],
       "exemplar_quote": {
-        "at_sec": 0.32,
-        "quote": "Hello, yes mam, good afternoon."
+        "at_sec": 8,
+        "quote": "Toh mam apanankara gotiye Facebook re inquiry thila home interior pain."
       },
       "antipattern_quote": {
-        "at_sec": 8,
-        "quote": "Toh mam apanankara gote Facebook re inquiry thila home interior pain."
+        "at_sec": 1.44,
+        "quote": "Mam mu Pravadatta kahuthili R Angel Interior ru."
       },
       "one_thing_to_change": "Always ask for permission to speak before diving into the purpose of the call."
     },
     "crosscheck": {
-      "agreement_score": 0.25,
+      "agreement_score": 0.2,
       "agreements": [],
       "divergences": [
         {
+          "at_sec": 2,
+          "audio_says": "customer: Neutral (low-pitched, slow, monotone response)",
+          "text_says": "customer: neutral (Good afternoon.)",
+          "likely_explanation": "The customer's initial verbal response 'Good afternoon' is a polite, neutral phrase. However, the audio analysis detects a lack of engagement in the vocal delivery (slow, monotone), suggesting a deeper underlying disinterest not captured by the words alone.",
+          "coaching_value": "Rep should be aware that polite words don't always equate to genuine engagement. Listen for vocal cues like pace and intonation to gauge true customer interest, even in initial greetings."
+        },
+        {
           "at_sec": 7,
-          "audio_says": "customer: Disengaged (low, breathy, almost sigh-like hum ('hmm'), indicating minimal engagement).",
-          "text_says": "customer: No text detected, implying silence or non-verbal utterance.",
-          "likely_explanation": "The audio agent detected a non-verbal vocalization ('hmm'/'sigh') which the text agent, relying solely on transcribed words, would not register as meaningful text. This highlights the limitation of text-only analysis for non-lexical cues.",
-          "coaching_value": "Rep should be trained to recognize and respond to non-verbal cues of disengagement, such as sighs or hesitant sounds, even when no words are spoken. This 'hmm' was a clear signal of waning interest."
+          "audio_says": "customer: Disinterested (low, breathy, almost sigh-like 'hmm')",
+          "text_says": "customer: neutral (Hmm.)",
+          "likely_explanation": "The word 'Hmm' is inherently ambiguous in text. Audio analysis, however, interprets the specific vocalization (breathy, sigh-like) as a strong indicator of disinterest, whereas the text agent defaults to neutral due to lack of context.",
+          "coaching_value": "Rep needs to pay close attention to non-verbal vocalizations like 'hmm' or 'uh-huh'. The way they are delivered can convey significant meaning (e.g., agreement, confusion, disinterest) that the words themselves do not."
         },
         {
           "at_sec": 12,
-          "audio_says": "customer: Dismissive (Pace quickens slightly, pitch remains low but volume increases, speech becomes more forceful and continuous, suggesting impatience and a desire to end the conversation).",
-          "text_says": "customer: neutral (So regarding something... yes, yes I had given it but after that in the morning...).",
-          "likely_explanation": "The customer's words ('yes, yes I had given it') are factually neutral or even slightly affirmative, leading the text agent to label it as 'neutral'. However, the audio agent picked up on the vocal delivery (quicker pace, increased volume, forceful tone) which conveyed impatience and dismissiveness, overriding the literal meaning of the words.",
-          "coaching_value": "Rep needs to listen beyond the words for the underlying emotion conveyed by tone and pace. Even if the customer says 'yes', if the delivery is dismissive, the rep should recognize this as a signal to pivot or attempt to re-engage, rather than taking the 'yes' at face value."
+          "audio_says": "customer: Dismissive (Pace slightly increases, tone becomes more definitive and flat, suggesting a desire to end the topic.)",
+          "text_says": "customer: neutral (Toh kichhi regarding. Han hau mu deithili kintu mu ta sakale pare)",
+          "likely_explanation": "The customer's words indicate they recall the inquiry ('mu deithili') but also suggest a delay ('sakale pare'). The text agent interprets this as neutral acknowledgment. The audio agent, however, picks up on vocal changes (increased pace, flat, definitive tone) that signal impatience and a desire to move on or end the discussion, which is a stronger negative sentiment than 'neutral'.",
+          "coaching_value": "When a customer's words suggest a delay or a need to revisit later, the rep should listen carefully to their tone and pace. A dismissive tone indicates a need to quickly summarize and schedule a follow-up, rather than pushing for more information in the current call."
         }
       ],
       "confidence_in_emotion_read": "high",
-      "verdict": "The emotion read is highly trustworthy due to the clear divergences between audio and text, which are well-explained by the nature of each analysis. A human should listen to the customer's utterances at 7 seconds and 12 seconds to fully grasp the non-verbal and tonal cues that indicate disengagement and dismissiveness, which are critical coaching opportunities."
+      "verdict": "The emotion read is highly trustworthy, especially for the customer. The audio analysis consistently identifies a deeper level of disengagement and dismissiveness in the customer's voice that the text analysis, limited to words, cannot detect. A human should listen to the customer's responses at 7 and 12 seconds to understand the subtle but significant vocal cues of disinterest and dismissal."
     },
     "audio_emotion": {
       "speakers": [
         {
           "role": "rep",
-          "baseline_voice": "Female, medium-high pitch, clear and articulate, with a slightly sing-song, practiced intonation."
+          "baseline_voice": "Female, high pitch, fast pace, clear and somewhat sing-song intonation."
         },
         {
           "role": "customer",
-          "baseline_voice": "Male, low pitch, somewhat gravelly, speaking at a slow pace with a flat affect."
+          "baseline_voice": "Male, low pitch, slow and slightly gravelly voice, flat intonation."
         }
       ],
       "emotion_timeline": [
@@ -8094,10 +8124,10 @@
           "at_sec": 0,
           "who": "rep",
           "emotion": "Engaged",
-          "intensity": 0.6,
-          "valence": 0.5,
-          "arousal": 0.5,
-          "vocal_cue": "Bright, high-pitched, slightly rapid opening, characteristic of a practiced script."
+          "intensity": 0.7,
+          "valence": 0.6,
+          "arousal": 0.7,
+          "vocal_cue": "High, bright pitch and rapid, energetic pace from the start."
         },
         {
           "at_sec": 2,
@@ -8105,53 +8135,53 @@
           "emotion": "Neutral",
           "intensity": 0.4,
           "valence": 0.0,
-          "arousal": 0.1,
+          "arousal": 0.2,
           "vocal_cue": "Low-pitched, slow, monotone response."
         },
         {
           "at_sec": 7,
           "who": "customer",
-          "emotion": "Disengaged",
+          "emotion": "Disinterested",
           "intensity": 0.5,
-          "valence": -0.2,
+          "valence": -0.3,
           "arousal": 0.1,
-          "vocal_cue": "A low, breathy, almost sigh-like hum ('hmm'), indicating minimal engagement."
+          "vocal_cue": "A low, breathy, almost sigh-like 'hmm' sound, indicating low engagement."
         },
         {
           "at_sec": 12,
           "who": "customer",
           "emotion": "Dismissive",
           "intensity": 0.6,
-          "valence": -0.4,
+          "valence": -0.5,
           "arousal": 0.3,
-          "vocal_cue": "Pace quickens slightly, pitch remains low but volume increases, speech becomes more forceful and continuous, suggesting impatience and a desire to end the conversation."
+          "vocal_cue": "Pace slightly increases, tone becomes more definitive and flat, suggesting a desire to end the topic."
         }
       ],
       "vocal_events": [
         {
-          "at_sec": 7,
-          "type": "sigh",
+          "at_sec": 14,
+          "type": "overlap",
           "who": "customer",
-          "note": "A low, breathy hum that functions as a minimal acknowledgement, bordering on a sigh of disinterest."
+          "note": "Customer begins speaking while the rep is still finishing her sentence, showing impatience."
         }
       ],
       "speaker_summaries": [
         {
           "who": "rep",
-          "overall_tone": "Polite and scripted",
-          "energy": "medium",
-          "emotional_shift": "Remained consistently bright and professional throughout her speaking turns, showing no significant emotional change."
+          "overall_tone": "Polite and energetic",
+          "energy": "high",
+          "emotional_shift": "Remained consistently high-energy and bright throughout the short interaction."
         },
         {
           "who": "customer",
-          "overall_tone": "Disinterested and slightly impatient",
+          "overall_tone": "Disengaged and slightly impatient",
           "energy": "low",
-          "emotional_shift": "Shifted from neutral disengagement to a more active, dismissive tone as the call progressed."
+          "emotional_shift": "Shifted from neutral disinterest to a more actively dismissive tone as the call progressed."
         }
       ],
-      "customer_overall_valence": -0.3,
-      "rep_overall_warmth": 0.6,
-      "headline": "An energetic rep meets a disengaged and dismissive customer."
+      "customer_overall_valence": -0.4,
+      "rep_overall_warmth": 0.8,
+      "headline": "An energetic rep meets a disengaged and dismissive customer, creating a stark energy mismatch."
     },
     "metrics": {
       "duration_sec": 16,
@@ -8165,8 +8195,14 @@
         "sec": 7,
         "start": 1.44
       },
-      "interruptions": [],
-      "n_interruptions": 0,
+      "interruptions": [
+        {
+          "at_sec": 14,
+          "who": "customer",
+          "note": "Customer begins speaking while the rep is still finishing her sentence, showing impatience."
+        }
+      ],
+      "n_interruptions": 1,
       "pauses": [],
       "n_pauses": 0,
       "rep_questions_asked": 0,

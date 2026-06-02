@@ -171,10 +171,15 @@ export default function CallList() {
                     {String(i + 1).padStart(2, '0')}
                   </span>
 
-                  {/* Call ID */}
+                  {/* Call ID — styled as a hyperlink so it's clearly clickable */}
                   <div>
-                    <p style={{ fontWeight: 600, fontSize: 14, color: '#1A0F08', letterSpacing: '-0.01em' }}>
+                    <p style={{
+                      fontWeight: 600, fontSize: 14, color: '#C06E15', letterSpacing: '-0.01em',
+                      textDecoration: 'underline', textDecorationColor: '#E3C58E', textUnderlineOffset: 3,
+                      display: 'inline-flex', alignItems: 'center', gap: 5,
+                    }}>
                       {shortId(call.id)}
+                      <span aria-hidden style={{ fontSize: 12, color: '#C06E15' }}>↗</span>
                     </p>
                     <p style={{ fontSize: 11, color: '#8F7354', fontFamily: 'JetBrains Mono, monospace', marginTop: 2 }}>
                       {call.id}
