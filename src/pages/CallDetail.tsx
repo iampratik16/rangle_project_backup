@@ -75,6 +75,7 @@ export default function CallDetail() {
           {/* breadcrumb bar */}
           <div className="bg-zinc-950 px-4 py-2 flex items-center gap-3 text-sm">
             <Link to="/" className="text-zinc-500 hover:text-zinc-300 transition-colors text-xs">← All calls</Link>
+            <Link to={`/call/${call.id}/atelier`} className="text-amber-400 hover:text-amber-300 transition-colors text-xs font-semibold">Atelier view</Link>
             <span className="text-zinc-700">/</span>
             <span className="text-white font-semibold text-xs">{shortId(call.id)}</span>
             <span className="text-zinc-600 text-xs">{tr.languages?.join(' · ')}</span>
@@ -92,7 +93,7 @@ export default function CallDetail() {
           <AudioPlayer src={audioUrl(call.id)} callId={call.id} score={sc?.overall_score} />
 
           {/* section nav */}
-          <div className="bg-white border-b border-zinc-100 px-4 overflow-x-auto">
+          <div className="bg-white border-b border-zinc-100 px-4 overflow-x-auto h-10">
             <div className="flex gap-0.5 py-1.5">
               {NAV.map(({ id: nid, label }) => (
                 <a
