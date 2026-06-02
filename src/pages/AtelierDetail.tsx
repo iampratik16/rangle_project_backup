@@ -3,7 +3,7 @@ import { useParams, Link } from 'react-router-dom';
 import callsRaw from '../data/calls.json';
 import type { Call } from '../types/analysis';
 import { fmtTime } from '../components/atelier/atelierUtils';
-import { audioUrl } from '../lib/utils';
+import { audioUrl, isRealQuote } from '../lib/utils';
 import { PlayerProvider, usePlayer } from '../context/PlayerContext';
 import AtelierMasthead from '../components/atelier/AtelierMasthead';
 import AtelierButton from '../components/atelier/AtelierButton';
@@ -117,7 +117,7 @@ function deriveCoaching(call: Call) {
   if (!co) return [];
   const notes = [];
   for (const s of (co.top_strengths ?? []).slice(0, 2))
-    notes.push({ kind: 'win' as const, title: s.point.slice(0, 70), body: s.quote?.slice(0, 130) ?? '' });
+    notes.push({ kind: 'win' as const, title: s.point.slice(0, 70), body: isRealQuote(s.quote) ? s.quote!.slice(0, 130) : '' });
   for (const imp of (co.top_improvements ?? []).slice(0, 2))
     notes.push({ kind: 'fix' as const, title: imp.issue.slice(0, 70), body: imp.fix?.slice(0, 130) ?? '' });
   if (co.one_thing_to_change)
@@ -411,14 +411,14 @@ export default function AtelierDetail() {
                             <div style={{ padding: '12px 16px', background: '#FBF5EA', border: '1px solid #E8DABD', borderRadius: 8 }}>
                               <p style={{ fontSize: 10, textTransform: 'uppercase', letterSpacing: '0.12em', fontWeight: 600, color: '#C06E15', marginBottom: 6 }}>AI reasoning for this call</p>
                               <p style={{ fontSize: 13, color: '#473120', lineHeight: 1.65 }}>{ev.why}</p>
-                              {(ev.quote || (ev.at_sec != null && ev.at_sec > 0)) && (
+                              {(isRealQuote(ev.quote) || (ev.at_sec != null && ev.at_sec > 0)) && (
                                 <div style={{ display: 'flex', alignItems: 'flex-start', gap: 10, marginTop: 8, paddingTop: 8, borderTop: '1px solid #E8DABD' }}>
                                   {ev.at_sec != null && ev.at_sec > 0 && (
                                     <span style={{ flexShrink: 0, paddingTop: 1 }}>
                                       <AtelierSeekButton sec={ev.at_sec} />
                                     </span>
                                   )}
-                                  {ev.quote && (
+                                  {isRealQuote(ev.quote) && (
                                     <p style={{ fontSize: 12, color: '#8F7354', fontStyle: 'italic', lineHeight: 1.55 }}>
                                       "{ev.quote}"
                                     </p>

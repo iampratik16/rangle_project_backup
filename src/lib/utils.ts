@@ -8,6 +8,17 @@ export function audioUrl(callId: string): string {
   return `${GCS_AUDIO_BASE}/${callId}.${ext}`;
 }
 
+// A cited quote is "real" only if it's actual speech — not a placeholder the
+// model wrote to mean "no quote" (null / N/A / "No exemplar quote available…").
+// Mirrors the backend grounding eval (lib_eval.py _is_real_quote).
+const QUOTE_PLACEHOLDERS = new Set(['null', 'none', 'n/a', 'na', '-', '—', '']);
+const NO_QUOTE_RE = /\bno\s+(exemplar|antipattern|suitable|clear|specific|relevant|notable)?\s*quote\b|\bquote\s+(is\s+)?(not\s+)?available\b|\bnot\s+applicable\b/i;
+export function isRealQuote(q: string | null | undefined): boolean {
+  if (typeof q !== 'string') return false;
+  const s = q.trim().toLowerCase();
+  return s !== '' && !QUOTE_PLACEHOLDERS.has(s) && !NO_QUOTE_RE.test(s);
+}
+
 export function mmss(sec: number | undefined | null): string {
   if (sec == null) return '--:--';
   const s = Math.round(sec);
