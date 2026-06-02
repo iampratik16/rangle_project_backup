@@ -1,182 +1,260 @@
+'use client';
+
 import { Link } from 'react-router-dom';
 import callsRaw from '../data/calls.json';
 import type { Call } from '../types/analysis';
 import { shortId } from '../lib/utils';
+import { scoreTone, fmtTime } from '../components/atelier/atelierUtils';
 
 const calls = callsRaw as unknown as Call[];
 
-function scoreStyle(s: number | undefined) {
-  if (s == null) return { text: 'text-zinc-300', ring: 'ring-zinc-100' };
-  if (s >= 8)    return { text: 'text-emerald-600', ring: 'ring-emerald-100' };
-  if (s >= 6)    return { text: 'text-green-600',   ring: 'ring-green-100'   };
-  if (s >= 4)    return { text: 'text-amber-500',   ring: 'ring-amber-100'   };
-  return         { text: 'text-red-500',             ring: 'ring-red-100'     };
-}
-
-const OUTCOME_STYLES: Record<string, string> = {
-  won:           'bg-emerald-50 text-emerald-700 border-emerald-200',
-  next_step_set: 'bg-blue-50 text-blue-700 border-blue-200',
-  stalled:       'bg-amber-50 text-amber-700 border-amber-200',
-  lost:          'bg-red-50 text-red-700 border-red-200',
+const OUTCOME_MAP: Record<string, { label: string; dot: string }> = {
+  won:           { label: 'Won',       dot: '#4C8B3A' },
+  next_step_set: { label: 'Next step', dot: '#E08A2A' },
+  stalled:       { label: 'Stalled',   dot: '#D89B1F' },
+  lost:          { label: 'Lost',      dot: '#C8371B' },
+  unclear:       { label: 'Unclear',   dot: '#8F7354' },
 };
-
-const SENTIMENT_STYLES: Record<string, string> = {
-  positive: 'bg-green-50 text-green-700 border-green-200',
-  negative: 'bg-red-50 text-red-700 border-red-200',
-  mixed:    'bg-amber-50 text-amber-700 border-amber-200',
-  neutral:  'bg-zinc-100 text-zinc-600 border-zinc-200',
-};
-
-const DIM_LABELS: Record<string, string> = {
-  opening_rapport: 'Open', needs_discovery: 'Disc.', objection_handling: 'Obj.', closing_next_step: 'Close',
-};
-
-function DimPip({ v }: { v: number | null | undefined }) {
-  const c = v == null ? 'bg-zinc-100 text-zinc-300' : v >= 7 ? 'bg-emerald-50 text-emerald-700' : v >= 5 ? 'bg-amber-50 text-amber-600' : 'bg-red-50 text-red-600';
-  return <span className={`text-[11px] font-semibold tabular-nums px-1.5 py-0.5 rounded ${c}`}>{v ?? '—'}</span>;
-}
+const outcomeInfo = (key?: string) => key ? (OUTCOME_MAP[key] ?? { label: key, dot: '#8F7354' }) : null;
 
 export default function CallList() {
   const analyzed = calls.filter(c => c.scorecard?.overall_score != null);
   const pending   = calls.filter(c => !c.scorecard?.overall_score);
 
   const avgScore = analyzed.length
-    ? (analyzed.reduce((s, c) => s + (c.scorecard?.overall_score ?? 0), 0) / analyzed.length).toFixed(1)
-    : '—';
-  const won     = analyzed.filter(c => c.objection?.outcome === 'won' || c.objection?.outcome === 'next_step_set').length;
+    ? analyzed.reduce((s, c) => s + (c.scorecard?.overall_score ?? 0), 0) / analyzed.length
+    : 0;
+  const won = analyzed.filter(c =>
+    c.objection?.outcome === 'won' || c.objection?.outcome === 'next_step_set'
+  ).length;
+  const successRate = analyzed.length ? Math.round((won / analyzed.length) * 100) : 0;
+
+  const sorted = [...analyzed].sort(
+    (a, b) => (b.scorecard?.overall_score ?? 0) - (a.scorecard?.overall_score ?? 0)
+  );
+
+  const eyebrow: React.CSSProperties = {
+    fontSize: 11,
+    textTransform: 'uppercase',
+    letterSpacing: '0.18em',
+    fontWeight: 600,
+    color: '#C06E15',
+    fontFamily: 'Inter Tight, sans-serif',
+  };
 
   return (
-    <div className="min-h-screen bg-zinc-50">
-      {/* top nav */}
-      <header className="border-b border-zinc-200 bg-white/80 backdrop-blur-sm sticky top-0 z-20">
-        <div className="max-w-5xl mx-auto px-6 h-12 flex items-center justify-between">
-          <div className="flex items-center gap-2">
-            <div className="w-5 h-5 rounded-full bg-zinc-900 flex items-center justify-center">
-              <div className="w-2 h-2 rounded-full bg-white" />
-            </div>
-            <span className="text-sm font-semibold text-zinc-900 tracking-tight">Sales Intelligence</span>
-          </div>
-          <span className="text-xs text-zinc-400">Vertex AI · Gemini 2.5 Pro</span>
-        </div>
-      </header>
+    <div style={{ height: '100%', overflowY: 'auto', background: '#FBF5EA', fontFamily: 'Inter Tight, sans-serif', color: '#1A0F08' }}>
+      <main style={{ padding: '40px 56px 64px' }}>
 
-      <main className="max-w-5xl mx-auto px-6 py-10">
-        {/* page header */}
-        <div className="mb-8">
-          <h1 className="text-2xl font-bold text-zinc-900 tracking-tight">Sales Calls</h1>
-          <p className="text-sm text-zinc-400 mt-1">
-            {analyzed.length} analyzed · {pending.length} pending
+        {/* Header */}
+        <div style={{ marginBottom: 44 }}>
+          <div style={eyebrow}>Sales Intelligence</div>
+          <h1 style={{
+            fontFamily: 'Fraunces, Georgia, serif',
+            fontSize: 42,
+            fontWeight: 500,
+            letterSpacing: '-0.025em',
+            lineHeight: 1.05,
+            margin: '12px 0 0',
+            color: '#1A0F08',
+            fontVariationSettings: '"opsz" 120, "SOFT" 40',
+          }}>
+            Call analytics
+          </h1>
+          <p style={{ marginTop: 10, fontSize: 15, color: '#6B4E35', lineHeight: 1.6 }}>
+            {analyzed.length} sessions analyzed · powered by Gemini 2.5 Pro
           </p>
         </div>
 
-        {/* summary stats */}
+        {/* KPI band */}
         {analyzed.length > 0 && (
-          <div className="grid grid-cols-3 gap-4 mb-8">
+          <div style={{
+            display: 'grid',
+            gridTemplateColumns: 'repeat(4, 1fr)',
+            gap: 0,
+            marginBottom: 48,
+            borderTop: '1px solid #E8DABD',
+            borderBottom: '1px solid #E8DABD',
+          }}>
             {[
-              { label: 'Avg. score', value: `${avgScore}/10`, sub: 'across analyzed calls' },
-              { label: 'Positive outcomes', value: `${won}/${analyzed.length}`, sub: 'won or next step set' },
-              { label: 'Total analyzed', value: `${analyzed.length}`, sub: `+ ${pending.length} pending` },
-            ].map(({ label, value, sub }) => (
-              <div key={label} className="bg-white rounded-xl border border-zinc-200 p-4">
-                <div className="text-[10px] uppercase tracking-widest text-zinc-400 font-medium mb-1">{label}</div>
-                <div className="text-xl font-bold text-zinc-900 tabular-nums">{value}</div>
-                <div className="text-xs text-zinc-400 mt-0.5">{sub}</div>
+              { label: 'Avg score',     value: avgScore.toFixed(1), unit: '/10' },
+              { label: 'Success rate',  value: `${successRate}%`,   unit: '' },
+              { label: 'Analyzed',      value: String(analyzed.length), unit: '' },
+              { label: 'Pending',       value: String(pending.length),  unit: '' },
+            ].map(({ label, value, unit }, i) => (
+              <div key={label} style={{
+                padding: '20px 24px 20px 0',
+                borderRight: i < 3 ? '1px solid #E8DABD' : 'none',
+                paddingLeft: i > 0 ? 24 : 0,
+              }}>
+                <div style={{ fontSize: 11, letterSpacing: '0.12em', textTransform: 'uppercase', color: '#6B4E35', marginBottom: 6, fontWeight: 600 }}>
+                  {label}
+                </div>
+                <div style={{ display: 'flex', alignItems: 'baseline', gap: 4 }}>
+                  <span style={{
+                    fontFamily: 'Fraunces, Georgia, serif',
+                    fontSize: 28,
+                    fontWeight: 500,
+                    letterSpacing: '-0.02em',
+                    color: '#1A0F08',
+                    fontVariationSettings: '"opsz" 80, "SOFT" 20',
+                  }}>{value}</span>
+                  {unit && <span style={{ fontSize: 13, color: '#8F7354' }}>{unit}</span>}
+                </div>
               </div>
             ))}
           </div>
         )}
 
-        {/* call cards */}
-        <div className="space-y-3">
-          {analyzed.map(call => {
-            const sc  = call.scorecard!;
-            const tr  = call.transcript;
-            const ob  = call.objection;
-            const se  = call.sentiment;
-            const ae  = call.audio_emotion;
-            const ss  = scoreStyle(sc.overall_score);
-
-            return (
-              <Link
-                key={call.id}
-                to={`/call/${call.id}`}
-                className="group block bg-white rounded-xl border border-zinc-200 hover:border-zinc-300 hover:shadow-sm transition-all duration-150 overflow-hidden"
-              >
-                <div className="p-5">
-                  <div className="flex items-start gap-4">
-                    {/* score ring */}
-                    <div className={`w-12 h-12 rounded-full ring-4 ${ss.ring} flex items-center justify-center flex-shrink-0 bg-white`}>
-                      <span className={`text-xl font-bold tabular-nums ${ss.text}`}>{sc.overall_score}</span>
-                    </div>
-
-                    {/* main content */}
-                    <div className="flex-1 min-w-0">
-                      <div className="flex items-center gap-2 mb-1">
-                        <span className="text-sm font-semibold text-zinc-900">{shortId(call.id)}</span>
-                        <span className="text-xs text-zinc-400">{tr.languages?.join(' · ')}</span>
-                        {call.asr_aligned && (
-                          <span className="text-[10px] font-mono text-teal-600 bg-teal-50 border border-teal-200 rounded px-1.5 py-px">ASR</span>
-                        )}
-                      </div>
-                      <p className="text-sm text-zinc-500 leading-snug line-clamp-1">{sc.one_line_verdict}</p>
-
-                      {/* badges + dims */}
-                      <div className="mt-3 flex items-center gap-3 flex-wrap">
-                        {ob?.outcome && (
-                          <span className={`badge ${OUTCOME_STYLES[ob.outcome] ?? 'bg-zinc-50 text-zinc-600 border-zinc-200'}`}>
-                            {ob.outcome.replace('_', ' ')}
-                          </span>
-                        )}
-                        {se?.customer_sentiment_overall && (
-                          <span className={`badge ${SENTIMENT_STYLES[se.customer_sentiment_overall] ?? 'bg-zinc-50 text-zinc-600 border-zinc-200'}`}>
-                            {se.customer_sentiment_overall}
-                          </span>
-                        )}
-                        {call.winback?.burnt_customer && (
-                          <span className="badge bg-orange-50 text-orange-700 border-orange-200">burnt</span>
-                        )}
-
-                        <div className="ml-auto flex items-center gap-2">
-                          {(['opening_rapport','needs_discovery','objection_handling','closing_next_step'] as const).map(k => (
-                            <div key={k} className="flex flex-col items-center gap-0.5">
-                              <DimPip v={sc.scores?.[k]} />
-                              <span className="text-[9px] text-zinc-300">{DIM_LABELS[k]}</span>
-                            </div>
-                          ))}
-                        </div>
-                      </div>
-                    </div>
-
-                    {/* right meta */}
-                    <div className="flex-shrink-0 text-right hidden sm:block">
-                      <div className="text-xs text-zinc-400 mb-1">
-                        {ob?.conversion_likelihood_pct != null ? `${ob.conversion_likelihood_pct}% conv.` : '—'}
-                      </div>
-                      <div className="text-xs text-zinc-400 mb-1">
-                        {ae?.rep_overall_warmth != null ? `♥︎ ${Math.round(ae.rep_overall_warmth * 10)}/10` : ''}
-                      </div>
-                      <div className="text-xs text-zinc-300">₹{call.cost_inr_total}</div>
-                    </div>
-                  </div>
-                </div>
-
-                {/* bottom progress bar */}
-                <div className="h-px bg-zinc-100 group-hover:bg-zinc-200 transition-colors" />
-              </Link>
-            );
-          })}
-
-          {/* pending */}
-          {pending.map(call => (
-            <div key={call.id} className="bg-zinc-50 rounded-xl border border-zinc-200 border-dashed p-4 flex items-center gap-3 opacity-50">
-              <div className="w-8 h-8 rounded-full bg-zinc-200" />
-              <div>
-                <span className="text-sm font-medium text-zinc-500">{shortId(call.id)}</span>
-                <p className="text-xs text-zinc-400">{call.transcript?.languages?.join(' / ')} · not yet analyzed</p>
-              </div>
+        {/* Table */}
+        {analyzed.length > 0 && (
+          <section style={{ marginBottom: 48 }}>
+            <div style={{ display: 'flex', alignItems: 'baseline', justifyContent: 'space-between', marginBottom: 16 }}>
+              <h2 style={{
+                fontFamily: 'Fraunces, Georgia, serif',
+                fontSize: 22,
+                fontWeight: 500,
+                letterSpacing: '-0.01em',
+                color: '#1A0F08',
+              }}>
+                Performance leaderboard
+              </h2>
+              <span style={{ fontSize: 11, letterSpacing: '0.1em', color: '#8F7354', textTransform: 'uppercase', fontFamily: 'Inter Tight, sans-serif' }}>
+                {analyzed.length} records
+              </span>
             </div>
-          ))}
-        </div>
+
+            {/* Table header */}
+            <div style={{
+              display: 'grid',
+              gridTemplateColumns: '40px 1fr 72px 80px 120px 90px 80px',
+              gap: '0 20px',
+              padding: '10px 16px',
+              borderTop: '1px solid #E8DABD',
+              borderBottom: '1px solid #E8DABD',
+            }}>
+              {['#', 'Call', 'Score', 'Duration', 'Outcome', 'Conv.', 'Languages'].map((h, i) => (
+                <span key={i} style={{ fontSize: 10, letterSpacing: '0.15em', textTransform: 'uppercase', color: '#8F7354', fontWeight: 600 }}>
+                  {h}
+                </span>
+              ))}
+            </div>
+
+            {/* Rows */}
+            {sorted.map((call, i) => {
+              const sc  = call.scorecard!;
+              const ob  = call.objection;
+              const out = outcomeInfo(ob?.outcome);
+              const score = sc.overall_score;
+              const tone = scoreTone(score);
+
+              return (
+                <Link
+                  key={call.id}
+                  to={`/call/${call.id}`}
+                  style={{
+                    display: 'grid',
+                    gridTemplateColumns: '40px 1fr 72px 80px 120px 90px 80px',
+                    gap: '0 20px',
+                    padding: '14px 16px',
+                    borderBottom: '1px solid #E8DABD',
+                    textDecoration: 'none',
+                    color: 'inherit',
+                    transition: 'background 120ms',
+                    alignItems: 'center',
+                  }}
+                  onMouseEnter={e => (e.currentTarget.style.background = '#F6EDD8')}
+                  onMouseLeave={e => (e.currentTarget.style.background = 'transparent')}
+                >
+                  {/* Rank */}
+                  <span style={{ fontFamily: 'JetBrains Mono, monospace', fontSize: 11, color: '#B39B7C' }}>
+                    {String(i + 1).padStart(2, '0')}
+                  </span>
+
+                  {/* Call ID */}
+                  <div>
+                    <p style={{ fontWeight: 600, fontSize: 14, color: '#1A0F08', letterSpacing: '-0.01em' }}>
+                      {shortId(call.id)}
+                    </p>
+                    <p style={{ fontSize: 11, color: '#8F7354', fontFamily: 'JetBrains Mono, monospace', marginTop: 2 }}>
+                      {call.id}
+                    </p>
+                  </div>
+
+                  {/* Score */}
+                  <div style={{ display: 'flex', alignItems: 'baseline', gap: 3 }}>
+                    <span style={{
+                      fontFamily: 'Fraunces, Georgia, serif',
+                      fontSize: 22,
+                      fontWeight: 500,
+                      color: tone.stroke,
+                      letterSpacing: '-0.02em',
+                      lineHeight: 1,
+                    }}>{score}</span>
+                    <span style={{ fontSize: 11, color: '#B39B7C' }}>/10</span>
+                  </div>
+
+                  {/* Duration */}
+                  <span style={{ fontFamily: 'JetBrains Mono, monospace', fontSize: 13, color: '#473120' }}>
+                    {(() => {
+                      const dur = call.metrics?.duration_sec ?? call.transcript?.duration_estimate_sec ?? 0;
+                      return dur > 0 ? fmtTime(dur) : '—';
+                    })()}
+                  </span>
+
+                  {/* Outcome */}
+                  {out ? (
+                    <div style={{ display: 'flex', alignItems: 'center', gap: 6 }}>
+                      <span style={{ width: 6, height: 6, borderRadius: 999, background: out.dot, flexShrink: 0 }} />
+                      <span style={{ fontSize: 13, color: '#473120', fontWeight: 500 }}>{out.label}</span>
+                    </div>
+                  ) : <span style={{ color: '#B39B7C', fontSize: 13 }}>—</span>}
+
+                  {/* Conversion */}
+                  <span style={{ fontFamily: 'JetBrains Mono, monospace', fontSize: 13, color: '#473120' }}>
+                    {ob?.conversion_likelihood_pct != null ? `${ob.conversion_likelihood_pct}%` : '—'}
+                  </span>
+
+                  {/* Languages */}
+                  <span style={{ fontSize: 12, color: '#6B4E35' }}>
+                    {call.transcript?.languages?.join(' · ')}
+                  </span>
+                </Link>
+              );
+            })}
+          </section>
+        )}
+
+        {/* Pending */}
+        {pending.length > 0 && (
+          <section>
+            <p style={{ ...eyebrow, marginBottom: 12 }}>Processing queue · {pending.length}</p>
+            <div style={{ display: 'flex', flexWrap: 'wrap', gap: 10 }}>
+              {pending.map(call => (
+                <div
+                  key={call.id}
+                  style={{
+                    display: 'flex',
+                    alignItems: 'center',
+                    gap: 10,
+                    padding: '10px 16px',
+                    border: '1px solid #E8DABD',
+                    borderRadius: 10,
+                    background: '#F6EDD8',
+                  }}
+                >
+                  <span
+                    style={{ width: 6, height: 6, borderRadius: 999, background: '#E08A2A', flexShrink: 0 }}
+                    className="animate-pulse"
+                  />
+                  <span style={{ fontSize: 13, fontWeight: 600, color: '#473120' }}>{shortId(call.id)}</span>
+                  <span style={{ fontSize: 11, color: '#8F7354', fontFamily: 'JetBrains Mono, monospace' }}>analyzing…</span>
+                </div>
+              ))}
+            </div>
+          </section>
+        )}
+
       </main>
     </div>
   );

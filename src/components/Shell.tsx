@@ -1,13 +1,13 @@
 import { useState } from 'react';
 import { Link, useLocation } from 'react-router-dom';
 
-const NAV = [
+const TOP_NAV = [
   {
     route: 'calls',
     href: '/',
     label: 'Sales calls',
     icon: (
-      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" className="w-5 h-5 flex-shrink-0">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" className="w-[18px] h-[18px] flex-shrink-0">
         <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.8 19.8 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.69 12a19.8 19.8 0 0 1-3.07-8.67A2 2 0 0 1 3.6 1.26h3a2 2 0 0 1 2 1.72c.127.96.36 1.903.7 2.81a2 2 0 0 1-.45 2.11L7.91 8.91a16 16 0 0 0 6 6l.92-.92a2 2 0 0 1 2.11-.45c.907.34 1.85.573 2.81.7a2 2 0 0 1 1.72 2.03z"/>
       </svg>
     ),
@@ -17,7 +17,7 @@ const NAV = [
     href: '/observatory',
     label: 'Observatory',
     icon: (
-      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" className="w-5 h-5 flex-shrink-0">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" className="w-[18px] h-[18px] flex-shrink-0">
         <circle cx="12" cy="12" r="4"/>
         <path d="M2 12h2M20 12h2M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41"/>
       </svg>
@@ -31,67 +31,75 @@ export default function Shell({ children }: { children: React.ReactNode }) {
   const active = pathname.startsWith('/observatory') ? 'observatory' : 'calls';
 
   return (
-    <div className="flex min-h-screen bg-zinc-50">
-      {/* sidebar */}
+    <div style={{ display: 'flex', height: '100vh', overflow: 'hidden', background: '#FBF5EA' }}>
+
+      {/* Fixed sidebar */}
       <aside
-        className={`
-          fixed top-0 left-0 h-screen z-30 flex flex-col
-          bg-zinc-900 border-r border-zinc-800
-          transition-all duration-200 ease-out overflow-hidden
-          ${expanded ? 'w-48' : 'w-14'}
-        `}
+        style={{
+          position: 'fixed', top: 0, left: 0, height: '100vh', zIndex: 30,
+          display: 'flex', flexDirection: 'column',
+          borderRight: '1px solid #E8DABD', background: '#FBF5EA',
+          width: expanded ? 192 : 56,
+          transition: 'width 200ms ease-out', overflow: 'hidden',
+        }}
         onMouseEnter={() => setExpanded(true)}
         onMouseLeave={() => setExpanded(false)}
       >
-        {/* logo */}
-        <div className="flex items-center gap-3 px-3.5 h-14 flex-shrink-0 border-b border-zinc-800">
-          <div className="w-7 h-7 rounded-lg bg-zinc-700 flex items-center justify-center flex-shrink-0">
-            <svg viewBox="0 0 20 20" className="w-4 h-4 text-zinc-300" fill="none" stroke="currentColor" strokeWidth="1.5">
-              <circle cx="10" cy="10" r="3.5"/>
-              <path d="M10 2v2M10 16v2M2 10h2M16 10h2" strokeLinecap="round"/>
-            </svg>
+        {/* Logo */}
+        <div style={{ display: 'flex', alignItems: 'center', gap: 12, padding: '0 14px', height: 60, flexShrink: 0, borderBottom: '1px solid #E8DABD' }}>
+          <div style={{ width: 32, height: 32, borderRadius: 8, background: '#1A0F08', display: 'flex', alignItems: 'center', justifyContent: 'center', flexShrink: 0, boxShadow: '0 2px 6px rgba(70,38,15,0.18)' }}>
+            <span style={{ color: '#E6B740', fontSize: 15, lineHeight: 1, fontFamily: "'Noto Serif Devanagari', serif", fontWeight: 600 }}>दं</span>
           </div>
-          <span className={`text-sm font-semibold text-zinc-100 whitespace-nowrap transition-opacity duration-150 ${expanded ? 'opacity-100' : 'opacity-0'}`}>
-            Sales AI
-          </span>
+          <div style={{ overflow: 'hidden', whiteSpace: 'nowrap', opacity: expanded ? 1 : 0, transition: 'opacity 150ms' }}>
+            <div style={{ fontSize: 13, fontWeight: 600, color: '#1A0F08', lineHeight: 1.2, fontFamily: 'Inter Tight, sans-serif' }}>Aurora</div>
+            <div style={{ fontSize: 10, color: '#8F7354', textTransform: 'uppercase', letterSpacing: '0.12em', fontFamily: 'Inter Tight, sans-serif' }}>Intelligence</div>
+          </div>
         </div>
 
-        {/* nav */}
-        <nav className="flex flex-col gap-1 p-2 flex-1">
-          {NAV.map(item => (
-            <Link
-              key={item.route}
-              to={item.href}
-              title={item.label}
-              className={`
-                flex items-center gap-3 px-2.5 py-2.5 rounded-lg
-                transition-colors duration-100 select-none
-                ${active === item.route
-                  ? 'bg-zinc-700 text-white'
-                  : 'text-zinc-400 hover:bg-zinc-800 hover:text-zinc-200'}
-              `}
-            >
-              {item.icon}
-              <span className={`text-sm font-medium whitespace-nowrap transition-opacity duration-150 ${expanded ? 'opacity-100' : 'opacity-0'}`}>
-                {item.label}
-              </span>
-            </Link>
-          ))}
+        {/* Nav */}
+        <nav style={{ display: 'flex', flexDirection: 'column', gap: 4, padding: 8, flex: 1 }}>
+          {TOP_NAV.map(item => {
+            const on = active === item.route;
+            return (
+              <Link
+                key={item.route}
+                to={item.href}
+                title={item.label}
+                style={{
+                  display: 'flex', alignItems: 'center', gap: 12,
+                  padding: on ? '10px 10px 10px 8px' : '10px',
+                  borderRadius: 8, textDecoration: 'none',
+                  color: on ? '#1A0F08' : '#6B4E35',
+                  background: on ? '#F6EDD8' : 'transparent',
+                  borderLeft: `2px solid ${on ? '#E08A2A' : 'transparent'}`,
+                  transition: 'background 100ms',
+                  userSelect: 'none',
+                }}
+                onMouseEnter={e => { if (!on) (e.currentTarget as HTMLAnchorElement).style.background = '#F6EDD8'; }}
+                onMouseLeave={e => { if (!on) (e.currentTarget as HTMLAnchorElement).style.background = 'transparent'; }}
+              >
+                {item.icon}
+                <span style={{ fontSize: 13, fontWeight: 500, whiteSpace: 'nowrap', overflow: 'hidden', opacity: expanded ? 1 : 0, transition: 'opacity 150ms', fontFamily: 'Inter Tight, sans-serif' }}>
+                  {item.label}
+                </span>
+              </Link>
+            );
+          })}
         </nav>
 
-        {/* footer */}
-        <div className={`flex items-center gap-3 px-3.5 py-4 border-t border-zinc-800`}>
-          <div className="w-7 h-7 rounded-full bg-zinc-600 flex items-center justify-center flex-shrink-0">
-            <span className="text-xs font-semibold text-zinc-200">RL</span>
+        {/* Footer */}
+        <div style={{ display: 'flex', alignItems: 'center', gap: 12, padding: '16px 14px', borderTop: '1px solid #E8DABD' }}>
+          <div style={{ width: 32, height: 32, borderRadius: '50%', background: '#EEDFBF', border: '1px solid #E8DABD', display: 'flex', alignItems: 'center', justifyContent: 'center', flexShrink: 0 }}>
+            <span style={{ fontSize: 11, fontWeight: 600, color: '#473120', fontFamily: 'Inter Tight, sans-serif' }}>RL</span>
           </div>
-          <span className={`text-xs text-zinc-400 whitespace-nowrap transition-opacity duration-150 ${expanded ? 'opacity-100' : 'opacity-0'}`}>
+          <span style={{ fontSize: 12, color: '#8F7354', whiteSpace: 'nowrap', overflow: 'hidden', opacity: expanded ? 1 : 0, transition: 'opacity 150ms', fontFamily: 'Inter Tight, sans-serif' }}>
             Radlabs
           </span>
         </div>
       </aside>
 
-      {/* main content — offset by collapsed sidebar width */}
-      <div className="flex-1 pl-14">
+      {/* Main content — offset by sidebar width, fills remaining space */}
+      <div style={{ flex: 1, height: '100%', marginLeft: 56, display: 'flex', flexDirection: 'column', minWidth: 0, overflow: 'hidden' }}>
         {children}
       </div>
     </div>
