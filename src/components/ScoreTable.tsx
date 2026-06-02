@@ -1,6 +1,7 @@
 import type { Scorecard } from '../types/analysis';
 import SeekBtn from './SeekBtn';
 import SectionTitle from './SectionTitle';
+import { isRealQuote } from '../lib/utils';
 
 const DIMS = [
   ['opening_rapport',       'Opening & rapport'],
@@ -37,7 +38,7 @@ export default function ScoreTable({ sc }: { sc: Scorecard }) {
               <div>
                 <div className="text-sm text-zinc-700 font-medium mb-0.5">{label}</div>
                 {ev?.why && <div className="text-xs text-zinc-400 leading-snug">{ev.why}</div>}
-                {ev?.quote && <div className="text-xs text-zinc-400 italic mt-0.5 leading-snug">"{ev.quote}"</div>}
+                {ev && isRealQuote(ev.quote) && <div className="text-xs text-zinc-400 italic mt-0.5 leading-snug">"{ev.quote}"</div>}
               </div>
               <div className="pt-0.5">
                 {ev?.at_sec != null && <SeekBtn sec={ev.at_sec} />}

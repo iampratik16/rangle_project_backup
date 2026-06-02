@@ -1,6 +1,7 @@
 import type { Coaching } from '../types/analysis';
 import SeekBtn from './SeekBtn';
 import SectionTitle from './SectionTitle';
+import { isRealQuote } from '../lib/utils';
 
 export default function CoachingView({ co }: { co: Coaching }) {
   const exq = co.exemplar_quote as {at_sec?: number; quote?: string} | undefined;
@@ -31,7 +32,7 @@ export default function CoachingView({ co }: { co: Coaching }) {
                 <SeekBtn sec={s.at_sec} />
                 <div>
                   <p className="text-sm text-zinc-700 leading-snug">{s.point}</p>
-                  {s.quote && <p className="text-xs italic text-zinc-400 mt-1">"{s.quote}"</p>}
+                  {isRealQuote(s.quote) && <p className="text-xs italic text-zinc-400 mt-1">"{s.quote}"</p>}
                 </div>
               </div>
             ))}
@@ -67,7 +68,7 @@ export default function CoachingView({ co }: { co: Coaching }) {
       {/* exemplar + antipattern */}
       {(exq || apq) && (
         <div className="grid grid-cols-1 sm:grid-cols-2 gap-3">
-          {exq?.quote && (
+          {exq && isRealQuote(exq.quote) && (
             <div className="bg-emerald-50 border border-emerald-200 rounded-xl p-4">
               <div className="flex items-center gap-2 mb-2">
                 <div className="label text-emerald-600">Best line</div>
@@ -76,7 +77,7 @@ export default function CoachingView({ co }: { co: Coaching }) {
               <p className="text-xs italic text-emerald-800 leading-relaxed">"{exq.quote}"</p>
             </div>
           )}
-          {apq?.quote && (
+          {apq && isRealQuote(apq.quote) && (
             <div className="bg-red-50 border border-red-200 rounded-xl p-4">
               <div className="flex items-center gap-2 mb-2">
                 <div className="label text-red-500">Avoid</div>
