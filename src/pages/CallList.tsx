@@ -62,7 +62,7 @@ export default function CallList() {
             Call analytics
           </h1>
           <p style={{ marginTop: 10, fontSize: 15, color: '#6B4E35', lineHeight: 1.6 }}>
-            {analyzed.length} sessions analyzed · powered by Gemini 2.5 Pro
+            {analyzed.length} sessions analyzed · Powered by Radlabs
           </p>
         </div>
 

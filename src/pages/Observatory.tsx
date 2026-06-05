@@ -78,7 +78,7 @@ export default function Observatory() {
           AI pipeline costs
         </h1>
         <p style={{ fontSize: 13, color: '#8F7354', marginBottom: 32 }}>
-          {obs.total_rows} API calls · updated {obs.generated_at} · Vertex AI · Gemini 2.5
+          {obs.total_rows} API calls · updated {obs.generated_at} · Powered by Radlabs
         </p>
 
         {/* KPI band */}

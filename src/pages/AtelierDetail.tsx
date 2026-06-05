@@ -165,7 +165,7 @@ function CostSection({ call }: { call: Call }) {
         </code>.{' '}
         {call.asr_aligned
           ? `Timestamps are ASR-anchored: ${call.asr_n_snapped} utterances snapped to real word onsets.`
-          : 'Timestamps are Gemini estimates — add --stages asr to anchor.'}
+          : 'Timestamps are estimated (ASR alignment not yet run for this call).'}
       </p>
     </div>
   );
@@ -202,7 +202,7 @@ function Sidebar() {
       <nav style={{ display: 'flex', flexDirection: 'column', gap: 4, padding: 8, flex: 1 }}>
         {[
           { href: '/', label: 'Sales calls', icon: <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" style={{ width: 18, height: 18, flexShrink: 0 }}><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.8 19.8 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.69 12a19.8 19.8 0 0 1-3.07-8.67A2 2 0 0 1 3.6 1.26h3a2 2 0 0 1 2 1.72c.127.96.36 1.903.7 2.81a2 2 0 0 1-.45 2.11L7.91 8.91a16 16 0 0 0 6 6l.92-.92a2 2 0 0 1 2.11-.45c.907.34 1.85.573 2.81.7a2 2 0 0 1 1.72 2.03z"/></svg> },
-          { href: '/observatory', label: 'Observatory', icon: <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" style={{ width: 18, height: 18, flexShrink: 0 }}><circle cx="12" cy="12" r="4"/><path d="M2 12h2M20 12h2M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41"/></svg> },
+          // Observatory hidden from clients (admin-only) — route still works by URL. See NOTES.md.
         ].map(item => (
           <Link
             key={item.href}
