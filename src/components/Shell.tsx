@@ -12,17 +12,20 @@ const TOP_NAV = [
       </svg>
     ),
   },
-  {
-    route: 'observatory',
-    href: '/observatory',
-    label: 'Observatory',
-    icon: (
-      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" className="w-[18px] h-[18px] flex-shrink-0">
-        <circle cx="12" cy="12" r="4"/>
-        <path d="M2 12h2M20 12h2M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41"/>
-      </svg>
-    ),
-  },
+  // ── Observatory (pipeline cost/telemetry) — HIDDEN from clients (admin-only). ──
+  // Do NOT delete: the /observatory route still works, reachable by direct URL.
+  // Re-enable for clients by uncommenting. See NOTES.md.
+  // {
+  //   route: 'observatory',
+  //   href: '/observatory',
+  //   label: 'Observatory',
+  //   icon: (
+  //     <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" className="w-[18px] h-[18px] flex-shrink-0">
+  //       <circle cx="12" cy="12" r="4"/>
+  //       <path d="M2 12h2M20 12h2M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41"/>
+  //     </svg>
+  //   ),
+  // },
 ];
 
 export default function Shell({ children }: { children: React.ReactNode }) {

@@ -45,7 +45,7 @@ function CostSection({ call }: { call: Call }) {
           <code className="bg-zinc-200 rounded px-1 text-zinc-600">out/audit.jsonl</code> in the analyzer repo.
           {call.asr_aligned
             ? ` Timestamps are ASR-anchored: ${call.asr_n_snapped} of ${call.transcript?.utterances?.length} utterances snapped to real word onsets.`
-            : ' Timestamps are Gemini estimates (add --stages asr to anchor).'}
+            : ' Timestamps are estimated (ASR alignment not yet run for this call).'}
         </p>
       </div>
     </div>

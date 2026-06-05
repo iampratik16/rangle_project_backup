@@ -17,6 +17,10 @@ export const TABS = [
 
 export type TabId = typeof TABS[number]['id'];
 
+// Tabs hidden from clients (admin-only). Kept in TABS so the type + the direct
+// URL (?tab=cost) still work for admins; just not shown in the bar. See NOTES.md.
+const HIDDEN_TAB_IDS = new Set<TabId>(['cost']);
+
 /**
  * Active-tab state, stored in the URL (?tab=…) so it's the single source of
  * truth shared by the tab bar and the page content — bookmarkable and shareable.
@@ -64,7 +68,7 @@ export default function AtelierTabs({ paddingLeft = 48, top = 0 }: Props) {
         paddingLeft,
       }}
     >
-      {TABS.map(t => (
+      {TABS.filter(t => !HIDDEN_TAB_IDS.has(t.id)).map(t => (
         <button
           key={t.id}
           onClick={() => setTab(t.id)}
