@@ -5,7 +5,7 @@ import { HashRouter, Routes, Route } from 'react-router-dom';
 import { Suspense, lazy } from 'react';
 import Shell from './components/Shell';
 import CallList from './pages/CallList';
-import AtelierDetail from './pages/AtelierDetail';
+import ReviewDetail from './pages/ReviewDetail';
 
 // Observatory is ADMIN-ONLY and its data (observatory.json) carries raw pipeline
 // telemetry — model names (gemini-…) and costs. Lazy-load it so that data is
@@ -22,7 +22,7 @@ export default function App() {
           path="/observatory"
           element={<Shell><Suspense fallback={null}><Observatory /></Suspense></Shell>}
         />
-        <Route path="/call/:id" element={<AtelierDetail />} />
+        <Route path="/call/:id" element={<ReviewDetail />} />
       </Routes>
     </HashRouter>
   );
