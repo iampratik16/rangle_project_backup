@@ -18,5 +18,13 @@ All user-facing mentions of the AI vendor/model are replaced with **"Powered by
 Radlabs"**:
 - `CallList.tsx` header, `Observatory.tsx` subheader → "Powered by Radlabs".
 - "Gemini estimates" copy → "estimated (ASR alignment not yet run)".
-- Note: `data/observatory.json` still contains raw `model: gemini-…` fields — that's
-  internal telemetry behind the hidden Observatory page, not shown to clients.
+- `data/observatory.json` contains raw `model: gemini-…` fields, but the Observatory
+  page is **lazy-loaded** (`React.lazy` in `App.tsx`), so that data is code-split into
+  a separate `Observatory-*.js` chunk and is **NOT in the client's main bundle** — it's
+  only fetched if an admin navigates to `/observatory`. Verified: 0 `gemini` in the main chunk.
+
+## Still in the client bundle (decide before a strict white-label)
+- `data/calls.json` carries `cost_inr_total` per call (22 numbers). The cost **UI** is
+  hidden, but the **value** still ships in the main bundle (findable in devtools). To
+  remove it entirely, strip `cost_inr_total` from the client `calls.json`
+  (in `generate_calls_json.py`); admins still get cost via the Observatory `by_call` rollup.
