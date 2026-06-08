@@ -86,7 +86,7 @@ function ReviewInner({ call }: { call: Call }) {
             </div>
           </div>
 
-          {/* review header */}
+          {/* review header — Call review topic: title + chips + gauge (top of page) */}
           <div className="review">
             <div className="review__top">
               <div className="review__main">
@@ -100,7 +100,21 @@ function ReviewInner({ call }: { call: Call }) {
               </div>
               <GaugeRing value={m.score} />
             </div>
+            <hr className="review__sep" />
+          </div>
 
+          {/* section matrix — table view */}
+          <div className="matrix-head">
+            <h2>Section breakdown</h2>
+            <span className="hint">Every parameter at a glance — click any row for the full analysis →</span>
+          </div>
+          <div className="matrix-wrap">
+            <SummaryMatrix review={review} activeId={activeId} onSelect={onSelect} />
+          </div>
+
+          {/* call details — Call ID, next action, strengths, improve, signals (below the table) */}
+          <div className="review review--details">
+            <hr className="review__sep" style={{ margin: '0 0 8px' }} />
             <div className="field">
               <div className="field__label">Call ID</div>
               <div className="field__id">{m.idShort}</div>
@@ -129,16 +143,6 @@ function ReviewInner({ call }: { call: Call }) {
                 <ul className="bullets">{m.signals.map((s, i) => <li key={i}><span className="mk mk--dot">◆</span>{s}</li>)}</ul>
               </div>
             )}
-            <hr className="review__sep" />
-          </div>
-
-          {/* section matrix */}
-          <div className="matrix-head">
-            <h2>Section breakdown</h2>
-            <span className="hint">Every parameter at a glance — click any row for the full analysis →</span>
-          </div>
-          <div className="matrix-wrap">
-            <SummaryMatrix review={review} activeId={activeId} onSelect={onSelect} />
           </div>
         </main>
 
