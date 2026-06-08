@@ -9,6 +9,7 @@ import SummaryMatrix from '../components/review/SummaryMatrix';
 import SectionDetail from '../components/review/SectionDetail';
 import ReviewPlayer from '../components/review/ReviewPlayer';
 import Icon from '../components/review/Icon';
+import logo from '../assets/logo.png';
 import '../styles/review.css';
 
 const calls = callsRaw as unknown as Call[];
@@ -63,7 +64,7 @@ function ReviewInner({ call }: { call: Call }) {
       <div className="shell" data-open={!!active}>
         {/* ── icon rail ── */}
         <nav className="rail">
-          <Link to="/" className="rail__logo" title="Aurora Intelligence"><span>दं</span></Link>
+          <Link to="/" className="rail__logo" title="Radlabs"><img src={logo} alt="Radlabs" /></Link>
           <Link to="/" className="rail__btn" aria-current="true" title="Calls"><Icon name="phone" size={20} /></Link>
           <div className="rail__sp" />
           <button className="rail__btn" title="Settings"><Icon name="settings" size={20} /></button>

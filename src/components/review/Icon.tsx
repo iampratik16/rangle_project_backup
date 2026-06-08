@@ -5,7 +5,8 @@ import type { CSSProperties, ReactNode } from 'react';
 export type IconName =
   | 'phone' | 'grid' | 'chart' | 'book' | 'settings' | 'play' | 'pause'
   | 'search' | 'share' | 'download' | 'columns' | 'check' | 'close'
-  | 'chevL' | 'list' | 'arrowR' | 'rows' | 'clock' | 'alert' | 'target';
+  | 'chevL' | 'list' | 'arrowR' | 'rows' | 'clock' | 'alert' | 'target'
+  | 'filter' | 'chevronD' | 'trendUp' | 'layers' | 'hourglass' | 'extUp';
 
 const PATHS: Record<IconName, ReactNode> = {
   phone: <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.69 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.33 1.85.56 2.81.69A2 2 0 0 1 22 16.92Z" />,
@@ -28,6 +29,12 @@ const PATHS: Record<IconName, ReactNode> = {
   clock: <><circle cx="12" cy="12" r="9" /><path d="M12 7v5l3 2" /></>,
   alert: <><path d="M10.3 3.6 1.8 18a2 2 0 0 0 1.7 3h17a2 2 0 0 0 1.7-3L13.7 3.6a2 2 0 0 0-3.4 0Z" /><path d="M12 9v4" /><path d="M12 17h.01" /></>,
   target: <><circle cx="12" cy="12" r="9" /><circle cx="12" cy="12" r="5" /><circle cx="12" cy="12" r="1.4" fill="currentColor" stroke="none" /></>,
+  filter: <path d="M3 4h18l-7 8v6l-4 2v-8L3 4Z" />,
+  chevronD: <path d="m6 9 6 6 6-6" />,
+  trendUp: <><path d="M22 7 13.5 15.5l-4-4L2 19" /><path d="M16 7h6v6" /></>,
+  layers: <><path d="m12 2 9 5-9 5-9-5 9-5Z" /><path d="m3 12 9 5 9-5" /><path d="m3 17 9 5 9-5" /></>,
+  hourglass: <><path d="M6 2h12M6 22h12M8 2c0 4 8 6 8 10s-8 6-8 10M16 2c0 4-8 6-8 10s8 6 8 10" /></>,
+  extUp: <><path d="M7 17 17 7" /><path d="M8 7h9v9" /></>,
 };
 
 export default function Icon({ name, size = 18, style }: { name: IconName; size?: number; style?: CSSProperties }) {

@@ -4,7 +4,7 @@
 import { HashRouter, Routes, Route } from 'react-router-dom';
 import { Suspense, lazy } from 'react';
 import Shell from './components/Shell';
-import CallList from './pages/CallList';
+import HomeAnalytics from './pages/HomeAnalytics';
 import ReviewDetail from './pages/ReviewDetail';
 
 // Observatory is ADMIN-ONLY and its data (observatory.json) carries raw pipeline
@@ -17,7 +17,7 @@ export default function App() {
   return (
     <HashRouter>
       <Routes>
-        <Route path="/" element={<Shell><CallList /></Shell>} />
+        <Route path="/" element={<HomeAnalytics />} />
         <Route
           path="/observatory"
           element={<Shell><Suspense fallback={null}><Observatory /></Suspense></Shell>}
